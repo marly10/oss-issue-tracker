@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-11-29 06:27 UTC_
+_Last updated: 2026-11-29 15:46 UTC_
 
 _Tracking **18** upstream repos, **378** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#12609](https://github.com/ansible-collections/community.general/issues/12609) multiple: deprecated AnsibleFilterTypeError import in filter plugins | bug, has_pr, filter, plugins | 3 | 2026-11-29 |
 | ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-11-29 |
 | ★★☆☆☆ | [#5090](https://github.com/ansible-collections/community.general/issues/5090) parted does not respect "number" when creating partition | bug, module, has_pr, plugins, system | 7 | 2026-11-29 |
-| ★★☆☆☆ | [#5109](https://github.com/ansible-collections/community.general/issues/5109) Community.general.listen_ports_facts is broken for Netstat. Should at least default to SS. | bug, module, has_pr, plugins, system | 4 | 2026-11-29 |
 | ★★☆☆☆ | [#4851](https://github.com/ansible-collections/community.general/issues/4851) Unable to access lxd instances defined in a dynamic inventory | bug, needs_info, inventory, plugins | 9 | 2026-11-29 |
-| ★☆☆☆☆ | [#5366](https://github.com/ansible-collections/community.general/issues/5366) manageiq_provider: shortcomings in docs and arg specs | bug, module, has_pr, plugins, remote_management | 11 | 2026-11-29 |
-| ★☆☆☆☆ | [#5284](https://github.com/ansible-collections/community.general/issues/5284) nmcli should let interface-name unset when ifname = '*' | bug, module, has_pr, plugins, net_tools | 13 | 2026-11-29 |
+| ★★☆☆☆ | [#4523](https://github.com/ansible-collections/community.general/issues/4523) When importing an amazon correto certificate with java_cert, the response is lost. The following patch will fix it. | bug, module, needs_info, plugins, system | 7 | 2026-11-29 |
+| ★★☆☆☆ | [#4419](https://github.com/ansible-collections/community.general/issues/4419) jenkins_plugin failed download hpi plugins with response code: 401 | bug, module, has_pr, plugins, web_infrastructure | 7 | 2026-11-29 |
+| ★★☆☆☆ | [#4205](https://github.com/ansible-collections/community.general/issues/4205) lxc_container doesn't replace existing container_config values | bug, module, plugins, cloud | 7 | 2026-11-29 |
 | ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, needs_info, plugins, remote_management | 30 | 2026-11-29 |
+| ★☆☆☆☆ | [#757](https://github.com/ansible-collections/community.general/issues/757) filter plugin for converting PrettyTable output. | feature, waiting_on_contributor, needs_triage | 3 | 2026-11-28 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -194,7 +194,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 6 | 2026-11-22 |
+| ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 7 | 2026-11-29 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 38 | 2026-11-27 |
 | ★★★☆☆ | [#141200](https://github.com/kubernetes/kubernetes/issues/141200) [Flaking Test] [sig-node] [Feature:GPUDevicePlugin] Sanity test using nvidia-smi [Provider:aws,gce] should run nvidia-smi and cuda-demo-suite [Serial] | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 10 | 2026-11-24 |
 | ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 5 | 2026-11-23 |
@@ -207,7 +207,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21115](https://github.com/langfuse/langfuse/issues/21115) bug(web): /api/public/health and /api/public/ready wait on a Postgres query through telemetry() | bug, self-hosting, infra, performance-improvements | 0 | 2026-11-29 |
+| ★★☆☆☆ | [#21115](https://github.com/langfuse/langfuse/issues/21115) bug(web): /api/public/health and /api/public/ready wait on a Postgres query through telemetry() | bug, self-hosting, infra, performance-improvements | 1 | 2026-11-29 |
 | ★★☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, feature | 0 | 2026-11-28 |
 | ★★☆☆☆ | [#18925](https://github.com/langfuse/langfuse/issues/18925) In-app-agent MCP tool-allowlist upgrade via client-controlled header | bug, security, feat-mcp, feat-in-app-agent, feat-halo | 2 | 2026-11-27 |
 | ★★☆☆☆ | [#13751](https://github.com/langfuse/langfuse/issues/13751) UI bug: Truncated span names when the trace in depth | bug, single-trace-ui | 5 | 2026-11-27 |
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-11-29 06:25 UTC, took **86.0s**, **124** GitHub API calls, **4876/5000** rate limit remaining._
+_Last run: 2026-11-29 15:45 UTC, took **89.8s**, **124** GitHub API calls, **4876/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
