@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-11-29 00:01 UTC_
+_Last updated: 2026-11-29 06:27 UTC_
 
 _Tracking **18** upstream repos, **378** relevant open issues._
 
@@ -123,19 +123,20 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#5809](https://github.com/ansible-collections/community.general/issues/5809) [nmcli] Trying to create a separated sub-interface is not working | bug, module, needs_info, plugins, net_tools | 6 | 2026-11-28 |
-| ★★☆☆☆ | [#1815](https://github.com/ansible-collections/community.general/issues/1815) redhat_subscription module unregisters system if wrong credentials are used and force_register=true | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 8 | 2026-11-28 |
-| ★★☆☆☆ | [#4102](https://github.com/ansible-collections/community.general/issues/4102) ldap_search reports 'SASL(-4): no mechanism available: ' if bind_dn is missing | bug, module, needs_info, plugins, net_tools | 6 | 2026-11-28 |
-| ★☆☆☆☆ | [#757](https://github.com/ansible-collections/community.general/issues/757) filter plugin for converting PrettyTable output. | feature, waiting_on_contributor, needs_triage | 3 | 2026-11-28 |
-| ★☆☆☆☆ | [#4184](https://github.com/ansible-collections/community.general/issues/4184) apt_rpm not install from url | feature, module, needs_info, plugins, os, packaging | 8 | 2026-11-28 |
-| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 8 | 2026-11-28 |
-| ★☆☆☆☆ | [#3773](https://github.com/ansible-collections/community.general/issues/3773) Add `--allow-untrusted` to `apk add` so that local apks can be installed | feature, module, plugins, os, packaging | 8 | 2026-11-28 |
-| ★☆☆☆☆ | [#1806](https://github.com/ansible-collections/community.general/issues/1806) redhat_subscription module isn't idempotent? | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 24 | 2026-11-28 |
+| ★★☆☆☆ | [#12609](https://github.com/ansible-collections/community.general/issues/12609) multiple: deprecated AnsibleFilterTypeError import in filter plugins | bug, has_pr, filter, plugins | 3 | 2026-11-29 |
+| ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-11-29 |
+| ★★☆☆☆ | [#5090](https://github.com/ansible-collections/community.general/issues/5090) parted does not respect "number" when creating partition | bug, module, has_pr, plugins, system | 7 | 2026-11-29 |
+| ★★☆☆☆ | [#5109](https://github.com/ansible-collections/community.general/issues/5109) Community.general.listen_ports_facts is broken for Netstat. Should at least default to SS. | bug, module, has_pr, plugins, system | 4 | 2026-11-29 |
+| ★★☆☆☆ | [#4851](https://github.com/ansible-collections/community.general/issues/4851) Unable to access lxd instances defined in a dynamic inventory | bug, needs_info, inventory, plugins | 9 | 2026-11-29 |
+| ★☆☆☆☆ | [#5366](https://github.com/ansible-collections/community.general/issues/5366) manageiq_provider: shortcomings in docs and arg specs | bug, module, has_pr, plugins, remote_management | 11 | 2026-11-29 |
+| ★☆☆☆☆ | [#5284](https://github.com/ansible-collections/community.general/issues/5284) nmcli should let interface-name unset when ifname = '*' | bug, module, has_pr, plugins, net_tools | 13 | 2026-11-29 |
+| ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, needs_info, plugins, remote_management | 30 | 2026-11-29 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, verified, affects_2.19 | 3 | 2026-11-29 |
 | ★★☆☆☆ | [#87999](https://github.com/ansible/ansible/issues/87999) "Module did not set no_log for xxx" check does not consider option type | needs_triage, bug, has_pr | 1 | 2026-11-28 |
 | ★★☆☆☆ | [#87820](https://github.com/ansible/ansible/issues/87820) role deduplication not ran with `--skip-tags always` | bug, has_pr, P3, verified, affects_2.19 | 4 | 2026-11-28 |
 | ★★☆☆☆ | [#87981](https://github.com/ansible/ansible/issues/87981) update_task, redo crash debugger for a task with register: in 2.22 (also tested with 2.22.1rc1) | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-11-27 |
@@ -143,7 +144,6 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | needs_triage, feature | 2 | 2026-11-27 |
 | ★☆☆☆☆ | [#87973](https://github.com/ansible/ansible/issues/87973) Provide ability to disable secrets redaction globally, per-task, or for a single ansible run [feature] | feature | 3 | 2026-11-26 |
 | ★☆☆☆☆ | [#86881](https://github.com/ansible/ansible/issues/86881) 2.19 variable performance regression | bug, affects_2.18, affects_2.19 | 18 | 2026-11-25 |
-| ★☆☆☆☆ | [#87961](https://github.com/ansible/ansible/issues/87961) get_url does not support ca_path | module, feature | 1 | 2026-11-24 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-11-28 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-11-29 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
@@ -207,13 +207,13 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21115](https://github.com/langfuse/langfuse/issues/21115) bug(web): /api/public/health and /api/public/ready wait on a Postgres query through telemetry() | bug, self-hosting, infra, performance-improvements | 0 | 2026-11-29 |
 | ★★☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, feature | 0 | 2026-11-28 |
 | ★★☆☆☆ | [#18925](https://github.com/langfuse/langfuse/issues/18925) In-app-agent MCP tool-allowlist upgrade via client-controlled header | bug, security, feat-mcp, feat-in-app-agent, feat-halo | 2 | 2026-11-27 |
 | ★★☆☆☆ | [#13751](https://github.com/langfuse/langfuse/issues/13751) UI bug: Truncated span names when the trace in depth | bug, single-trace-ui | 5 | 2026-11-27 |
 | ★★☆☆☆ | [#19324](https://github.com/langfuse/langfuse/issues/19324) bug(playground, prompts): "Save as prompt" in Playground and "Create prompt" on /prompts/new do not check prompts:CUD RBAC permission | bug, 🐞❔ unconfirmed bug, feat-prompt-management, stale | 1 | 2026-11-27 |
 | ★★☆☆☆ | [#19361](https://github.com/langfuse/langfuse/issues/19361) bug: bulk prompt import fails when a composed prompt appears before its dependency | bug, 🐞❔ unconfirmed bug, feat-prompt-management, stale | 1 | 2026-11-27 |
 | ★★☆☆☆ | [#19388](https://github.com/langfuse/langfuse/issues/19388) Inline external S3 media previews fall back to raw s3:// URI after signed URL expires | bug, feat-multimodal, feat-multimodal-media, stale, integration-s3 | 2 | 2026-11-27 |
-| ★★☆☆☆ | [#21020](https://github.com/langfuse/langfuse/issues/21020) bug: session idle gap displays "60 min" just below one hour | bug, feat-sessions | 1 | 2026-11-27 |
 | ★☆☆☆☆ | [#21023](https://github.com/langfuse/langfuse/issues/21023) RFC: Semantic trace diff with first-divergence diagnosis | feat-api, feat-tracing, feature | 1 | 2026-11-28 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-11-28 23:59 UTC, took **96.2s**, **124** GitHub API calls, **4876/5000** rate limit remaining._
+_Last run: 2026-11-29 06:25 UTC, took **86.0s**, **124** GitHub API calls, **4876/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
