@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-11-28 18:40 UTC_
+_Last updated: 2026-11-29 00:01 UTC_
 
 _Tracking **18** upstream repos, **378** relevant open issues._
 
@@ -126,11 +126,11 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 | ★★☆☆☆ | [#5809](https://github.com/ansible-collections/community.general/issues/5809) [nmcli] Trying to create a separated sub-interface is not working | bug, module, needs_info, plugins, net_tools | 6 | 2026-11-28 |
 | ★★☆☆☆ | [#1815](https://github.com/ansible-collections/community.general/issues/1815) redhat_subscription module unregisters system if wrong credentials are used and force_register=true | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 8 | 2026-11-28 |
 | ★★☆☆☆ | [#4102](https://github.com/ansible-collections/community.general/issues/4102) ldap_search reports 'SASL(-4): no mechanism available: ' if bind_dn is missing | bug, module, needs_info, plugins, net_tools | 6 | 2026-11-28 |
-| ★★☆☆☆ | [#3320](https://github.com/ansible-collections/community.general/issues/3320) lvol: Error: "Command does not accept argument /dev/sdb1" when doing lvreduce | bug, module, has_pr, needs_triage, plugins, python3, system | 6 | 2026-11-28 |
+| ★☆☆☆☆ | [#757](https://github.com/ansible-collections/community.general/issues/757) filter plugin for converting PrettyTable output. | feature, waiting_on_contributor, needs_triage | 3 | 2026-11-28 |
+| ★☆☆☆☆ | [#4184](https://github.com/ansible-collections/community.general/issues/4184) apt_rpm not install from url | feature, module, needs_info, plugins, os, packaging | 8 | 2026-11-28 |
+| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 8 | 2026-11-28 |
 | ★☆☆☆☆ | [#3773](https://github.com/ansible-collections/community.general/issues/3773) Add `--allow-untrusted` to `apk add` so that local apks can be installed | feature, module, plugins, os, packaging | 8 | 2026-11-28 |
 | ★☆☆☆☆ | [#1806](https://github.com/ansible-collections/community.general/issues/1806) redhat_subscription module isn't idempotent? | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 24 | 2026-11-28 |
-| ★☆☆☆☆ | [#4032](https://github.com/ansible-collections/community.general/issues/4032) Module read_csv and filter from_csv don't allow usage of escape characters. | feature, module, filter, plugins, files | 10 | 2026-11-28 |
-| ★☆☆☆☆ | [#3630](https://github.com/ansible-collections/community.general/issues/3630) Cannot add multiple SRV records with nsupdate and subsequent invocations | feature, module, plugins, net_tools | 9 | 2026-11-28 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-11-28 18:39 UTC, took **90.8s**, **124** GitHub API calls, **4876/5000** rate limit remaining._
+_Last run: 2026-11-28 23:59 UTC, took **96.2s**, **124** GitHub API calls, **4876/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
