@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-11-30 03:30 UTC_
+_Last updated: 2026-11-30 14:15 UTC_
 
 _Tracking **18** upstream repos, **378** relevant open issues._
 
@@ -124,13 +124,13 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-11-29 |
-| ★★☆☆☆ | [#5090](https://github.com/ansible-collections/community.general/issues/5090) parted does not respect "number" when creating partition | bug, module, has_pr, plugins, system | 7 | 2026-11-29 |
 | ★★☆☆☆ | [#4851](https://github.com/ansible-collections/community.general/issues/4851) Unable to access lxd instances defined in a dynamic inventory | bug, needs_info, inventory, plugins | 9 | 2026-11-29 |
 | ★★☆☆☆ | [#4523](https://github.com/ansible-collections/community.general/issues/4523) When importing an amazon correto certificate with java_cert, the response is lost. The following patch will fix it. | bug, module, needs_info, plugins, system | 7 | 2026-11-29 |
 | ★★☆☆☆ | [#4419](https://github.com/ansible-collections/community.general/issues/4419) jenkins_plugin failed download hpi plugins with response code: 401 | bug, module, has_pr, plugins, web_infrastructure | 7 | 2026-11-29 |
 | ★★☆☆☆ | [#4205](https://github.com/ansible-collections/community.general/issues/4205) lxc_container doesn't replace existing container_config values | bug, module, plugins, cloud | 7 | 2026-11-29 |
-| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 8 | 2026-11-30 |
-| ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, needs_info, plugins, remote_management | 30 | 2026-11-29 |
+| ★☆☆☆☆ | [#3773](https://github.com/ansible-collections/community.general/issues/3773) Add `--allow-untrusted` to `apk add` so that local apks can be installed | feature, module, plugins, os, packaging | 9 | 2026-11-30 |
+| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 7 | 2026-11-30 |
+| ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, plugins, remote_management | 32 | 2026-11-30 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -194,10 +194,10 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 8 | 2026-11-29 |
+| ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 9 | 2026-11-30 |
+| ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 6 | 2026-11-30 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 38 | 2026-11-27 |
 | ★★★☆☆ | [#141200](https://github.com/kubernetes/kubernetes/issues/141200) [Flaking Test] [sig-node] [Feature:GPUDevicePlugin] Sanity test using nvidia-smi [Provider:aws,gce] should run nvidia-smi and cuda-demo-suite [Serial] | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 10 | 2026-11-24 |
-| ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 5 | 2026-11-23 |
 | ★★★☆☆ | [#138149](https://github.com/kubernetes/kubernetes/issues/138149) Migrate DRA components to support granular authorization on status updates | sig/network, sig/node, sig/auth, help wanted, good first issue, triage/accepted, wg/device-management | 99 | 2026-11-18 |
 | ★★★☆☆ | [#144300](https://github.com/kubernetes/kubernetes/issues/144300) [Flaking Test] LocalStorageCapacityIsolationEviction: clean-exit emptyDir container exits 137, expected 0 | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 5 | 2026-11-18 |
 | ★★★☆☆ | [#144302](https://github.com/kubernetes/kubernetes/issues/144302) [Flaking Test] PodResources metrics: List() gets connection refused on the kubelet socket | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 5 | 2026-11-18 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21174](https://github.com/langfuse/langfuse/issues/21174) bug: Score Analytics shows an unexplained empty comparison when two scores have no matched items | bug, 🐞❔ unconfirmed bug, feat-scores | 0 | 2026-11-30 |
 | ★★★☆☆ | [#21124](https://github.com/langfuse/langfuse/issues/21124) bug: worker does not exit after SIGTERM: BackgroundMigrationManager restarts the aborted migration, and ioredis socket timers delay exit by ~30 s | bug, self-hosting, infra | 0 | 2026-11-29 |
+| ★★☆☆☆ | [#20471](https://github.com/langfuse/langfuse/issues/20471) Batch media upload URL endpoint: one request to link N media instead of one per media occurrence | feat-llm-cost-tracking, feat-multimodal-media, feature | 0 | 2026-11-30 |
+| ★★☆☆☆ | [#19369](https://github.com/langfuse/langfuse/issues/19369) bug: Graph view freezes the browser for seconds on traces with nested spans (quadratic step adjustment in buildStepData) | bug, single-trace-ui, stale, front-end-performance, graph | 2 | 2026-11-30 |
+| ★★☆☆☆ | [#15344](https://github.com/langfuse/langfuse/issues/15344) bug: unclustered multi-ALTER migrations fail with CANNOT_ASSIGN_ALTER (517) on ClickHouse Cloud, leaving schema_migrations dirty | bug, self-hosting, stale, [Core] ClickHouse database | 3 | 2026-11-30 |
+| ★★☆☆☆ | [#21115](https://github.com/langfuse/langfuse/issues/21115) bug(web): /api/public/health and /api/public/ready wait on a Postgres query through telemetry() | bug, self-hosting, infra, performance-improvements | 1 | 2026-11-30 |
 | ★★☆☆☆ | [#20947](https://github.com/langfuse/langfuse/issues/20947) bug(sdk-js): ChatPromptClient.compile() renders placeholder messages as mustache, deleting {{...}} text or throwing | bug, feat-prompt-management | 1 | 2026-11-29 |
 | ★★☆☆☆ | [#20822](https://github.com/langfuse/langfuse/issues/20822) bug(sdk-js): getLangchainPrompt() leaves non-ASCII variable names unconverted, so LangChain never fills them | bug, feat-prompt-management, integration-langchain | 1 | 2026-11-29 |
-| ★★☆☆☆ | [#21115](https://github.com/langfuse/langfuse/issues/21115) bug(web): /api/public/health and /api/public/ready wait on a Postgres query through telemetry() | bug, self-hosting, infra, performance-improvements | 1 | 2026-11-29 |
-| ★★☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, feature | 0 | 2026-11-28 |
-| ★★☆☆☆ | [#18925](https://github.com/langfuse/langfuse/issues/18925) In-app-agent MCP tool-allowlist upgrade via client-controlled header | bug, security, feat-mcp, feat-in-app-agent, feat-halo | 2 | 2026-11-27 |
-| ★★☆☆☆ | [#13751](https://github.com/langfuse/langfuse/issues/13751) UI bug: Truncated span names when the trace in depth | bug, single-trace-ui | 5 | 2026-11-27 |
-| ★☆☆☆☆ | [#21023](https://github.com/langfuse/langfuse/issues/21023) RFC: Semantic trace diff with first-divergence diagnosis | feat-api, feat-tracing, feature | 1 | 2026-11-28 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -229,12 +229,12 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3769](https://github.com/observIQ/bindplane-otel-collector/issues/3769) Mirror from DBDOT: chore: Add collector make target (#108) | dbdot-mirror-issue | 0 | 2026-11-30 |
+| ★★☆☆☆ | [#3829](https://github.com/observIQ/bindplane-otel-collector/issues/3829) Mirror from DBDOT: feat(slim): add dtedgeprocessingexporter (#163) | dbdot-mirror-issue | 0 | 2026-11-30 |
 | ★★☆☆☆ | [#3823](https://github.com/observIQ/bindplane-otel-collector/issues/3823) Mirror from DBDOT: deps: update ghcr.io/open-telemetry/opentelemetry-collector-contrib/telemetrygen docker tag to v0.165.1 (#142) | dbdot-mirror-issue | 0 | 2026-11-24 |
 | ★★☆☆☆ | [#3822](https://github.com/observIQ/bindplane-otel-collector/issues/3822) Mirror from DBDOT: chore(tests): Add load tests (#150) | dbdot-mirror-issue | 0 | 2026-11-23 |
 | ★★☆☆☆ | [#3821](https://github.com/observIQ/bindplane-otel-collector/issues/3821) Mirror from DBDOT: deps: update ubuntu:26.04 docker digest to d66b366 (#152) | dbdot-mirror-issue | 0 | 2026-11-23 |
 | ★★☆☆☆ | [#3820](https://github.com/observIQ/bindplane-otel-collector/issues/3820) Mirror from DBDOT: deps: update github-actions deps (#153) | dbdot-mirror-issue | 0 | 2026-11-23 |
-| ★★☆☆☆ | [#3817](https://github.com/observIQ/bindplane-otel-collector/issues/3817) Mirror from DBDOT: feat: Add Exabeam exporter (BP-1307) (#149) | dbdot-mirror-issue | 0 | 2026-11-20 |
-| ★★☆☆☆ | [#3814](https://github.com/observIQ/bindplane-otel-collector/issues/3814) Mirror from DBDOT: chore: v1.4.0 release prep (#148) | dbdot-mirror-issue | 0 | 2026-11-19 |
 | ★☆☆☆☆ | [#3825](https://github.com/observIQ/bindplane-otel-collector/issues/3825) Mirror from DBDOT: deps: update dependency goreleaser/goreleaser-pro to v2.20.3 (#156) | dbdot-mirror-issue | 1 | 2026-11-24 |
 | ★☆☆☆☆ | [#3824](https://github.com/observIQ/bindplane-otel-collector/issues/3824) Mirror from DBDOT: chore: track all tool versions in GHA with renovate (#155) | dbdot-mirror-issue | 2 | 2026-11-24 |
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **378** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-11-30 03:29 UTC, took **97.8s**, **125** GitHub API calls, **4875/5000** rate limit remaining._
+_Last run: 2026-11-30 14:13 UTC, took **119.3s**, **125** GitHub API calls, **4875/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
