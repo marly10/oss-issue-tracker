@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-02 18:13 UTC_
+_Last updated: 2026-12-03 19:31 UTC_
 
-_Tracking **18** upstream repos, **380** relevant open issues._
+_Tracking **18** upstream repos, **382** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,27 +123,27 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#5376](https://github.com/ansible-collections/community.general/issues/5376) scaleway_sshkey and other account related modules are broken (api change on scaleway side) | bug, module, has_pr, plugins, cloud, packaging, language | 4 | 2026-12-03 |
 | ★★☆☆☆ | [#4102](https://github.com/ansible-collections/community.general/issues/4102) ldap_search reports 'SASL(-4): no mechanism available: ' if bind_dn is missing | bug, module, has_pr, plugins, net_tools | 7 | 2026-12-02 |
 | ★★☆☆☆ | [#13442](https://github.com/ansible-collections/community.general/issues/13442) datadog_monitor: always reports changed on update, the API response has new keys | bug, module, plugins, needs_maintainer | 1 | 2026-12-01 |
-| ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-11-29 |
+| ★☆☆☆☆ | [#5211](https://github.com/ansible-collections/community.general/issues/5211) apache2_module: support RedHat-based distributions | feature, module | 8 | 2026-12-03 |
+| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 8 | 2026-12-02 |
 | ★☆☆☆☆ | [#12986](https://github.com/ansible-collections/community.general/issues/12986) [Feature Request] ipa_sysaccount: Add way to control FreeIPA system accounts | feature | 3 | 2026-12-01 |
 | ★☆☆☆☆ | [#11482](https://github.com/ansible-collections/community.general/issues/11482) Releasing, Versioning and Deprecation (2/N) | admin | 18 | 2026-11-30 |
 | ★☆☆☆☆ | [#3773](https://github.com/ansible-collections/community.general/issues/3773) Add `--allow-untrusted` to `apk add` so that local apks can be installed | feature, module, plugins, os, packaging | 9 | 2026-11-30 |
-| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 7 | 2026-11-30 |
-| ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, plugins, remote_management | 32 | 2026-11-30 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, affects_2.20 | 5 | 2026-12-02 |
+| ★★☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, affects_2.20 | 8 | 2026-12-03 |
+| ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
+| ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
+| ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
+| ★★☆☆☆ | [#87031](https://github.com/ansible/ansible/issues/87031) 2.21.0 regresses in sandboxed environments that block Unix-domain socket creation | bug, has_pr, P3, affects_2.21 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#88015](https://github.com/ansible/ansible/issues/88015) git now rejects branch names containing parentheses | module, needs_triage, bug, has_pr, affects_2.21 | 1 | 2026-12-02 |
 | ★★☆☆☆ | [#88008](https://github.com/ansible/ansible/issues/88008) ansible 2.21.5/6/7 break ansible-doc -l | bug, affects_2.21 | 4 | 2026-12-02 |
-| ★★☆☆☆ | [#88007](https://github.com/ansible/ansible/issues/88007) Setting Python UTF-8 Mode Not Sufficient | bug, affects_2.19, affects_2.22 | 3 | 2026-12-01 |
-| ★★☆☆☆ | [#87981](https://github.com/ansible/ansible/issues/87981) update_task, redo crash debugger for a task with register: in 2.22 (also tested with 2.22.1rc1) | bug, has_pr, affects_2.22 | 1 | 2026-12-01 |
-| ★★☆☆☆ | [#87941](https://github.com/ansible/ansible/issues/87941) ansible-connection: persistent connection daemon closes its listening socket with a client request already queued, causing intermittent ECONNRESET | networking, bug, has_pr, affects_2.20 | 3 | 2026-12-01 |
-| ★☆☆☆☆ | [#87987](https://github.com/ansible/ansible/issues/87987) deb822_repository: add snapshot option | module, has_pr, feature | 1 | 2026-12-01 |
-| ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 2 | 2026-12-01 |
+| ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 4 | 2026-12-03 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-02 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-03 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
@@ -195,26 +195,26 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
-| ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 6 | 2026-12-02 |
+| ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-03 |
+| ★★★☆☆ | [#144622](https://github.com/kubernetes/kubernetes/issues/144622) [Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after "should handle streaming timeout" or "Cgroup Driver From CRI ... CRI is outdated" | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-02 |
 | ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 37 | 2026-12-02 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 40 | 2026-12-02 |
 | ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 6 | 2026-11-30 |
 | ★★★☆☆ | [#141200](https://github.com/kubernetes/kubernetes/issues/141200) [Flaking Test] [sig-node] [Feature:GPUDevicePlugin] Sanity test using nvidia-smi [Provider:aws,gce] should run nvidia-smi and cuda-demo-suite [Serial] | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 10 | 2026-11-24 |
 | ★★★☆☆ | [#138149](https://github.com/kubernetes/kubernetes/issues/138149) Migrate DRA components to support granular authorization on status updates | sig/network, sig/node, sig/auth, help wanted, good first issue, triage/accepted, wg/device-management | 99 | 2026-11-18 |
-| ★★★☆☆ | [#144300](https://github.com/kubernetes/kubernetes/issues/144300) [Flaking Test] LocalStorageCapacityIsolationEviction: clean-exit emptyDir container exits 137, expected 0 | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 5 | 2026-11-18 |
 
 ### [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21360](https://github.com/langfuse/langfuse/issues/21360) bug: prompt placeholders like {{constructor}} are filled with JavaScript internals instead of being kept | bug, feat-prompt-management | 0 | 2026-12-02 |
-| ★★☆☆☆ | [#21348](https://github.com/langfuse/langfuse/issues/21348) Self-Hosted Deployment Project Data Retention Setting is not working | bug, feat-data-retention | 2 | 2026-12-02 |
-| ★★☆☆☆ | [#21307](https://github.com/langfuse/langfuse/issues/21307) bug(ai-gateway): models on a custom OpenAI base URL are shown with guessed API formats | bug, feat-models | 2 | 2026-12-02 |
-| ★★☆☆☆ | [#18978](https://github.com/langfuse/langfuse/issues/18978) bug: anthropic SDK >=1.14 OTel spans exported by default, duplicating LangChain Claude generations | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain, feat-otel, stale | 4 | 2026-12-02 |
-| ★★☆☆☆ | [#19419](https://github.com/langfuse/langfuse/issues/19419) bug(sdk-python): incomplete batch evaluations return before flushing scores | bug, sdk-python, feat-evals, stale | 1 | 2026-12-02 |
-| ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 3 | 2026-12-02 |
-| ★☆☆☆☆ | [#21322](https://github.com/langfuse/langfuse/issues/21322) feat(ai-gateway): moderation guardrail backed by a gateway connection for OpenAI-compatible hosts | feat-llm-connections, feature | 1 | 2026-12-02 |
-| ★☆☆☆☆ | [#21321](https://github.com/langfuse/langfuse/issues/21321) feat(ai-gateway): let OpenAI Moderation guardrails pin the moderation model | feature | 1 | 2026-12-02 |
+| ★★★☆☆ | [#21463](https://github.com/langfuse/langfuse/issues/21463) Failed trace-delete batch actions leave traces undeleted, and nothing retries them | bug, feat-deletion | 0 | 2026-12-03 |
+| ★★★☆☆ | [#21461](https://github.com/langfuse/langfuse/issues/21461) Add-to-dataset batch actions can get stuck, and can duplicate dataset items on retry | bug, feat-datasets | 0 | 2026-12-03 |
+| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 1 | 2026-12-03 |
+| ★★☆☆☆ | [#19006](https://github.com/langfuse/langfuse/issues/19006) fix(worker): prevent OTel data loss, early backfill cursor updates, and stuck batch actions | bug, feat-datasets, feat-otel, feat-experiments, feat-ingestion | 3 | 2026-12-03 |
+| ★★☆☆☆ | [#21462](https://github.com/langfuse/langfuse/issues/21462) DLQ retry records NaN delays and retries failed jobs forever | bug, feat-deletion | 1 | 2026-12-03 |
+| ★★☆☆☆ | [#21460](https://github.com/langfuse/langfuse/issues/21460) Experiment backfill can move its cursor past rows that never reach ClickHouse | bug, feat-datasets, feat-experiments | 1 | 2026-12-03 |
+| ★★☆☆☆ | [#21458](https://github.com/langfuse/langfuse/issues/21458) OTel ingestion drops events silently when Postgres or Redis lookups fail | bug, feat-otel, feat-ingestion | 1 | 2026-12-03 |
+| ★★☆☆☆ | [#21459](https://github.com/langfuse/langfuse/issues/21459) OTel legacy conversion turns Redis and batch-level errors into an empty batch | bug, feat-otel, feat-ingestion | 1 | 2026-12-03 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-02 18:11 UTC, took **161.4s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
+_Last run: 2026-12-03 19:29 UTC, took **121.0s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
