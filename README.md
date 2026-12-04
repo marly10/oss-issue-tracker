@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-03 19:31 UTC_
+_Last updated: 2026-12-04 09:59 UTC_
 
 _Tracking **18** upstream repos, **382** relevant open issues._
 
@@ -136,7 +136,7 @@ _Tracking **18** upstream repos, **382** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, affects_2.20 | 8 | 2026-12-03 |
+| ★★☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, affects_2.20 | 9 | 2026-12-04 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
 | ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
@@ -195,26 +195,26 @@ _Tracking **18** upstream repos, **382** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
+| ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
 | ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-03 |
 | ★★★☆☆ | [#144622](https://github.com/kubernetes/kubernetes/issues/144622) [Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after "should handle streaming timeout" or "Cgroup Driver From CRI ... CRI is outdated" | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-02 |
 | ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 37 | 2026-12-02 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 40 | 2026-12-02 |
 | ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 6 | 2026-11-30 |
 | ★★★☆☆ | [#141200](https://github.com/kubernetes/kubernetes/issues/141200) [Flaking Test] [sig-node] [Feature:GPUDevicePlugin] Sanity test using nvidia-smi [Provider:aws,gce] should run nvidia-smi and cuda-demo-suite [Serial] | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 10 | 2026-11-24 |
-| ★★★☆☆ | [#138149](https://github.com/kubernetes/kubernetes/issues/138149) Migrate DRA components to support granular authorization on status updates | sig/network, sig/node, sig/auth, help wanted, good first issue, triage/accepted, wg/device-management | 99 | 2026-11-18 |
 
 ### [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21463](https://github.com/langfuse/langfuse/issues/21463) Failed trace-delete batch actions leave traces undeleted, and nothing retries them | bug, feat-deletion | 0 | 2026-12-03 |
-| ★★★☆☆ | [#21461](https://github.com/langfuse/langfuse/issues/21461) Add-to-dataset batch actions can get stuck, and can duplicate dataset items on retry | bug, feat-datasets | 0 | 2026-12-03 |
-| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 1 | 2026-12-03 |
-| ★★☆☆☆ | [#19006](https://github.com/langfuse/langfuse/issues/19006) fix(worker): prevent OTel data loss, early backfill cursor updates, and stuck batch actions | bug, feat-datasets, feat-otel, feat-experiments, feat-ingestion | 3 | 2026-12-03 |
-| ★★☆☆☆ | [#21462](https://github.com/langfuse/langfuse/issues/21462) DLQ retry records NaN delays and retries failed jobs forever | bug, feat-deletion | 1 | 2026-12-03 |
-| ★★☆☆☆ | [#21460](https://github.com/langfuse/langfuse/issues/21460) Experiment backfill can move its cursor past rows that never reach ClickHouse | bug, feat-datasets, feat-experiments | 1 | 2026-12-03 |
-| ★★☆☆☆ | [#21458](https://github.com/langfuse/langfuse/issues/21458) OTel ingestion drops events silently when Postgres or Redis lookups fail | bug, feat-otel, feat-ingestion | 1 | 2026-12-03 |
-| ★★☆☆☆ | [#21459](https://github.com/langfuse/langfuse/issues/21459) OTel legacy conversion turns Redis and batch-level errors into an empty batch | bug, feat-otel, feat-ingestion | 1 | 2026-12-03 |
+| ★★☆☆☆ | [#18588](https://github.com/langfuse/langfuse/issues/18588) bug: OTel modality token breakdowns inflate usage totals | bug, 🐞❔ unconfirmed bug, feat-llm-cost-tracking, integration-otel, feat-otel | 3 | 2026-12-04 |
+| ★★☆☆☆ | [#21510](https://github.com/langfuse/langfuse/issues/21510) Sessions: Duration includes idle time between turns without explaining the metric | feat-sessions, improvement | 0 | 2026-12-04 |
+| ★★☆☆☆ | [#19599](https://github.com/langfuse/langfuse/issues/19599) bug(python-sdk): LangChain callback records empty statusMessage for exceptions without a message | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain, stale | 2 | 2026-12-04 |
+| ★★☆☆☆ | [#19594](https://github.com/langfuse/langfuse/issues/19594) bug: dataset schemas over 10,000 characters fail with "Must be a valid JSON Schema" instead of a size error | bug, 🐞❔ unconfirmed bug, feat-datasets, stale | 2 | 2026-12-04 |
+| ★★☆☆☆ | [#19610](https://github.com/langfuse/langfuse/issues/19610) bug(python-sdk): EvaluatorStats score count diverges when duplicating to trace & max_items prematurely halts on deduplicated items | bug, sdk-python, feat-evals, feat-scores, stale | 1 | 2026-12-04 |
+| ★★☆☆☆ | [#21489](https://github.com/langfuse/langfuse/issues/21489) bug: OTel spans with gen_ai.operation.name retrieval or invoke_workflow get the wrong observation type | bug, integration-otel, feat-otel | 1 | 2026-12-04 |
+| ★☆☆☆☆ | [#17906](https://github.com/langfuse/langfuse/issues/17906) Feature request: show selected trace metadata as table columns | tables, feat-tracing, stale, feature | 4 | 2026-12-04 |
+| ★☆☆☆☆ | [#19660](https://github.com/langfuse/langfuse/issues/19660) feature: Use dynamic credentials providers for LLM-as-judge configuration in evals | feat-evals, feat-llm-connections, stale, feature | 1 | 2026-12-04 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -243,11 +243,11 @@ _Tracking **18** upstream repos, **382** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★★ | [#52946](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52946) [pkg/ottl] Comparing two values of the same uncomparable type panics and crashes the collector | bug, good first issue, priority:p0, pkg/ottl | 6 | 2026-11-19 |
+| ★★★★☆ | [#51982](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51982) [receiver/k8sevents] watch stalls forever without logging: RetryWatcher retries every second and the observer never re-lists | bug, help wanted, receiver/k8sevents, internal/k8sinventory | 8 | 2026-12-04 |
 | ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 5 | 2026-12-02 |
 | ★★★★☆ | [#52962](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962) [CI CD] consider running AIX build and tests with a label | help wanted, good first issue, ci-cd | 4 | 2026-12-01 |
 | ★★★★☆ | [#48079](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48079) [pkg/pdatatest] New MTS-focused metric assertion framework | enhancement, help wanted, never stale, pkg/pdatatest | 2 | 2026-11-25 |
 | ★★★★☆ | [#39333](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/39333) Add system.cpu.socket.id and system.cpu.core.id attributes | enhancement, good first issue, receiver/hostmetrics, never stale | 19 | 2026-11-23 |
-| ★★★★☆ | [#51982](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51982) [receiver/k8sevents] watch stalls forever without logging: RetryWatcher retries every second and the observer never re-lists | bug, help wanted, receiver/k8sevents, internal/k8sinventory | 7 | 2026-11-20 |
 | ★★★★☆ | [#52039](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52039) [internal/kafka] Deprecate `AWS_MSK_IAM_OAUTHBEARER` | good first issue, extension/sigv4auth, internal/kafka | 10 | 2026-11-20 |
 | ★★★★☆ | [#53398](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53398) [receiver/solace] Unmaintained component | help wanted, unmaintained | 0 | 2026-11-20 |
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **382** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-03 19:29 UTC, took **121.0s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
+_Last run: 2026-12-04 09:57 UTC, took **110.8s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
