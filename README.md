@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-04 18:46 UTC_
+_Last updated: 2026-12-05 01:25 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -123,26 +123,26 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#5376](https://github.com/ansible-collections/community.general/issues/5376) scaleway_sshkey and other account related modules are broken (api change on scaleway side) | bug, module, has_pr, plugins, cloud, packaging, language | 4 | 2026-12-03 |
-| ★★☆☆☆ | [#4102](https://github.com/ansible-collections/community.general/issues/4102) ldap_search reports 'SASL(-4): no mechanism available: ' if bind_dn is missing | bug, module, has_pr, plugins, net_tools | 7 | 2026-12-02 |
-| ★★☆☆☆ | [#13442](https://github.com/ansible-collections/community.general/issues/13442) datadog_monitor: always reports changed on update, the API response has new keys | bug, module, plugins, needs_maintainer | 1 | 2026-12-01 |
-| ★☆☆☆☆ | [#5211](https://github.com/ansible-collections/community.general/issues/5211) apache2_module: support RedHat-based distributions | feature, module | 8 | 2026-12-03 |
-| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 8 | 2026-12-02 |
-| ★☆☆☆☆ | [#12986](https://github.com/ansible-collections/community.general/issues/12986) [Feature Request] ipa_sysaccount: Add way to control FreeIPA system accounts | feature | 3 | 2026-12-01 |
-| ★☆☆☆☆ | [#11482](https://github.com/ansible-collections/community.general/issues/11482) Releasing, Versioning and Deprecation (2/N) | admin | 18 | 2026-11-30 |
-| ★☆☆☆☆ | [#3773](https://github.com/ansible-collections/community.general/issues/3773) Add `--allow-untrusted` to `apk add` so that local apks can be installed | feature, module, plugins, os, packaging | 9 | 2026-11-30 |
+| ★★☆☆☆ | [#6670](https://github.com/ansible-collections/community.general/issues/6670) Incorrect group_name validation in lxd dynamic inventory plugin | bug, connection, has_pr, plugins | 8 | 2026-12-04 |
+| ★★☆☆☆ | [#6971](https://github.com/ansible-collections/community.general/issues/6971) dnsmadeeasy.py get domain error simple playbook | bug, module, has_pr, plugins | 4 | 2026-12-04 |
+| ★★☆☆☆ | [#6290](https://github.com/ansible-collections/community.general/issues/6290) pacman: Install of group base-devel does not install member package make | bug, module, has_pr, plugins, os, packaging | 10 | 2026-12-04 |
+| ★★☆☆☆ | [#6764](https://github.com/ansible-collections/community.general/issues/6764) redfish_info: Does not support resource_id parameter | bug, module, has_pr, plugins | 8 | 2026-12-04 |
+| ★★☆☆☆ | [#6297](https://github.com/ansible-collections/community.general/issues/6297) ini_file: New file is created with an empty line at the top | bug, module, needs_info, plugins, files | 8 | 2026-12-04 |
+| ★★☆☆☆ | [#6363](https://github.com/ansible-collections/community.general/issues/6363) parted: Creation and labeling of partition is not idempotent | bug, module, needs_info, plugins, system | 8 | 2026-12-04 |
+| ★★☆☆☆ | [#6101](https://github.com/ansible-collections/community.general/issues/6101) terraform: workspace creation is now broken | bug, module, has_pr, needs_info, plugins, cloud | 6 | 2026-12-04 |
+| ★☆☆☆☆ | [#6756](https://github.com/ansible-collections/community.general/issues/6756) alternatives: should always change the link from auto to manual mode - never ported over to community.general | bug, module, has_pr, plugins | 18 | 2026-12-04 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, affects_2.20 | 10 | 2026-12-04 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
 | ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
 | ★★☆☆☆ | [#87031](https://github.com/ansible/ansible/issues/87031) 2.21.0 regresses in sandboxed environments that block Unix-domain socket creation | bug, has_pr, P3, affects_2.21 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#88015](https://github.com/ansible/ansible/issues/88015) git now rejects branch names containing parentheses | module, needs_triage, bug, has_pr, affects_2.21 | 1 | 2026-12-02 |
 | ★★☆☆☆ | [#88008](https://github.com/ansible/ansible/issues/88008) ansible 2.21.5/6/7 break ansible-doc -l | bug, affects_2.21 | 4 | 2026-12-02 |
+| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 11 | 2026-12-05 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 4 | 2026-12-03 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -207,12 +207,12 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21578](https://github.com/langfuse/langfuse/issues/21578) bug: codex-auto-review spuriously added to /v1/models for custom OpenAI endpoints | bug, 🐞❔ unconfirmed bug, feat-models | 0 | 2026-12-04 |
 | ★★★☆☆ | [#19861](https://github.com/langfuse/langfuse/issues/19861) bug: OpenCode skill loads are not recognized because its skill tool passes `id` | bug, AI commented, feat-skill-management, difficulty, integration-opencode | 0 | 2026-12-04 |
+| ★★☆☆☆ | [#21575](https://github.com/langfuse/langfuse/issues/21575) Self-hosted Topics: traces with >1M-char transcripts are silently dropped before LANGFUSE_TOPICS_MAX_INPUT_CHARACTERS applies; terminal input_too_large has no recovery path | bug, feat-tracing | 3 | 2026-12-04 |
 | ★★☆☆☆ | [#21510](https://github.com/langfuse/langfuse/issues/21510) Sessions: Duration includes idle time between turns without explaining the metric | feat-sessions, improvement | 0 | 2026-12-04 |
 | ★★☆☆☆ | [#21542](https://github.com/langfuse/langfuse/issues/21542) feat(postgres): support AWS IAM database authentication for RDS and Aurora | self-hosting, feature, infra | 0 | 2026-12-04 |
 | ★★☆☆☆ | [#18588](https://github.com/langfuse/langfuse/issues/18588) bug: OTel modality token breakdowns inflate usage totals | bug, 🐞❔ unconfirmed bug, feat-llm-cost-tracking, integration-otel, feat-otel | 3 | 2026-12-04 |
-| ★★☆☆☆ | [#19599](https://github.com/langfuse/langfuse/issues/19599) bug(python-sdk): LangChain callback records empty statusMessage for exceptions without a message | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain, stale | 2 | 2026-12-04 |
-| ★★☆☆☆ | [#19594](https://github.com/langfuse/langfuse/issues/19594) bug: dataset schemas over 10,000 characters fail with "Must be a valid JSON Schema" instead of a size error | bug, 🐞❔ unconfirmed bug, feat-datasets, stale | 2 | 2026-12-04 |
 | ★☆☆☆☆ | [#21322](https://github.com/langfuse/langfuse/issues/21322) feat(ai-gateway): moderation guardrail backed by a gateway connection for OpenAI-compatible hosts | feat-llm-connections, feature | 3 | 2026-12-04 |
 | ★☆☆☆☆ | [#17906](https://github.com/langfuse/langfuse/issues/17906) Feature request: show selected trace metadata as table columns | tables, feat-tracing, stale, feature | 4 | 2026-12-04 |
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-04 18:44 UTC, took **130.3s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
+_Last run: 2026-12-05 01:23 UTC, took **96.9s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
