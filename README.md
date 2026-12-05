@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-05 01:25 UTC_
+_Last updated: 2026-12-05 09:19 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -123,25 +123,25 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#7692](https://github.com/ansible-collections/community.general/issues/7692) ipa_sudo_rules: cannot create body deny command and command category in the same rule | bug, has_pr, needs_info, docs_fragments, plugins | 4 | 2026-12-05 |
+| ★★☆☆☆ | [#7393](https://github.com/ansible-collections/community.general/issues/7393) lxd_container: cannot connect to the LXD server | bug, module, has_pr, traceback, plugins | 4 | 2026-12-05 |
+| ★★☆☆☆ | [#7619](https://github.com/ansible-collections/community.general/issues/7619) Consider renaming the dig lookup | bug, lookup, has_pr, plugins | 9 | 2026-12-05 |
+| ★★☆☆☆ | [#7647](https://github.com/ansible-collections/community.general/issues/7647) Adding LDAP modules with ldap_entry fails when module already exists | bug, module, traceback, plugins | 6 | 2026-12-05 |
 | ★★☆☆☆ | [#6670](https://github.com/ansible-collections/community.general/issues/6670) Incorrect group_name validation in lxd dynamic inventory plugin | bug, connection, has_pr, plugins | 8 | 2026-12-04 |
 | ★★☆☆☆ | [#6971](https://github.com/ansible-collections/community.general/issues/6971) dnsmadeeasy.py get domain error simple playbook | bug, module, has_pr, plugins | 4 | 2026-12-04 |
 | ★★☆☆☆ | [#6290](https://github.com/ansible-collections/community.general/issues/6290) pacman: Install of group base-devel does not install member package make | bug, module, has_pr, plugins, os, packaging | 10 | 2026-12-04 |
-| ★★☆☆☆ | [#6764](https://github.com/ansible-collections/community.general/issues/6764) redfish_info: Does not support resource_id parameter | bug, module, has_pr, plugins | 8 | 2026-12-04 |
-| ★★☆☆☆ | [#6297](https://github.com/ansible-collections/community.general/issues/6297) ini_file: New file is created with an empty line at the top | bug, module, needs_info, plugins, files | 8 | 2026-12-04 |
-| ★★☆☆☆ | [#6363](https://github.com/ansible-collections/community.general/issues/6363) parted: Creation and labeling of partition is not idempotent | bug, module, needs_info, plugins, system | 8 | 2026-12-04 |
-| ★★☆☆☆ | [#6101](https://github.com/ansible-collections/community.general/issues/6101) terraform: workspace creation is now broken | bug, module, has_pr, needs_info, plugins, cloud | 6 | 2026-12-04 |
 | ★☆☆☆☆ | [#6756](https://github.com/ansible-collections/community.general/issues/6756) alternatives: should always change the link from auto to manual mode - never ported over to community.general | bug, module, has_pr, plugins | 18 | 2026-12-04 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, P3, verified, affects_2.16 | 4 | 2026-12-05 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
 | ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
 | ★★☆☆☆ | [#87031](https://github.com/ansible/ansible/issues/87031) 2.21.0 regresses in sandboxed environments that block Unix-domain socket creation | bug, has_pr, P3, affects_2.21 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#88015](https://github.com/ansible/ansible/issues/88015) git now rejects branch names containing parentheses | module, needs_triage, bug, has_pr, affects_2.21 | 1 | 2026-12-02 |
-| ★★☆☆☆ | [#88008](https://github.com/ansible/ansible/issues/88008) ansible 2.21.5/6/7 break ansible-doc -l | bug, affects_2.21 | 4 | 2026-12-02 |
 | ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 11 | 2026-12-05 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 4 | 2026-12-03 |
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-04 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-05 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21588](https://github.com/langfuse/langfuse/issues/21588) bug: CSV import preselects the same column for two fields | bug, feat-datasets | 0 | 2026-12-05 |
+| ★★★☆☆ | [#21586](https://github.com/langfuse/langfuse/issues/21586) bug: surrounding whitespace lets prompt and dataset names start or end with a slash | bug, feat-prompt-management, feat-datasets | 0 | 2026-12-05 |
+| ★★★☆☆ | [#21583](https://github.com/langfuse/langfuse/issues/21583) bug: v2 observations API accepts a decimal or empty limit | bug, feat-api | 0 | 2026-12-05 |
+| ★★★☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 0 | 2026-12-05 |
 | ★★★☆☆ | [#21578](https://github.com/langfuse/langfuse/issues/21578) bug: codex-auto-review spuriously added to /v1/models for custom OpenAI endpoints | bug, 🐞❔ unconfirmed bug, feat-models | 0 | 2026-12-04 |
-| ★★★☆☆ | [#19861](https://github.com/langfuse/langfuse/issues/19861) bug: OpenCode skill loads are not recognized because its skill tool passes `id` | bug, AI commented, feat-skill-management, difficulty, integration-opencode | 0 | 2026-12-04 |
-| ★★☆☆☆ | [#21575](https://github.com/langfuse/langfuse/issues/21575) Self-hosted Topics: traces with >1M-char transcripts are silently dropped before LANGFUSE_TOPICS_MAX_INPUT_CHARACTERS applies; terminal input_too_large has no recovery path | bug, feat-tracing | 3 | 2026-12-04 |
-| ★★☆☆☆ | [#21510](https://github.com/langfuse/langfuse/issues/21510) Sessions: Duration includes idle time between turns without explaining the metric | feat-sessions, improvement | 0 | 2026-12-04 |
-| ★★☆☆☆ | [#21542](https://github.com/langfuse/langfuse/issues/21542) feat(postgres): support AWS IAM database authentication for RDS and Aurora | self-hosting, feature, infra | 0 | 2026-12-04 |
-| ★★☆☆☆ | [#18588](https://github.com/langfuse/langfuse/issues/18588) bug: OTel modality token breakdowns inflate usage totals | bug, 🐞❔ unconfirmed bug, feat-llm-cost-tracking, integration-otel, feat-otel | 3 | 2026-12-04 |
-| ★☆☆☆☆ | [#21322](https://github.com/langfuse/langfuse/issues/21322) feat(ai-gateway): moderation guardrail backed by a gateway connection for OpenAI-compatible hosts | feat-llm-connections, feature | 3 | 2026-12-04 |
-| ★☆☆☆☆ | [#17906](https://github.com/langfuse/langfuse/issues/17906) Feature request: show selected trace metadata as table columns | tables, feat-tracing, stale, feature | 4 | 2026-12-04 |
+| ★★☆☆☆ | [#19599](https://github.com/langfuse/langfuse/issues/19599) bug(python-sdk): LangChain callback records empty statusMessage for exceptions without a message | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain | 2 | 2026-12-05 |
+| ★★☆☆☆ | [#19728](https://github.com/langfuse/langfuse/issues/19728) bug: numeric-only inputs disappear from Formatted trace and session previews | bug, feat-sessions, stale, AI commented, difficulty | 1 | 2026-12-05 |
+| ★★☆☆☆ | [#19735](https://github.com/langfuse/langfuse/issues/19735) bug: Session Timeline drops the model's reply on OpenRouter Broadcast traces | bug, feat-sessions, feat-tracing, stale | 2 | 2026-12-05 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-05 01:23 UTC, took **96.9s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-05 09:17 UTC, took **92.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
