@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-06 00:00 UTC_
+_Last updated: 2026-12-06 06:17 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#8615](https://github.com/ansible-collections/community.general/issues/8615) redfish_command: where can I see module entire action list? | bug, module, has_pr | 8 | 2026-12-06 |
+| ★★☆☆☆ | [#8362](https://github.com/ansible-collections/community.general/issues/8362) Jira module interacting with a Jira Servicedesk api? | bug, module, needs_info, traceback, plugins | 7 | 2026-12-06 |
+| ★★☆☆☆ | [#8279](https://github.com/ansible-collections/community.general/issues/8279) xcc_redfish_command: Returned value not as useful as using uri module | bug, module, has_pr, plugins | 9 | 2026-12-06 |
 | ★★☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 10 | 2026-12-05 |
 | ★★☆☆☆ | [#8213](https://github.com/ansible-collections/community.general/issues/8213) Linode dynamic inventory plugin fails with ip_style=api due to missing ipv6 pools | bug, has_pr, inventory, traceback, plugins, cloud | 8 | 2026-12-05 |
 | ★★☆☆☆ | [#7733](https://github.com/ansible-collections/community.general/issues/7733) ssh_config: Wildcard "*" host is not idempotent | bug, module, has_pr, plugins | 4 | 2026-12-05 |
 | ★★☆☆☆ | [#7691](https://github.com/ansible-collections/community.general/issues/7691) jenkins_job: validate_certs not respected | bug, module, has_pr, traceback, plugins | 8 | 2026-12-05 |
-| ★★☆☆☆ | [#7753](https://github.com/ansible-collections/community.general/issues/7753) ilo_redfish_config SetNTPServers "key error" | bug, module, traceback, plugins | 5 | 2026-12-05 |
-| ★★☆☆☆ | [#7619](https://github.com/ansible-collections/community.general/issues/7619) Consider renaming the dig lookup | bug, lookup, has_pr, plugins | 10 | 2026-12-05 |
-| ★★☆☆☆ | [#7692](https://github.com/ansible-collections/community.general/issues/7692) ipa_sudo_rules: cannot create body deny command and command category in the same rule | bug, has_pr, needs_info, docs_fragments, plugins | 4 | 2026-12-05 |
-| ★★☆☆☆ | [#7393](https://github.com/ansible-collections/community.general/issues/7393) lxd_container: cannot connect to the LXD server | bug, module, has_pr, traceback, plugins | 4 | 2026-12-05 |
+| ★☆☆☆☆ | [#8481](https://github.com/ansible-collections/community.general/issues/8481) Parted won't resize in use partition | feature, module, plugins | 8 | 2026-12-06 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -207,10 +207,10 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21600](https://github.com/langfuse/langfuse/issues/21600) bug(sdk-python): LangGraph interrupt and resume still create two traces with a real graph | bug, sdk-python, integration-langchain | 0 | 2026-12-06 |
 | ★★★☆☆ | [#21595](https://github.com/langfuse/langfuse/issues/21595) bug: trace detail header shows one observation's tags, not the union the server uses since #18864 | bug, feat-tracing | 0 | 2026-12-05 |
-| ★★★☆☆ | [#21588](https://github.com/langfuse/langfuse/issues/21588) bug: CSV import preselects the same column for two fields | bug, feat-datasets | 0 | 2026-12-05 |
-| ★★★☆☆ | [#21586](https://github.com/langfuse/langfuse/issues/21586) bug: surrounding whitespace lets prompt and dataset names start or end with a slash | bug, feat-prompt-management, feat-datasets | 0 | 2026-12-05 |
-| ★★★☆☆ | [#21583](https://github.com/langfuse/langfuse/issues/21583) bug: v2 observations API accepts a decimal or empty limit | bug, feat-api | 0 | 2026-12-05 |
+| ★★☆☆☆ | [#19478](https://github.com/langfuse/langfuse/issues/19478) bug: Project sentinel redirects to a stale scheme on the same hostname | bug, feat-auth, stale, ready-for-agent | 1 | 2026-12-06 |
+| ★★☆☆☆ | [#19545](https://github.com/langfuse/langfuse/issues/19545) bug: Codex skill tags match paths in commands that do not invoke a skill | bug, stale, Agent Skills, feat-skill-management | 3 | 2026-12-06 |
 | ★★☆☆☆ | [#21594](https://github.com/langfuse/langfuse/issues/21594) docs: Add AgentStack verified community badge to README | improvement, documentation | 0 | 2026-12-05 |
 | ★★☆☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 1 | 2026-12-05 |
 | ★★☆☆☆ | [#10163](https://github.com/langfuse/langfuse/issues/10163) bug: traces from langchain batch method appear nested | bug | 6 | 2026-12-05 |
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-05 23:58 UTC, took **92.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-06 06:16 UTC, took **91.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
