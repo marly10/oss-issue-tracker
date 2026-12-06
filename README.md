@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-05 18:10 UTC_
+_Last updated: 2026-12-06 00:00 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 10 | 2026-12-05 |
+| ★★☆☆☆ | [#8213](https://github.com/ansible-collections/community.general/issues/8213) Linode dynamic inventory plugin fails with ip_style=api due to missing ipv6 pools | bug, has_pr, inventory, traceback, plugins, cloud | 8 | 2026-12-05 |
+| ★★☆☆☆ | [#7733](https://github.com/ansible-collections/community.general/issues/7733) ssh_config: Wildcard "*" host is not idempotent | bug, module, has_pr, plugins | 4 | 2026-12-05 |
+| ★★☆☆☆ | [#7691](https://github.com/ansible-collections/community.general/issues/7691) jenkins_job: validate_certs not respected | bug, module, has_pr, traceback, plugins | 8 | 2026-12-05 |
+| ★★☆☆☆ | [#7753](https://github.com/ansible-collections/community.general/issues/7753) ilo_redfish_config SetNTPServers "key error" | bug, module, traceback, plugins | 5 | 2026-12-05 |
 | ★★☆☆☆ | [#7619](https://github.com/ansible-collections/community.general/issues/7619) Consider renaming the dig lookup | bug, lookup, has_pr, plugins | 10 | 2026-12-05 |
 | ★★☆☆☆ | [#7692](https://github.com/ansible-collections/community.general/issues/7692) ipa_sudo_rules: cannot create body deny command and command category in the same rule | bug, has_pr, needs_info, docs_fragments, plugins | 4 | 2026-12-05 |
 | ★★☆☆☆ | [#7393](https://github.com/ansible-collections/community.general/issues/7393) lxd_container: cannot connect to the LXD server | bug, module, has_pr, traceback, plugins | 4 | 2026-12-05 |
-| ★★☆☆☆ | [#7647](https://github.com/ansible-collections/community.general/issues/7647) Adding LDAP modules with ldap_entry fails when module already exists | bug, module, traceback, plugins | 6 | 2026-12-05 |
-| ★★☆☆☆ | [#6764](https://github.com/ansible-collections/community.general/issues/6764) redfish_info: Does not support resource_id parameter | bug, module, has_pr, plugins | 8 | 2026-12-04 |
-| ★★☆☆☆ | [#6297](https://github.com/ansible-collections/community.general/issues/6297) ini_file: New file is created with an empty line at the top | bug, module, needs_info, plugins, files | 8 | 2026-12-04 |
-| ★★☆☆☆ | [#6363](https://github.com/ansible-collections/community.general/issues/6363) parted: Creation and labeling of partition is not idempotent | bug, module, needs_info, plugins, system | 8 | 2026-12-04 |
-| ★★☆☆☆ | [#6101](https://github.com/ansible-collections/community.general/issues/6101) terraform: workspace creation is now broken | bug, module, has_pr, needs_info, plugins, cloud | 6 | 2026-12-04 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21595](https://github.com/langfuse/langfuse/issues/21595) bug: trace detail header shows one observation's tags, not the union the server uses since #18864 | bug, feat-tracing | 0 | 2026-12-05 |
 | ★★★☆☆ | [#21588](https://github.com/langfuse/langfuse/issues/21588) bug: CSV import preselects the same column for two fields | bug, feat-datasets | 0 | 2026-12-05 |
 | ★★★☆☆ | [#21586](https://github.com/langfuse/langfuse/issues/21586) bug: surrounding whitespace lets prompt and dataset names start or end with a slash | bug, feat-prompt-management, feat-datasets | 0 | 2026-12-05 |
 | ★★★☆☆ | [#21583](https://github.com/langfuse/langfuse/issues/21583) bug: v2 observations API accepts a decimal or empty limit | bug, feat-api | 0 | 2026-12-05 |
-| ★★★☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 0 | 2026-12-05 |
+| ★★☆☆☆ | [#21594](https://github.com/langfuse/langfuse/issues/21594) docs: Add AgentStack verified community badge to README | improvement, documentation | 0 | 2026-12-05 |
+| ★★☆☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 1 | 2026-12-05 |
 | ★★☆☆☆ | [#10163](https://github.com/langfuse/langfuse/issues/10163) bug: traces from langchain batch method appear nested | bug | 6 | 2026-12-05 |
 | ★★☆☆☆ | [#21578](https://github.com/langfuse/langfuse/issues/21578) bug: codex-auto-review spuriously added to /v1/models for custom OpenAI endpoints | bug, 🐞❔ unconfirmed bug, feat-models | 1 | 2026-12-05 |
-| ★★☆☆☆ | [#19599](https://github.com/langfuse/langfuse/issues/19599) bug(python-sdk): LangChain callback records empty statusMessage for exceptions without a message | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain | 2 | 2026-12-05 |
-| ★★☆☆☆ | [#19728](https://github.com/langfuse/langfuse/issues/19728) bug: numeric-only inputs disappear from Formatted trace and session previews | bug, feat-sessions, stale, AI commented, difficulty | 1 | 2026-12-05 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-05 18:08 UTC, took **97.5s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-05 23:58 UTC, took **92.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
