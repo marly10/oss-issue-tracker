@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-06 15:45 UTC_
+_Last updated: 2026-12-06 22:30 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#8980](https://github.com/ansible-collections/community.general/issues/8980) incus conn plugin: Intermittent Issues with Temporary Directory Creation and Connection Drops | bug, needs_info | 10 | 2026-12-06 |
 | ★★☆☆☆ | [#4113](https://github.com/ansible-collections/community.general/issues/4113) jenkins_job fails with Jenkins 2.319.x due to: Unable to create job, Error in request. Possibly authentication failed [403] | bug, module, needs_info, traceback, plugins, web_infrastructure | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#4383](https://github.com/ansible-collections/community.general/issues/4383) The nmcli routes functions are not idempotent. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#8901](https://github.com/ansible-collections/community.general/issues/8901) lvg: resizing existing pv doesn't work against Ubuntu 24.04 | bug, module, needs_info, plugins | 4 | 2026-12-06 |
-| ★★☆☆☆ | [#8980](https://github.com/ansible-collections/community.general/issues/8980) incus conn plugin: Intermittent Issues with Temporary Directory Creation and Connection Drops | bug, needs_info | 9 | 2026-12-06 |
-| ★★☆☆☆ | [#8810](https://github.com/ansible-collections/community.general/issues/8810) vdo: no longer works in RHEL 9 | bug, module, has_pr, plugins | 3 | 2026-12-06 |
+| ★☆☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 11 | 2026-12-06 |
 | ★☆☆☆☆ | [#13497](https://github.com/ansible-collections/community.general/issues/13497) from_prettytable filter plugin: support Unicode box-drawing tables | feature, filter, plugins | 1 | 2026-12-06 |
 | ★☆☆☆☆ | [#12029](https://github.com/ansible-collections/community.general/issues/12029) Deprecate xml module's `print_match`, `count`, and `content` options | feature, module, has_pr, plugins | 3 | 2026-12-06 |
 | ★☆☆☆☆ | [#8690](https://github.com/ansible-collections/community.general/issues/8690) bitwarden-lookup failing to check session status | bug, has_pr | 12 | 2026-12-06 |
@@ -136,7 +136,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 4 | 2026-12-06 |
+| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
 | ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
@@ -207,13 +207,13 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21600](https://github.com/langfuse/langfuse/issues/21600) bug(sdk-python): LangGraph interrupt and resume still create two traces with a real graph | bug, sdk-python, integration-langchain | 0 | 2026-12-06 |
-| ★★★☆☆ | [#21595](https://github.com/langfuse/langfuse/issues/21595) bug: trace detail header shows one observation's tags, not the union the server uses since #18864 | bug, feat-tracing | 0 | 2026-12-05 |
+| ★★★☆☆ | [#21612](https://github.com/langfuse/langfuse/issues/21612) bug: comment search misses text with _, #, * or ~ and link URLs | bug, feat-comments | 0 | 2026-12-06 |
+| ★★★☆☆ | [#21609](https://github.com/langfuse/langfuse/issues/21609) bug: evaluator variable mapping resolves keys like @type, * or a,b to the wrong value | bug, feat-evals | 0 | 2026-12-06 |
+| ★★★☆☆ | [#21607](https://github.com/langfuse/langfuse/issues/21607) bug: SCIM /Users list mishandles startIndex below 1 and count of 0 or less | bug, feat-scim | 0 | 2026-12-06 |
 | ★★☆☆☆ | [#21303](https://github.com/langfuse/langfuse/issues/21303) bug: worker logs MaxListenersExceededWarning on every GCS read (@google-cloud/storage 8.x) | bug, self-hosting, feat-blob-storage-export | 2 | 2026-12-06 |
 | ★★☆☆☆ | [#21462](https://github.com/langfuse/langfuse/issues/21462) DLQ retry records NaN delays and retries failed jobs forever | bug, feat-deletion | 3 | 2026-12-06 |
 | ★★☆☆☆ | [#21586](https://github.com/langfuse/langfuse/issues/21586) bug: surrounding whitespace lets prompt and dataset names start or end with a slash | bug, feat-prompt-management, feat-datasets | 1 | 2026-12-06 |
-| ★★☆☆☆ | [#19478](https://github.com/langfuse/langfuse/issues/19478) bug: Project sentinel redirects to a stale scheme on the same hostname | bug, feat-auth, stale, ready-for-agent | 1 | 2026-12-06 |
-| ★★☆☆☆ | [#19545](https://github.com/langfuse/langfuse/issues/19545) bug: Codex skill tags match paths in commands that do not invoke a skill | bug, stale, Agent Skills, feat-skill-management | 3 | 2026-12-06 |
+| ★☆☆☆☆ | [#21604](https://github.com/langfuse/langfuse/issues/21604) [Feature Request] opencode-observability-plugin: emit agent skill telemetry (v4 skill fields: skillNamesAvailable / skillsNamesLoaded / skillFilesLoaded / skillVersionsAvailable) | feat-agents, feature, feat-skill-management, integration-opencode | 1 | 2026-12-06 |
 | ★☆☆☆☆ | [#21510](https://github.com/langfuse/langfuse/issues/21510) Sessions: Duration includes idle time between turns without explaining the metric | feat-sessions, improvement | 1 | 2026-12-06 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-06 15:43 UTC, took **96.0s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-06 22:28 UTC, took **95.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
