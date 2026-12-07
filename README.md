@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-07 03:45 UTC_
+_Last updated: 2026-12-07 14:16 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -123,26 +123,26 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13517](https://github.com/ansible-collections/community.general/issues/13517) parted: `resize: true` with `part_end: 100%` reports changed on every run for 25 × 2^n GiB disks | bug, module, plugins | 2 | 2026-12-07 |
 | ★★☆☆☆ | [#8980](https://github.com/ansible-collections/community.general/issues/8980) incus conn plugin: Intermittent Issues with Temporary Directory Creation and Connection Drops | bug, needs_info | 10 | 2026-12-06 |
 | ★★☆☆☆ | [#4113](https://github.com/ansible-collections/community.general/issues/4113) jenkins_job fails with Jenkins 2.319.x due to: Unable to create job, Error in request. Possibly authentication failed [403] | bug, module, needs_info, traceback, plugins, web_infrastructure | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#4383](https://github.com/ansible-collections/community.general/issues/4383) The nmcli routes functions are not idempotent. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#8901](https://github.com/ansible-collections/community.general/issues/8901) lvg: resizing existing pv doesn't work against Ubuntu 24.04 | bug, module, needs_info, plugins | 4 | 2026-12-06 |
-| ★☆☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 11 | 2026-12-06 |
+| ★☆☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 12 | 2026-12-07 |
 | ★☆☆☆☆ | [#13497](https://github.com/ansible-collections/community.general/issues/13497) from_prettytable filter plugin: support Unicode box-drawing tables | feature, filter, plugins | 1 | 2026-12-06 |
 | ★☆☆☆☆ | [#12029](https://github.com/ansible-collections/community.general/issues/12029) Deprecate xml module's `print_match`, `count`, and `content` options | feature, module, has_pr, plugins | 3 | 2026-12-06 |
-| ★☆☆☆☆ | [#8690](https://github.com/ansible-collections/community.general/issues/8690) bitwarden-lookup failing to check session status | bug, has_pr | 12 | 2026-12-06 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#78222](https://github.com/ansible/ansible/issues/78222) ansible.builtin.user return SUCCESS when password_expire_min is still wrong | module, bug, has_pr, P3, verified, affects_2.14 | 1 | 2026-12-07 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
 | ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
 | ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
 | ★★☆☆☆ | [#87031](https://github.com/ansible/ansible/issues/87031) 2.21.0 regresses in sandboxed environments that block Unix-domain socket creation | bug, has_pr, P3, affects_2.21 | 3 | 2026-12-03 |
-| ★★☆☆☆ | [#88015](https://github.com/ansible/ansible/issues/88015) git now rejects branch names containing parentheses | module, needs_triage, bug, has_pr, affects_2.21 | 1 | 2026-12-02 |
-| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 11 | 2026-12-05 |
+| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 12 | 2026-12-07 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 4 | 2026-12-03 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21612](https://github.com/langfuse/langfuse/issues/21612) bug: comment search misses text with _, #, * or ~ and link URLs | bug, feat-comments | 0 | 2026-12-06 |
-| ★★★☆☆ | [#21609](https://github.com/langfuse/langfuse/issues/21609) bug: evaluator variable mapping resolves keys like @type, * or a,b to the wrong value | bug, feat-evals | 0 | 2026-12-06 |
-| ★★★☆☆ | [#21607](https://github.com/langfuse/langfuse/issues/21607) bug: SCIM /Users list mishandles startIndex below 1 and count of 0 or less | bug, feat-scim | 0 | 2026-12-06 |
-| ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, stale, AI commented, difficulty | 2 | 2026-12-07 |
-| ★★☆☆☆ | [#21303](https://github.com/langfuse/langfuse/issues/21303) bug: worker logs MaxListenersExceededWarning on every GCS read (@google-cloud/storage 8.x) | bug, self-hosting, feat-blob-storage-export | 2 | 2026-12-06 |
-| ★★☆☆☆ | [#21462](https://github.com/langfuse/langfuse/issues/21462) DLQ retry records NaN delays and retries failed jobs forever | bug, feat-deletion | 3 | 2026-12-06 |
-| ★☆☆☆☆ | [#21604](https://github.com/langfuse/langfuse/issues/21604) [Feature Request] opencode-observability-plugin: emit agent skill telemetry (v4 skill fields: skillNamesAvailable / skillsNamesLoaded / skillFilesLoaded / skillVersionsAvailable) | feat-agents, feature, feat-skill-management, integration-opencode | 1 | 2026-12-06 |
-| ★☆☆☆☆ | [#21510](https://github.com/langfuse/langfuse/issues/21510) Sessions: Duration includes idle time between turns without explaining the metric | feat-sessions, improvement | 1 | 2026-12-06 |
+| ★★★☆☆ | [#21634](https://github.com/langfuse/langfuse/issues/21634) bug: tool calls are not extracted from gen_ai.output.messages (OTel GenAI parts), Agent Dashboard shows 0 tool calls with AI SDK v7 | bug, integration-otel, feat-otel, feat-ingestion | 0 | 2026-12-07 |
+| ★★☆☆☆ | [#21636](https://github.com/langfuse/langfuse/issues/21636) Greedy Unicode escape decoder combines a high surrogate with a low surrogate lacking a backslash | bug, feat-core | 2 | 2026-12-07 |
+| ★★☆☆☆ | [#19357](https://github.com/langfuse/langfuse/issues/19357) bug: ClickhouseWriter loses requeued rows on worker shutdown | bug, 🐞❔ unconfirmed bug, stale, feat-ingestion, [Core] ClickHouse database | 1 | 2026-12-07 |
+| ★★☆☆☆ | [#17991](https://github.com/langfuse/langfuse/issues/17991) bug: out-of-range usage value fails the shared ClickHouse insert and drops other projects' events | bug, integration-otel, feat-ingestion, [Core] ClickHouse database | 1 | 2026-12-07 |
+| ★★☆☆☆ | [#21609](https://github.com/langfuse/langfuse/issues/21609) bug: evaluator variable mapping resolves keys like @type, * or a,b to the wrong value | bug, feat-evals | 1 | 2026-12-07 |
+| ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, stale, AI commented, difficulty | 3 | 2026-12-07 |
+| ★★☆☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 2 | 2026-12-07 |
+| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 2 | 2026-12-07 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-07 03:43 UTC, took **100.4s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-07 14:15 UTC, took **117.6s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
