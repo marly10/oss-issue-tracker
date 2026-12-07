@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-06 22:30 UTC_
+_Last updated: 2026-12-07 03:45 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-06 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-07 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
@@ -210,9 +210,9 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 | ★★★☆☆ | [#21612](https://github.com/langfuse/langfuse/issues/21612) bug: comment search misses text with _, #, * or ~ and link URLs | bug, feat-comments | 0 | 2026-12-06 |
 | ★★★☆☆ | [#21609](https://github.com/langfuse/langfuse/issues/21609) bug: evaluator variable mapping resolves keys like @type, * or a,b to the wrong value | bug, feat-evals | 0 | 2026-12-06 |
 | ★★★☆☆ | [#21607](https://github.com/langfuse/langfuse/issues/21607) bug: SCIM /Users list mishandles startIndex below 1 and count of 0 or less | bug, feat-scim | 0 | 2026-12-06 |
+| ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, stale, AI commented, difficulty | 2 | 2026-12-07 |
 | ★★☆☆☆ | [#21303](https://github.com/langfuse/langfuse/issues/21303) bug: worker logs MaxListenersExceededWarning on every GCS read (@google-cloud/storage 8.x) | bug, self-hosting, feat-blob-storage-export | 2 | 2026-12-06 |
 | ★★☆☆☆ | [#21462](https://github.com/langfuse/langfuse/issues/21462) DLQ retry records NaN delays and retries failed jobs forever | bug, feat-deletion | 3 | 2026-12-06 |
-| ★★☆☆☆ | [#21586](https://github.com/langfuse/langfuse/issues/21586) bug: surrounding whitespace lets prompt and dataset names start or end with a slash | bug, feat-prompt-management, feat-datasets | 1 | 2026-12-06 |
 | ★☆☆☆☆ | [#21604](https://github.com/langfuse/langfuse/issues/21604) [Feature Request] opencode-observability-plugin: emit agent skill telemetry (v4 skill fields: skillNamesAvailable / skillsNamesLoaded / skillFilesLoaded / skillVersionsAvailable) | feat-agents, feature, feat-skill-management, integration-opencode | 1 | 2026-12-06 |
 | ★☆☆☆☆ | [#21510](https://github.com/langfuse/langfuse/issues/21510) Sessions: Duration includes idle time between turns without explaining the metric | feat-sessions, improvement | 1 | 2026-12-06 |
 
@@ -256,13 +256,13 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#13140](https://github.com/prometheus/prometheus/issues/13140) openstack_sd_config: be able to pass a list of regions | help wanted, component/service discovery, priority/P3, kind/feature | 6 | 2026-12-06 |
 | ★★★☆☆ | [#20711](https://github.com/prometheus/prometheus/issues/20711) scrape: classic histograms converted to NHCB get the timestamp of the following series | help wanted, kind/bug, component/scraping | 1 | 2026-12-04 |
 | ★★★☆☆ | [#14349](https://github.com/prometheus/prometheus/issues/14349) [agent] metrics reported by prometheus in agent mode break meta monitoring | help wanted, kind/bug, component/agent | 4 | 2026-12-01 |
 | ★★★☆☆ | [#8798](https://github.com/prometheus/prometheus/issues/8798) Add exemplar support to rules (recording, alerts) | help wanted, component/rules, kind/feature | 7 | 2026-11-23 |
 | ★★★☆☆ | [#11852](https://github.com/prometheus/prometheus/issues/11852) Prometheus agent mode hashmod sharding issue | help wanted, kind/bug, priority/Pmaybe, component/agent | 4 | 2026-11-20 |
 | ★★★☆☆ | [#14342](https://github.com/prometheus/prometheus/issues/14342) [Remote Write 2.x] Arrow Proto Message Experiment & Benchmark | help wanted, priority/Pmaybe, component/remote storage, not-as-easy-as-it-looks, kind/optimization | 2 | 2026-11-18 |
 | ★★★☆☆ | [#14926](https://github.com/prometheus/prometheus/issues/14926) feat: Avoid decay of our micro-benchmarks; test them on CI | help wanted, priority/P2, component/tests, area/ci-cd | 7 | 2026-11-17 |
-| ★★★☆☆ | [#12896](https://github.com/prometheus/prometheus/issues/12896) Turn one source label into multiple target labels | help wanted, kind/enhancement, component/service discovery, priority/P3 | 5 | 2026-11-11 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-06 22:28 UTC, took **95.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-07 03:43 UTC, took **100.4s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
