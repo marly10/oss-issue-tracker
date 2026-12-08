@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-07 14:16 UTC_
+_Last updated: 2026-12-08 03:34 UTC_
 
-_Tracking **18** upstream repos, **381** relevant open issues._
+_Tracking **18** upstream repos, **383** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,6 +123,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13522](https://github.com/ansible-collections/community.general/issues/13522) "Instantiating filter PluginLoader with aliases is deprecated" for json_patch | bug, filter, traceback, plugins | 1 | 2026-12-07 |
 | ★★☆☆☆ | [#13517](https://github.com/ansible-collections/community.general/issues/13517) parted: `resize: true` with `part_end: 100%` reports changed on every run for 25 × 2^n GiB disks | bug, module, plugins | 2 | 2026-12-07 |
 | ★★☆☆☆ | [#8980](https://github.com/ansible-collections/community.general/issues/8980) incus conn plugin: Intermittent Issues with Temporary Directory Creation and Connection Drops | bug, needs_info | 10 | 2026-12-06 |
 | ★★☆☆☆ | [#4113](https://github.com/ansible-collections/community.general/issues/4113) jenkins_job fails with Jenkins 2.319.x due to: Unable to create job, Error in request. Possibly authentication failed [403] | bug, module, needs_info, traceback, plugins, web_infrastructure | 5 | 2026-12-06 |
@@ -130,19 +131,18 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 | ★★☆☆☆ | [#8901](https://github.com/ansible-collections/community.general/issues/8901) lvg: resizing existing pv doesn't work against Ubuntu 24.04 | bug, module, needs_info, plugins | 4 | 2026-12-06 |
 | ★☆☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 12 | 2026-12-07 |
 | ★☆☆☆☆ | [#13497](https://github.com/ansible-collections/community.general/issues/13497) from_prettytable filter plugin: support Unicode box-drawing tables | feature, filter, plugins | 1 | 2026-12-06 |
-| ★☆☆☆☆ | [#12029](https://github.com/ansible-collections/community.general/issues/12029) Deprecate xml module's `print_match`, `count`, and `content` options | feature, module, has_pr, plugins | 3 | 2026-12-06 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 5 | 2026-12-07 |
+| ★★☆☆☆ | [#87387](https://github.com/ansible/ansible/issues/87387) async_wrapper.py: IPC pipe timeout causes worker crash on slow IO, resulting in 30-minute poll timeout | bug, needs_verified, affects_2.15 | 8 | 2026-12-07 |
+| ★★☆☆☆ | [#87682](https://github.com/ansible/ansible/issues/87682) ssh: stdout starts with a stray \r\n under become when a read ends right after the BECOME-SUCCESS marker | bug, has_pr, affects_2.21 | 4 | 2026-12-07 |
 | ★★☆☆☆ | [#78222](https://github.com/ansible/ansible/issues/78222) ansible.builtin.user return SUCCESS when password_expire_min is still wrong | module, bug, has_pr, P3, verified, affects_2.14 | 1 | 2026-12-07 |
-| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 5 | 2026-12-06 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, P3, affects_2.18 | 10 | 2026-12-03 |
 | ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, has_pr, verified, affects_2.19 | 3 | 2026-12-03 |
-| ★★☆☆☆ | [#76221](https://github.com/ansible/ansible/issues/76221) git module changes .git/config despite check_mode when combined with --diff | module, bug, has_pr, P3, affects_2.11, affects_2.13 | 2 | 2026-12-03 |
-| ★★☆☆☆ | [#87031](https://github.com/ansible/ansible/issues/87031) 2.21.0 regresses in sandboxed environments that block Unix-domain socket creation | bug, has_pr, P3, affects_2.21 | 3 | 2026-12-03 |
-| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 12 | 2026-12-07 |
+| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 13 | 2026-12-07 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 4 | 2026-12-03 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -181,8 +181,8 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
 | ★★☆☆☆ | [#533](https://github.com/grafana/google-bigquery-datasource/issues/533) Feature: GCE for Alerting | — | 0 | 2026-06-28 |
 | ★★☆☆☆ | [#522](https://github.com/grafana/google-bigquery-datasource/issues/522) Grafana 13.0.2 BigQuery Query Variable definition Field Always Cleared | — | 0 | 2026-06-10 |
-| ★☆☆☆☆ | [#322](https://github.com/grafana/google-bigquery-datasource/issues/322) Streaming JSON parser for Big Query | stale | 3 | 2026-11-07 |
 | ★☆☆☆☆ | [#502](https://github.com/grafana/google-bigquery-datasource/issues/502) NUMERIC / BIGNUMERIC values lose precision (converted via float64) | — | 2 | 2026-07-04 |
+| ★☆☆☆☆ | [#247](https://github.com/grafana/google-bigquery-datasource/issues/247) BigQueryOption `queryPriority` is specified in types, but not passed onto BigQuery client | type/feature-request | 1 | 2026-05-23 |
 
 ### [grafana/grafana-ansible-collection](https://github.com/grafana/grafana-ansible-collection)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21634](https://github.com/langfuse/langfuse/issues/21634) bug: tool calls are not extracted from gen_ai.output.messages (OTel GenAI parts), Agent Dashboard shows 0 tool calls with AI SDK v7 | bug, integration-otel, feat-otel, feat-ingestion | 0 | 2026-12-07 |
+| ★★★☆☆ | [#21700](https://github.com/langfuse/langfuse/issues/21700) bug: resetting the playground leaves window state and model keys in storage | bug, feat-playground | 0 | 2026-12-07 |
+| ★★★☆☆ | [#21698](https://github.com/langfuse/langfuse/issues/21698) bug: comment mentions never render as mention badges | bug, feat-comments | 0 | 2026-12-07 |
+| ★★★☆☆ | [#21664](https://github.com/langfuse/langfuse/issues/21664) bug: Alert editor crashes when picking a filter value ("Something went wrong", React error #185) | bug, 🐞❔ unconfirmed bug, feat-table-filters, feat-alerting | 0 | 2026-12-07 |
+| ★★☆☆☆ | [#19760](https://github.com/langfuse/langfuse/issues/19760) JS SDK (vercel-ai-sdk): reasoning tokens are folded into output, with no way to get the split | bug, integration-vercel-ai-sdk, feat-llm-cost-tracking, integration-otel, feat-otel, stale, AI commented, difficulty | 3 | 2026-12-08 |
+| ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, AI commented, difficulty | 4 | 2026-12-08 |
+| ★★☆☆☆ | [#19454](https://github.com/langfuse/langfuse/issues/19454) bug: <short description> dataset miss two APIs | bug, 🐞❔ unconfirmed bug, feat-datasets, stale | 3 | 2026-12-07 |
 | ★★☆☆☆ | [#21636](https://github.com/langfuse/langfuse/issues/21636) Greedy Unicode escape decoder combines a high surrogate with a low surrogate lacking a backslash | bug, feat-core | 2 | 2026-12-07 |
-| ★★☆☆☆ | [#19357](https://github.com/langfuse/langfuse/issues/19357) bug: ClickhouseWriter loses requeued rows on worker shutdown | bug, 🐞❔ unconfirmed bug, stale, feat-ingestion, [Core] ClickHouse database | 1 | 2026-12-07 |
-| ★★☆☆☆ | [#17991](https://github.com/langfuse/langfuse/issues/17991) bug: out-of-range usage value fails the shared ClickHouse insert and drops other projects' events | bug, integration-otel, feat-ingestion, [Core] ClickHouse database | 1 | 2026-12-07 |
-| ★★☆☆☆ | [#21609](https://github.com/langfuse/langfuse/issues/21609) bug: evaluator variable mapping resolves keys like @type, * or a,b to the wrong value | bug, feat-evals | 1 | 2026-12-07 |
-| ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, stale, AI commented, difficulty | 3 | 2026-12-07 |
-| ★★☆☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 2 | 2026-12-07 |
-| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 2 | 2026-12-07 |
+| ★☆☆☆☆ | [#19899](https://github.com/langfuse/langfuse/issues/19899) Support External Media Storage references in LLM evaluator inputs | feat-evals, feat-multimodal-media, stale, feature, integration-s3 | 3 | 2026-12-08 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-07 14:15 UTC, took **117.6s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-08 03:33 UTC, took **103.2s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
