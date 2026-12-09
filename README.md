@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-08 14:52 UTC_
+_Last updated: 2026-12-09 01:02 UTC_
 
 _Tracking **18** upstream repos, **383** relevant open issues._
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#13522](https://github.com/ansible-collections/community.general/issues/13522) "Instantiating filter PluginLoader with aliases is deprecated" for json_patch | bug, filter, traceback, plugins | 3 | 2026-12-08 |
+| ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 2 | 2026-12-08 |
+| ★★☆☆☆ | [#13522](https://github.com/ansible-collections/community.general/issues/13522) "Instantiating filter PluginLoader with aliases is deprecated" for json_patch | bug, filter, traceback, plugins | 4 | 2026-12-08 |
 | ★★☆☆☆ | [#13523](https://github.com/ansible-collections/community.general/issues/13523) apk: state=absent always fails in check mode | bug, module, plugins | 2 | 2026-12-08 |
 | ★★☆☆☆ | [#13517](https://github.com/ansible-collections/community.general/issues/13517) parted: `resize: true` with `part_end: 100%` reports changed on every run for 25 × 2^n GiB disks | bug, module, plugins | 2 | 2026-12-07 |
 | ★★☆☆☆ | [#8980](https://github.com/ansible-collections/community.general/issues/8980) incus conn plugin: Intermittent Issues with Temporary Directory Creation and Connection Drops | bug, needs_info | 10 | 2026-12-06 |
-| ★★☆☆☆ | [#4113](https://github.com/ansible-collections/community.general/issues/4113) jenkins_job fails with Jenkins 2.319.x due to: Unable to create job, Error in request. Possibly authentication failed [403] | bug, module, needs_info, traceback, plugins, web_infrastructure | 5 | 2026-12-06 |
 | ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) feat: Support resolving installation_id from repository owner/repo in github_app_access_token lookup | feature, lookup, plugins | 2 | 2026-12-08 |
 | ★☆☆☆☆ | [#8278](https://github.com/ansible-collections/community.general/issues/8278) become_method: machinectl fails on localhost | bug, needs_info | 12 | 2026-12-07 |
 | ★☆☆☆☆ | [#13497](https://github.com/ansible-collections/community.general/issues/13497) from_prettytable filter plugin: support Unicode box-drawing tables | feature, filter, plugins | 1 | 2026-12-06 |
@@ -142,7 +142,7 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 5 | 2026-12-07 |
 | ★★☆☆☆ | [#87387](https://github.com/ansible/ansible/issues/87387) async_wrapper.py: IPC pipe timeout causes worker crash on slow IO, resulting in 30-minute poll timeout | bug, needs_verified, affects_2.15 | 8 | 2026-12-07 |
 | ★★☆☆☆ | [#87682](https://github.com/ansible/ansible/issues/87682) ssh: stdout starts with a stray \r\n under become when a read ends right after the BECOME-SUCCESS marker | bug, has_pr, affects_2.21 | 4 | 2026-12-07 |
-| ★★☆☆☆ | [#78222](https://github.com/ansible/ansible/issues/78222) ansible.builtin.user return SUCCESS when password_expire_min is still wrong | module, bug, has_pr, P3, verified, affects_2.14 | 1 | 2026-12-07 |
+| ★☆☆☆☆ | [#86274](https://github.com/ansible/ansible/issues/86274) Add equivalent of inventory_hostname for delegated host | has_pr, feature | 2 | 2026-12-08 |
 | ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | needs_triage, bug, has_pr, affects_2.20 | 13 | 2026-12-07 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -175,8 +175,8 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-08 |
+| ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
@@ -195,25 +195,25 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
-| ★★★☆☆ | [#92911](https://github.com/kubernetes/kubernetes/issues/92911) Investigate use of e2e framework's flake report | kind/cleanup, kind/feature, help wanted, sig/testing, priority/important-longterm, lifecycle/frozen, area/e2e-test-framework | 10 | 2026-12-08 |
 | ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
 | ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-03 |
 | ★★★☆☆ | [#144622](https://github.com/kubernetes/kubernetes/issues/144622) [Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after "should handle streaming timeout" or "Cgroup Driver From CRI ... CRI is outdated" | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-02 |
 | ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 37 | 2026-12-02 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 40 | 2026-12-02 |
 | ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 6 | 2026-11-30 |
+| ★★★☆☆ | [#141200](https://github.com/kubernetes/kubernetes/issues/141200) [Flaking Test] [sig-node] [Feature:GPUDevicePlugin] Sanity test using nvidia-smi [Provider:aws,gce] should run nvidia-smi and cuda-demo-suite [Serial] | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 10 | 2026-11-24 |
 
 ### [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21711](https://github.com/langfuse/langfuse/issues/21711) bug: numeric or boolean langfuse.release breaks observation evals for OTel spans | bug, feat-evals, integration-otel, feat-otel, eval-not-running | 0 | 2026-12-08 |
-| ★★★☆☆ | [#21700](https://github.com/langfuse/langfuse/issues/21700) bug: resetting the playground leaves window state and model keys in storage | bug, feat-playground | 0 | 2026-12-07 |
+| ★★☆☆☆ | [#21781](https://github.com/langfuse/langfuse/issues/21781) MCP: no tool declares openWorldHint | bug, feat-mcp, unconfirmed-bug | 1 | 2026-12-08 |
+| ★★☆☆☆ | [#21711](https://github.com/langfuse/langfuse/issues/21711) bug: numeric or boolean langfuse.release breaks observation evals for OTel spans | bug, feat-evals, integration-otel, feat-otel, eval-not-running | 2 | 2026-12-08 |
+| ★★☆☆☆ | [#21581](https://github.com/langfuse/langfuse/issues/21581) bug: exports turn JSON input with control characters into invalid JSON | bug, feat-exports | 2 | 2026-12-08 |
 | ★★☆☆☆ | [#21736](https://github.com/langfuse/langfuse/issues/21736) Support snake_case tool names in native skill tracing (load_skill, read_file) | improvement, feat-skill-management | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#21634](https://github.com/langfuse/langfuse/issues/21634) bug: tool calls are not extracted from gen_ai.output.messages (OTel GenAI parts), Agent Dashboard shows 0 tool calls with AI SDK v7 | bug, integration-otel, feat-otel, feat-ingestion | 1 | 2026-12-08 |
 | ★★☆☆☆ | [#19760](https://github.com/langfuse/langfuse/issues/19760) JS SDK (vercel-ai-sdk): reasoning tokens are folded into output, with no way to get the split | bug, integration-vercel-ai-sdk, feat-llm-cost-tracking, integration-otel, feat-otel, stale, AI commented, difficulty | 3 | 2026-12-08 |
 | ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, AI commented, difficulty | 4 | 2026-12-08 |
-| ★★☆☆☆ | [#19454](https://github.com/langfuse/langfuse/issues/19454) bug: <short description> dataset miss two APIs | bug, 🐞❔ unconfirmed bug, feat-datasets, stale | 3 | 2026-12-07 |
 | ★☆☆☆☆ | [#19899](https://github.com/langfuse/langfuse/issues/19899) Support External Media Storage references in LLM evaluator inputs | feat-evals, feat-multimodal-media, stale, feature, integration-s3 | 3 | 2026-12-08 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-08 14:50 UTC, took **128.0s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-09 01:00 UTC, took **109.4s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
