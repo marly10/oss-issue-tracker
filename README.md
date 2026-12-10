@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-10 03:30 UTC_
+_Last updated: 2026-12-10 18:47 UTC_
 
 _Tracking **18** upstream repos, **385** relevant open issues._
 
@@ -123,12 +123,12 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 3 | 2026-12-10 |
+| ★★☆☆☆ | [#9685](https://github.com/ansible-collections/community.general/issues/9685) subscription-manager release --set=$VAR don't work as expected | bug, module, has_pr, plugins, redhat_subscription | 3 | 2026-12-10 |
 | ★★☆☆☆ | [#13540](https://github.com/ansible-collections/community.general/issues/13540) opentelemetry callback: 'list' object has no attribute 'geturl' for any task with a URL argument; spans after it are lost | bug, callback, traceback, plugins | 2 | 2026-12-09 |
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 4 | 2026-12-09 |
-| ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 2 | 2026-12-09 |
 | ★★☆☆☆ | [#13522](https://github.com/ansible-collections/community.general/issues/13522) "Instantiating filter PluginLoader with aliases is deprecated" for json_patch | bug, filter, traceback, plugins | 4 | 2026-12-08 |
 | ★★☆☆☆ | [#13523](https://github.com/ansible-collections/community.general/issues/13523) apk: state=absent always fails in check mode | bug, module, plugins | 2 | 2026-12-08 |
-| ★★☆☆☆ | [#13517](https://github.com/ansible-collections/community.general/issues/13517) parted: `resize: true` with `part_end: 100%` reports changed on every run for 25 × 2^n GiB disks | bug, module, plugins | 2 | 2026-12-07 |
 | ★☆☆☆☆ | [#13531](https://github.com/ansible-collections/community.general/issues/13531) gitlab_instance_sa: new module | feature, has_pr | 1 | 2026-12-09 |
 | ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) feat: Support resolving installation_id from repository owner/repo in github_app_access_token lookup | feature, lookup, plugins | 2 | 2026-12-08 |
 
@@ -136,14 +136,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88049](https://github.com/ansible/ansible/issues/88049) ansible-galaxy: a retryable error (429/502/520/timeout) fails the install instead of retrying when the response cache is on | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-10 |
+| ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, verified, affects_2.19 | 3 | 2026-12-10 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-09 |
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, needs_triage, bug, has_pr, P3, affects_2.17 | 1 | 2026-12-09 |
 | ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-09 |
 | ★★☆☆☆ | [#33907](https://github.com/ansible/ansible/issues/33907) Inconsistencies in result of template module | module, bug, P3, verified | 8 | 2026-12-09 |
 | ★★☆☆☆ | [#88041](https://github.com/ansible/ansible/issues/88041) split_args and unquote mis-handle a quoted value that ends with an escaped backslash: the closing quote is treated as escaped | needs_triage, bug, has_pr | 1 | 2026-12-09 |
-| ★★☆☆☆ | [#88038](https://github.com/ansible/ansible/issues/88038) package_facts fails on Alpine 3.22 and older: apk query needs apk-tools 3 | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-08 |
-| ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 6 | 2026-12-08 |
-| ★☆☆☆☆ | [#86274](https://github.com/ansible/ansible/issues/86274) Add equivalent of inventory_hostname for delegated host | has_pr, feature | 2 | 2026-12-08 |
+| ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 5 | 2026-12-10 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-09 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-10 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21612](https://github.com/langfuse/langfuse/issues/21612) bug: comment search misses text with _, #, * or ~ and link URLs | bug, feat-comments | 0 | 2026-12-09 |
-| ★★★☆☆ | [#21837](https://github.com/langfuse/langfuse/issues/21837) bug(sdk-js): LangfuseVercelAiSdkIntegration drops experimental_decide and experimental_extract telemetry | bug, sdk-js, integration-vercel-ai-sdk, integration-otel, feat-otel | 0 | 2026-12-09 |
+| ★★★☆☆ | [#21878](https://github.com/langfuse/langfuse/issues/21878) bug: comment timestamps say "1 minutes ago" | bug, feat-comments | 0 | 2026-12-10 |
+| ★★★☆☆ | [#21877](https://github.com/langfuse/langfuse/issues/21877) bug: durations just under a minute render as "60.00s" | bug, feat-tracing | 0 | 2026-12-10 |
+| ★★★☆☆ | [#21871](https://github.com/langfuse/langfuse/issues/21871) bug(sdk-python): invalid LANGFUSE_FLUSH_AT / LANGFUSE_FLUSH_INTERVAL env vars crash client initialization | bug, sdk-python | 0 | 2026-12-10 |
+| ★★★☆☆ | [#17837](https://github.com/langfuse/langfuse/issues/17837) bug: retention deletes media still used by recent traces | bug, feat-multimodal-media, feat-data-retention | 0 | 2026-12-10 |
+| ★★☆☆☆ | [#17968](https://github.com/langfuse/langfuse/issues/17968) bug: ai-scope spans without usage are stored as 0-token, $0 generations | bug, integration-otel, feat-otel, stale, feat-ingestion | 5 | 2026-12-10 |
 | ★★☆☆☆ | [#19927](https://github.com/langfuse/langfuse/issues/19927) PATCH /api/public/media can downgrade a completed upload to a failure, unlike the dataset completion path | bug, feat-multimodal-media, stale, AI commented, difficulty | 1 | 2026-12-10 |
 | ★★☆☆☆ | [#19930](https://github.com/langfuse/langfuse/issues/19930) bug: [Claude Code plugin] Subagents of forked skills (`context: fork`, e.g. built-in `/code-review`) are never traced | bug, 🐞❔ unconfirmed bug, stale, feat-agents, AI commented, difficulty | 1 | 2026-12-10 |
-| ★★☆☆☆ | [#19936](https://github.com/langfuse/langfuse/issues/19936) [aw] Failed jobs: Bedrock model API formats | bug, stale, agentic-workflows, AI commented, difficulty | 1 | 2026-12-10 |
-| ★★☆☆☆ | [#21813](https://github.com/langfuse/langfuse/issues/21813) bug: Prompt experiment observations (`langfuse-prompt-experiment`) cannot be selected in Evaluator "Test with sample observations" panel | bug, 🐞❔ unconfirmed bug, feat-evals, feat-prompt-experiments | 2 | 2026-12-09 |
-| ★★☆☆☆ | [#19879](https://github.com/langfuse/langfuse/issues/19879) bug(otel): Pydantic AI appended instruction updates cause full system instructions to disappear | bug, integration-otel, feat-otel, AI commented, difficulty | 6 | 2026-12-09 |
-| ★☆☆☆☆ | [#21736](https://github.com/langfuse/langfuse/issues/21736) Support snake_case tool names in native skill tracing (load_skill, read_file) | improvement, feat-skill-management | 1 | 2026-12-09 |
+| ★☆☆☆☆ | [#12738](https://github.com/langfuse/langfuse/issues/12738) MCP Server: Support SSO/OIDC authentication as alternative to static API keys | feat-auth, integration-mcp-server, feature | 49 | 2026-12-10 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -245,9 +245,9 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 | ★★★★★ | [#54119](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54119) [exporter/awss3] Validate resource_attrs_to_s3 keys instead of folding case-insensitive duplicates | enhancement, help wanted, good first issue, exporter/awss3 | 4 | 2026-12-10 |
 | ★★★★★ | [#52946](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52946) [pkg/ottl] Comparing two values of the same uncomparable type panics and crashes the collector | bug, good first issue, priority:p0, pkg/ottl | 6 | 2026-12-09 |
 | ★★★★★ | [#52771](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52771) Support ways to use custom dialer | enhancement, good first issue, pkg/kafka/configkafka | 7 | 2026-12-08 |
+| ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 9 | 2026-12-10 |
 | ★★★★☆ | [#49230](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49230) awsfirehosereceiver per-record decompression amplification leads to remote DoS | bug, help wanted, receiver/awsfirehose | 6 | 2026-12-09 |
 | ★★★★☆ | [#51845](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) [receiver/kafka] Make the decompressed batch size limit configurable and recover from ErrDecompressTooLarge | good first issue, receiver/kafka | 5 | 2026-12-08 |
-| ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 7 | 2026-12-04 |
 | ★★★★☆ | [#51982](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51982) [receiver/k8sevents] watch stalls forever without logging: RetryWatcher retries every second and the observer never re-lists | bug, help wanted, receiver/k8sevents, internal/k8sinventory | 8 | 2026-12-04 |
 | ★★★★☆ | [#52962](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962) [CI CD] consider running AIX build and tests with a label | help wanted, good first issue, ci-cd | 4 | 2026-12-01 |
 
@@ -260,9 +260,9 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 | ★★★☆☆ | [#14823](https://github.com/prometheus/prometheus/issues/14823) ST: Optimize CPU/memory use for OM1.0 Text CT/ST parsing (`st-storage` and `created-timestamp-zero-ingestion` features) | help wanted, component/scraping | 7 | 2026-12-08 |
 | ★★★☆☆ | [#6222](https://github.com/prometheus/prometheus/issues/6222) Promtool subcommands should consistently support stdin reads | help wanted, kind/enhancement, component/promtool, priority/P3, hacktoberfest | 7 | 2026-12-08 |
 | ★★★☆☆ | [#5662](https://github.com/prometheus/prometheus/issues/5662) Option to make failures of non-primary reads not warnings | help wanted, priority/Pmaybe, component/remote storage, kind/feature | 9 | 2026-12-08 |
-| ★★★☆☆ | [#5868](https://github.com/prometheus/prometheus/issues/5868) tsdb: [feature request]: detect and stop compacting blocks that result with index file size >64Gi | help wanted, kind/enhancement, priority/P3, component/tsdb | 10 | 2026-12-08 |
 | ★★★☆☆ | [#11112](https://github.com/prometheus/prometheus/issues/11112) Compactions cause the configured storage.tsdb.retention.size to be exceeded (and risk of running out of disk space) | help wanted, priority/P3, component/tsdb | 10 | 2026-12-08 |
 | ★★★☆☆ | [#13140](https://github.com/prometheus/prometheus/issues/13140) openstack_sd_config: be able to pass a list of regions | help wanted, component/service discovery, priority/P3, kind/feature | 6 | 2026-12-06 |
+| ★★★☆☆ | [#14349](https://github.com/prometheus/prometheus/issues/14349) [agent] metrics reported by prometheus in agent mode break meta monitoring | help wanted, kind/bug, component/agent | 4 | 2026-12-01 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -290,10 +290,10 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 | ★★★★☆ | [#417](https://github.com/traceloop/openllmetry/issues/417) 🐛 Bug Report: disabled tests for GCP / VertexAI | good first issue, help wanted, testing | 9 | 2026-11-12 |
 | ★★★★☆ | [#2303](https://github.com/traceloop/openllmetry/issues/2303) 🚀 Feature: Support for Azure AI Search | enhancement, good first issue, help wanted | 16 | 2026-05-18 |
 | ★★★★☆ | [#2283](https://github.com/traceloop/openllmetry/issues/2283) 🚀 Feature: Add instruments support for httpx | enhancement, good first issue | 11 | 2025-11-06 |
-| ★★★☆☆ | [#4069](https://github.com/traceloop/openllmetry/issues/4069) 🚀 Feature: Suggestion: Add beginner-friendly example for LLM tracing | good first issue | 18 | 2026-12-01 |
+| ★★★☆☆ | [#3492](https://github.com/traceloop/openllmetry/issues/3492) 🐛 Bug Report: `opentelemetry-instrumentation-qdrant` is incompatible with `qdrant-client` version `1.16.1` | good first issue, help wanted | 13 | 2026-12-10 |
+| ★★★☆☆ | [#4069](https://github.com/traceloop/openllmetry/issues/4069) 🚀 Feature: Suggestion: Add beginner-friendly example for LLM tracing | good first issue | 18 | 2026-12-10 |
 | ★★★☆☆ | [#1618](https://github.com/traceloop/openllmetry/issues/1618) 🚀 Feature: Support new Pinecone APIs | good first issue, help wanted | 13 | 2026-10-28 |
 | ★★★☆☆ | [#2803](https://github.com/traceloop/openllmetry/issues/2803) 🚀 Feature: Install less packages | good first issue, help wanted | 20 | 2026-10-14 |
-| ★★★☆☆ | [#3492](https://github.com/traceloop/openllmetry/issues/3492) 🐛 Bug Report: `opentelemetry-instrumentation-qdrant` is incompatible with `qdrant-client` version `1.16.1` | good first issue, help wanted | 13 | 2026-09-13 |
 | ★★★☆☆ | [#785](https://github.com/traceloop/openllmetry/issues/785) 🚀 Feature: Support runpod.ai | help wanted, new instrumentation | 4 | 2026-08-19 |
 
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-10 03:29 UTC, took **100.9s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-10 18:45 UTC, took **110.5s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
