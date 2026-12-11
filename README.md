@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-10 18:47 UTC_
+_Last updated: 2026-12-11 09:28 UTC_
 
 _Tracking **18** upstream repos, **385** relevant open issues._
 
@@ -123,27 +123,27 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13548](https://github.com/ansible-collections/community.general/issues/13548) CI: pycdlib 1.23.0 breaks iso_customize tests | bug, tests, integration, has_pr | 3 | 2026-12-11 |
+| ★★☆☆☆ | [#13547](https://github.com/ansible-collections/community.general/issues/13547) CI: pipx 1.19.3+ broken on macOS VMs | bug, module, plugins | 2 | 2026-12-10 |
+| ★★☆☆☆ | [#13540](https://github.com/ansible-collections/community.general/issues/13540) opentelemetry callback: 'list' object has no attribute 'geturl' for any task with a URL argument; spans after it are lost | bug, callback, has_pr, traceback, plugins | 3 | 2026-12-10 |
 | ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 3 | 2026-12-10 |
-| ★★☆☆☆ | [#9685](https://github.com/ansible-collections/community.general/issues/9685) subscription-manager release --set=$VAR don't work as expected | bug, module, has_pr, plugins, redhat_subscription | 3 | 2026-12-10 |
-| ★★☆☆☆ | [#13540](https://github.com/ansible-collections/community.general/issues/13540) opentelemetry callback: 'list' object has no attribute 'geturl' for any task with a URL argument; spans after it are lost | bug, callback, traceback, plugins | 2 | 2026-12-09 |
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 4 | 2026-12-09 |
 | ★★☆☆☆ | [#13522](https://github.com/ansible-collections/community.general/issues/13522) "Instantiating filter PluginLoader with aliases is deprecated" for json_patch | bug, filter, traceback, plugins | 4 | 2026-12-08 |
 | ★★☆☆☆ | [#13523](https://github.com/ansible-collections/community.general/issues/13523) apk: state=absent always fails in check mode | bug, module, plugins | 2 | 2026-12-08 |
-| ★☆☆☆☆ | [#13531](https://github.com/ansible-collections/community.general/issues/13531) gitlab_instance_sa: new module | feature, has_pr | 1 | 2026-12-09 |
-| ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) feat: Support resolving installation_id from repository owner/repo in github_app_access_token lookup | feature, lookup, plugins | 2 | 2026-12-08 |
+| ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) github_app_access_token lookup: support resolving installation_id from repository owner/repo | feature, lookup, plugins | 2 | 2026-12-10 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88049](https://github.com/ansible/ansible/issues/88049) ansible-galaxy: a retryable error (429/502/520/timeout) fails the install instead of retrying when the response cache is on | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-10 |
-| ★★☆☆☆ | [#85147](https://github.com/ansible/ansible/issues/85147) apt will fail when package pinned with high pin priority | module, bug, verified, affects_2.19 | 3 | 2026-12-10 |
-| ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-09 |
-| ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, needs_triage, bug, has_pr, P3, affects_2.17 | 1 | 2026-12-09 |
-| ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-09 |
-| ★★☆☆☆ | [#33907](https://github.com/ansible/ansible/issues/33907) Inconsistencies in result of template module | module, bug, P3, verified | 8 | 2026-12-09 |
-| ★★☆☆☆ | [#88041](https://github.com/ansible/ansible/issues/88041) split_args and unquote mis-handle a quoted value that ends with an escaped backslash: the closing quote is treated as escaped | needs_triage, bug, has_pr | 1 | 2026-12-09 |
-| ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 5 | 2026-12-10 |
+| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 6 | 2026-12-10 |
+| ★★☆☆☆ | [#88049](https://github.com/ansible/ansible/issues/88049) ansible-galaxy: a retryable error (429/502/520/timeout) fails the install instead of retrying when the response cache is on | bug, has_pr, affects_2.22 | 2 | 2026-12-10 |
+| ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-10 |
+| ★★☆☆☆ | [#88041](https://github.com/ansible/ansible/issues/88041) split_args and unquote mis-handle a quoted value that ends with an escaped backslash: the closing quote is treated as escaped | bug, has_pr | 1 | 2026-12-10 |
+| ★★☆☆☆ | [#88038](https://github.com/ansible/ansible/issues/88038) package_facts fails on Alpine 3.22 and older: apk query needs apk-tools 3 | module, bug, has_pr, affects_2.22 | 1 | 2026-12-10 |
+| ★★☆☆☆ | [#88015](https://github.com/ansible/ansible/issues/88015) git now rejects branch names containing parentheses | module, bug, has_pr, affects_2.21 | 1 | 2026-12-10 |
+| ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 6 | 2026-12-10 |
+| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | bug, has_pr, affects_2.20 | 13 | 2026-12-10 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-10 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-11 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#21918](https://github.com/langfuse/langfuse/issues/21918) bug: [Claude Code plugin] Stop hook hangs for minutes when Langfuse is unreachable | bug, sdk-python, feat-multimodal-media, feat-tracing | 0 | 2026-12-11 |
 | ★★★☆☆ | [#21878](https://github.com/langfuse/langfuse/issues/21878) bug: comment timestamps say "1 minutes ago" | bug, feat-comments | 0 | 2026-12-10 |
 | ★★★☆☆ | [#21877](https://github.com/langfuse/langfuse/issues/21877) bug: durations just under a minute render as "60.00s" | bug, feat-tracing | 0 | 2026-12-10 |
 | ★★★☆☆ | [#21871](https://github.com/langfuse/langfuse/issues/21871) bug(sdk-python): invalid LANGFUSE_FLUSH_AT / LANGFUSE_FLUSH_INTERVAL env vars crash client initialization | bug, sdk-python | 0 | 2026-12-10 |
-| ★★★☆☆ | [#17837](https://github.com/langfuse/langfuse/issues/17837) bug: retention deletes media still used by recent traces | bug, feat-multimodal-media, feat-data-retention | 0 | 2026-12-10 |
-| ★★☆☆☆ | [#17968](https://github.com/langfuse/langfuse/issues/17968) bug: ai-scope spans without usage are stored as 0-token, $0 generations | bug, integration-otel, feat-otel, stale, feat-ingestion | 5 | 2026-12-10 |
-| ★★☆☆☆ | [#19927](https://github.com/langfuse/langfuse/issues/19927) PATCH /api/public/media can downgrade a completed upload to a failure, unlike the dataset completion path | bug, feat-multimodal-media, stale, AI commented, difficulty | 1 | 2026-12-10 |
-| ★★☆☆☆ | [#19930](https://github.com/langfuse/langfuse/issues/19930) bug: [Claude Code plugin] Subagents of forked skills (`context: fork`, e.g. built-in `/code-review`) are never traced | bug, 🐞❔ unconfirmed bug, stale, feat-agents, AI commented, difficulty | 1 | 2026-12-10 |
-| ★☆☆☆☆ | [#12738](https://github.com/langfuse/langfuse/issues/12738) MCP Server: Support SSO/OIDC authentication as alternative to static API keys | feat-auth, integration-mcp-server, feature | 49 | 2026-12-10 |
+| ★★☆☆☆ | [#21924](https://github.com/langfuse/langfuse/issues/21924) Self-hosted: make the trace size limit of events dispatch (maxTraceBytes, 50 MiB) configurable | feat-tracing, feature | 0 | 2026-12-11 |
+| ★★☆☆☆ | [#19934](https://github.com/langfuse/langfuse/issues/19934) A date-only `completion_start_time` is returned verbatim by the extractor and then rejected by the ingestion schema, so the generation is dropped | bug, feat-otel, stale, feat-ingestion | 2 | 2026-12-11 |
+| ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 1 | 2026-12-11 |
+| ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, stale, AI commented, difficulty | 1 | 2026-12-11 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -255,14 +255,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 5 | 2026-12-09 |
+| ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 6 | 2026-12-11 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 42 | 2026-12-10 |
+| ★★★☆☆ | [#8511](https://github.com/prometheus/prometheus/issues/8511) Provide JSON Schemas for Config YAML | help wanted, component/config, priority/P3, component/documentation, kind/feature | 3 | 2026-12-10 |
 | ★★★☆☆ | [#14823](https://github.com/prometheus/prometheus/issues/14823) ST: Optimize CPU/memory use for OM1.0 Text CT/ST parsing (`st-storage` and `created-timestamp-zero-ingestion` features) | help wanted, component/scraping | 7 | 2026-12-08 |
 | ★★★☆☆ | [#6222](https://github.com/prometheus/prometheus/issues/6222) Promtool subcommands should consistently support stdin reads | help wanted, kind/enhancement, component/promtool, priority/P3, hacktoberfest | 7 | 2026-12-08 |
 | ★★★☆☆ | [#5662](https://github.com/prometheus/prometheus/issues/5662) Option to make failures of non-primary reads not warnings | help wanted, priority/Pmaybe, component/remote storage, kind/feature | 9 | 2026-12-08 |
 | ★★★☆☆ | [#11112](https://github.com/prometheus/prometheus/issues/11112) Compactions cause the configured storage.tsdb.retention.size to be exceeded (and risk of running out of disk space) | help wanted, priority/P3, component/tsdb | 10 | 2026-12-08 |
-| ★★★☆☆ | [#13140](https://github.com/prometheus/prometheus/issues/13140) openstack_sd_config: be able to pass a list of regions | help wanted, component/service discovery, priority/P3, kind/feature | 6 | 2026-12-06 |
-| ★★★☆☆ | [#14349](https://github.com/prometheus/prometheus/issues/14349) [agent] metrics reported by prometheus in agent mode break meta monitoring | help wanted, kind/bug, component/agent | 4 | 2026-12-01 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-10 18:45 UTC, took **110.5s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-11 09:26 UTC, took **111.1s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
