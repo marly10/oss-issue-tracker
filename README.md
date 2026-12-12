@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-11 09:28 UTC_
+_Last updated: 2026-12-12 02:42 UTC_
 
-_Tracking **18** upstream repos, **385** relevant open issues._
+_Tracking **18** upstream repos, **384** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,10 +123,10 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 4 | 2026-12-11 |
+| ★★☆☆☆ | [#13540](https://github.com/ansible-collections/community.general/issues/13540) opentelemetry callback: 'list' object has no attribute 'geturl' for any task with a URL argument; spans after it are lost | bug, callback, has_pr, traceback, plugins | 4 | 2026-12-11 |
 | ★★☆☆☆ | [#13548](https://github.com/ansible-collections/community.general/issues/13548) CI: pycdlib 1.23.0 breaks iso_customize tests | bug, tests, integration, has_pr | 3 | 2026-12-11 |
 | ★★☆☆☆ | [#13547](https://github.com/ansible-collections/community.general/issues/13547) CI: pipx 1.19.3+ broken on macOS VMs | bug, module, plugins | 2 | 2026-12-10 |
-| ★★☆☆☆ | [#13540](https://github.com/ansible-collections/community.general/issues/13540) opentelemetry callback: 'list' object has no attribute 'geturl' for any task with a URL argument; spans after it are lost | bug, callback, has_pr, traceback, plugins | 3 | 2026-12-10 |
-| ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 3 | 2026-12-10 |
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 4 | 2026-12-09 |
 | ★★☆☆☆ | [#13522](https://github.com/ansible-collections/community.general/issues/13522) "Instantiating filter PluginLoader with aliases is deprecated" for json_patch | bug, filter, traceback, plugins | 4 | 2026-12-08 |
 | ★★☆☆☆ | [#13523](https://github.com/ansible-collections/community.general/issues/13523) apk: state=absent always fails in check mode | bug, module, plugins | 2 | 2026-12-08 |
@@ -136,14 +136,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-12 |
+| ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, affects_2.22 | 1 | 2026-12-11 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 6 | 2026-12-10 |
 | ★★☆☆☆ | [#88049](https://github.com/ansible/ansible/issues/88049) ansible-galaxy: a retryable error (429/502/520/timeout) fails the install instead of retrying when the response cache is on | bug, has_pr, affects_2.22 | 2 | 2026-12-10 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-10 |
 | ★★☆☆☆ | [#88041](https://github.com/ansible/ansible/issues/88041) split_args and unquote mis-handle a quoted value that ends with an escaped backslash: the closing quote is treated as escaped | bug, has_pr | 1 | 2026-12-10 |
 | ★★☆☆☆ | [#88038](https://github.com/ansible/ansible/issues/88038) package_facts fails on Alpine 3.22 and older: apk query needs apk-tools 3 | module, bug, has_pr, affects_2.22 | 1 | 2026-12-10 |
-| ★★☆☆☆ | [#88015](https://github.com/ansible/ansible/issues/88015) git now rejects branch names containing parentheses | module, bug, has_pr, affects_2.21 | 1 | 2026-12-10 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 6 | 2026-12-10 |
-| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | bug, has_pr, affects_2.20 | 13 | 2026-12-10 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-11 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-12 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21918](https://github.com/langfuse/langfuse/issues/21918) bug: [Claude Code plugin] Stop hook hangs for minutes when Langfuse is unreachable | bug, sdk-python, feat-multimodal-media, feat-tracing | 0 | 2026-12-11 |
-| ★★★☆☆ | [#21878](https://github.com/langfuse/langfuse/issues/21878) bug: comment timestamps say "1 minutes ago" | bug, feat-comments | 0 | 2026-12-10 |
-| ★★★☆☆ | [#21877](https://github.com/langfuse/langfuse/issues/21877) bug: durations just under a minute render as "60.00s" | bug, feat-tracing | 0 | 2026-12-10 |
-| ★★★☆☆ | [#21871](https://github.com/langfuse/langfuse/issues/21871) bug(sdk-python): invalid LANGFUSE_FLUSH_AT / LANGFUSE_FLUSH_INTERVAL env vars crash client initialization | bug, sdk-python | 0 | 2026-12-10 |
-| ★★☆☆☆ | [#21924](https://github.com/langfuse/langfuse/issues/21924) Self-hosted: make the trace size limit of events dispatch (maxTraceBytes, 50 MiB) configurable | feat-tracing, feature | 0 | 2026-12-11 |
-| ★★☆☆☆ | [#19934](https://github.com/langfuse/langfuse/issues/19934) A date-only `completion_start_time` is returned verbatim by the extractor and then rejected by the ingestion schema, so the generation is dropped | bug, feat-otel, stale, feat-ingestion | 2 | 2026-12-11 |
-| ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 1 | 2026-12-11 |
-| ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, stale, AI commented, difficulty | 1 | 2026-12-11 |
+| ★★★☆☆ | [#21664](https://github.com/langfuse/langfuse/issues/21664) bug: Alert editor crashes when picking a filter value ("Something went wrong", React error #185) | bug, 🐞❔ unconfirmed bug, feat-table-filters, feat-alerting | 0 | 2026-12-12 |
+| ★★★☆☆ | [#21987](https://github.com/langfuse/langfuse/issues/21987) bug: CSP connect-src blocks dataset media uploads to custom S3-compatible endpoints | bug, self-hosting, feat-multimodal-media, integration-s3 | 0 | 2026-12-11 |
+| ★★★☆☆ | [#21953](https://github.com/langfuse/langfuse/issues/21953) bug: Halo fails on Azure AI Foundry project endpoints (input[N]: Invalid value: '') because type: "message" is missing | bug, 🐞❔ unconfirmed bug, feat-halo | 0 | 2026-12-11 |
+| ★★☆☆☆ | [#21990](https://github.com/langfuse/langfuse/issues/21990) feat(ai-gateway): support new provider: | feature, feat-ai-gateway, feat-ai-gateway-providers | 0 | 2026-12-12 |
+| ★★☆☆☆ | [#19923](https://github.com/langfuse/langfuse/issues/19923) bug: shutdown() hangs forever on the third client sharing a public key in one process | bug, sdk-python, 🐞❔ unconfirmed bug, stale, AI commented, difficulty, [Integrations] Language Clients | 3 | 2026-12-12 |
+| ★★☆☆☆ | [#21837](https://github.com/langfuse/langfuse/issues/21837) bug(sdk-js): LangfuseVercelAiSdkIntegration drops experimental_decide and experimental_extract telemetry | bug, sdk-js, integration-vercel-ai-sdk, integration-otel, feat-otel | 1 | 2026-12-11 |
+| ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 26 | 2026-12-11 |
+| ★☆☆☆☆ | [#14145](https://github.com/langfuse/langfuse/issues/14145) Feature: invite-only signup mode (allow signup only for invited users) | feat-auth, self-hosting, feature | 10 | 2026-12-11 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -243,10 +243,10 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★★ | [#54119](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54119) [exporter/awss3] Validate resource_attrs_to_s3 keys instead of folding case-insensitive duplicates | enhancement, help wanted, good first issue, exporter/awss3 | 4 | 2026-12-10 |
-| ★★★★★ | [#52946](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52946) [pkg/ottl] Comparing two values of the same uncomparable type panics and crashes the collector | bug, good first issue, priority:p0, pkg/ottl | 6 | 2026-12-09 |
 | ★★★★★ | [#52771](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52771) Support ways to use custom dialer | enhancement, good first issue, pkg/kafka/configkafka | 7 | 2026-12-08 |
+| ★★★★☆ | [#52964](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52964) [receiver/sqlquery] README examples use `user` instead of `username` | documentation, good first issue, receiver/sqlquery, Contribfest | 5 | 2026-12-11 |
+| ★★★★☆ | [#49230](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49230) awsfirehosereceiver per-record decompression amplification leads to remote DoS | bug, help wanted, receiver/awsfirehose | 6 | 2026-12-11 |
 | ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 9 | 2026-12-10 |
-| ★★★★☆ | [#49230](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49230) awsfirehosereceiver per-record decompression amplification leads to remote DoS | bug, help wanted, receiver/awsfirehose | 6 | 2026-12-09 |
 | ★★★★☆ | [#51845](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) [receiver/kafka] Make the decompressed batch size limit configurable and recover from ErrDecompressTooLarge | good first issue, receiver/kafka | 5 | 2026-12-08 |
 | ★★★★☆ | [#51982](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51982) [receiver/k8sevents] watch stalls forever without logging: RetryWatcher retries every second and the observer never re-lists | bug, help wanted, receiver/k8sevents, internal/k8sinventory | 8 | 2026-12-04 |
 | ★★★★☆ | [#52962](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962) [CI CD] consider running AIX build and tests with a label | help wanted, good first issue, ci-cd | 4 | 2026-12-01 |
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-11 09:26 UTC, took **111.1s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-12 02:40 UTC, took **96.0s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
