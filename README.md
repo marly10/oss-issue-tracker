@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-12 17:21 UTC_
+_Last updated: 2026-12-13 06:56 UTC_
 
 _Tracking **18** upstream repos, **384** relevant open issues._
 
@@ -136,13 +136,13 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | needs_triage, bug, affects_2.20 | 3 | 2026-12-13 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-12 |
 | ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-12 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 6 | 2026-12-10 |
 | ★★☆☆☆ | [#88049](https://github.com/ansible/ansible/issues/88049) ansible-galaxy: a retryable error (429/502/520/timeout) fails the install instead of retrying when the response cache is on | bug, has_pr, affects_2.22 | 2 | 2026-12-10 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-10 |
 | ★★☆☆☆ | [#88041](https://github.com/ansible/ansible/issues/88041) split_args and unquote mis-handle a quoted value that ends with an escaped backslash: the closing quote is treated as escaped | bug, has_pr | 1 | 2026-12-10 |
-| ★★☆☆☆ | [#88038](https://github.com/ansible/ansible/issues/88038) package_facts fails on Alpine 3.22 and older: apk query needs apk-tools 3 | module, bug, has_pr, affects_2.22 | 1 | 2026-12-10 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 6 | 2026-12-10 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -210,11 +210,11 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 | ★★★☆☆ | [#21996](https://github.com/langfuse/langfuse/issues/21996) bug: Graph shows “1 match” but dims every node when searching for the trace root | bug, single-trace-ui | 0 | 2026-12-12 |
 | ★★★☆☆ | [#21992](https://github.com/langfuse/langfuse/issues/21992) bug: (topics)useResponsesApi: true on custom OpenAI-compatible reasoning models skips 8192 token floor while @ai-sdk/openai drops reasoning: { effort: "none" } | bug, 🐞❔ unconfirmed bug | 0 | 2026-12-12 |
 | ★★★☆☆ | [#21664](https://github.com/langfuse/langfuse/issues/21664) bug: Alert editor crashes when picking a filter value ("Something went wrong", React error #185) | bug, 🐞❔ unconfirmed bug, feat-table-filters, feat-alerting | 0 | 2026-12-12 |
+| ★★☆☆☆ | [#20157](https://github.com/langfuse/langfuse/issues/20157) bug(sdk-python): class objects passed as values are recorded as a dump of the class namespace | bug, sdk-python, stale | 1 | 2026-12-13 |
+| ★★☆☆☆ | [#19738](https://github.com/langfuse/langfuse/issues/19738) bug: Claude Code plugin backdates the first turn after a precomputed auto-compaction | bug, integrations | 1 | 2026-12-13 |
 | ★★☆☆☆ | [#21991](https://github.com/langfuse/langfuse/issues/21991) MCP server: long tool names exceed 64 characters once clients prefix them | bug, feat-mcp | 2 | 2026-12-12 |
 | ★★☆☆☆ | [#21987](https://github.com/langfuse/langfuse/issues/21987) bug: CSP connect-src blocks dataset media uploads to custom S3-compatible endpoints | bug, self-hosting, feat-multimodal-media, integration-s3 | 1 | 2026-12-12 |
 | ★★☆☆☆ | [#21990](https://github.com/langfuse/langfuse/issues/21990) feat(ai-gateway): support new provider: | feature, feat-ai-gateway, feat-ai-gateway-providers | 0 | 2026-12-12 |
-| ★★☆☆☆ | [#19923](https://github.com/langfuse/langfuse/issues/19923) bug: shutdown() hangs forever on the third client sharing a public key in one process | bug, sdk-python, 🐞❔ unconfirmed bug, stale, AI commented, difficulty, [Integrations] Language Clients | 3 | 2026-12-12 |
-| ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 26 | 2026-12-11 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-12 17:19 UTC, took **93.2s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-13 06:54 UTC, took **94.9s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
