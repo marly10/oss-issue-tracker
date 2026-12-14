@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-13 22:25 UTC_
+_Last updated: 2026-12-14 10:04 UTC_
 
-_Tracking **18** upstream repos, **384** relevant open issues._
+_Tracking **18** upstream repos, **385** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,20 +123,20 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
 | ★★☆☆☆ | [#9741](https://github.com/ansible-collections/community.general/issues/9741) lvol doesn't recognize opts parameter on lvextend | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#8810](https://github.com/ansible-collections/community.general/issues/8810) vdo: no longer works in RHEL 9 | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 4 | 2026-12-11 |
 | ★★☆☆☆ | [#13547](https://github.com/ansible-collections/community.general/issues/13547) CI: pipx 1.19.3+ broken on macOS VMs | bug, module, plugins | 2 | 2026-12-10 |
-| ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 4 | 2026-12-13 |
+| ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 5 | 2026-12-14 |
 | ★☆☆☆☆ | [#9909](https://github.com/ansible-collections/community.general/issues/9909) yarn: throws errors due to --non-interactive and --production args | feature, module, has_pr, plugins, needs_maintainer | 8 | 2026-12-12 |
-| ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) github_app_access_token lookup: support resolving installation_id from repository owner/repo | feature, lookup, plugins | 2 | 2026-12-10 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | needs_triage, bug, has_pr, affects_2.20 | 3 | 2026-12-13 |
+| ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | needs_triage, bug, has_pr, affects_2.20 | 4 | 2026-12-14 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-12 |
 | ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-12 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 6 | 2026-12-10 |
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-13 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-14 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21996](https://github.com/langfuse/langfuse/issues/21996) bug: Graph shows “1 match” but dims every node when searching for the trace root | bug, single-trace-ui | 0 | 2026-12-12 |
-| ★★★☆☆ | [#21992](https://github.com/langfuse/langfuse/issues/21992) bug: (topics)useResponsesApi: true on custom OpenAI-compatible reasoning models skips 8192 token floor while @ai-sdk/openai drops reasoning: { effort: "none" } | bug, 🐞❔ unconfirmed bug | 0 | 2026-12-12 |
-| ★★☆☆☆ | [#21991](https://github.com/langfuse/langfuse/issues/21991) MCP server: long tool names exceed 64 characters once clients prefix them | bug, feat-mcp | 5 | 2026-12-13 |
-| ★★☆☆☆ | [#22020](https://github.com/langfuse/langfuse/issues/22020) bug: Datasets page incorrectly displays onboarding when datasets.hasAny query fails | bug, 🐞❔ unconfirmed bug, feat-datasets | 1 | 2026-12-13 |
-| ★★☆☆☆ | [#20157](https://github.com/langfuse/langfuse/issues/20157) bug(sdk-python): class objects passed as values are recorded as a dump of the class namespace | bug, sdk-python, stale | 1 | 2026-12-13 |
-| ★★☆☆☆ | [#19738](https://github.com/langfuse/langfuse/issues/19738) bug: Claude Code plugin backdates the first turn after a precomputed auto-compaction | bug, integrations | 1 | 2026-12-13 |
-| ★★☆☆☆ | [#21987](https://github.com/langfuse/langfuse/issues/21987) bug: CSP connect-src blocks dataset media uploads to custom S3-compatible endpoints | bug, self-hosting, feat-multimodal-media, integration-s3 | 1 | 2026-12-12 |
-| ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 27 | 2026-12-13 |
+| ★★★☆☆ | [#21700](https://github.com/langfuse/langfuse/issues/21700) bug: resetting the playground leaves window state and model keys in storage | bug, feat-playground | 0 | 2026-12-14 |
+| ★★★☆☆ | [#22044](https://github.com/langfuse/langfuse/issues/22044) bug: v4.98.0 Docker images were never published (release image builds failed) | bug, 🐞❔ unconfirmed bug, self-hosting, infra, CI | 0 | 2026-12-14 |
+| ★★☆☆☆ | [#22020](https://github.com/langfuse/langfuse/issues/22020) bug: Datasets page incorrectly displays onboarding when datasets.hasAny query fails | bug, 🐞❔ unconfirmed bug, feat-datasets | 1 | 2026-12-14 |
+| ★★☆☆☆ | [#22034](https://github.com/langfuse/langfuse/issues/22034) bug: pressing Enter twice in the Create API key dialog creates two keys | bug, feat-auth, feat-api | 1 | 2026-12-14 |
+| ★★☆☆☆ | [#22031](https://github.com/langfuse/langfuse/issues/22031) CI Runtime Report: 2026-12-07..2026-12-14 (W51) — failure rate 12.9% → 8.7%, every headline timing down, and one deliberate storybook trade-off to | improvement, ci-performance, feat-evals-ci-cd | 0 | 2026-12-14 |
+| ★★☆☆☆ | [#22026](https://github.com/langfuse/langfuse/issues/22026) bug: Datasets table resets to the first page when navigating back from a dataset | 🐞❔ unconfirmed bug, feat-datasets | 0 | 2026-12-14 |
+| ★☆☆☆☆ | [#21991](https://github.com/langfuse/langfuse/issues/21991) MCP server: long tool names exceed 64 characters once clients prefix them | feat-mcp | 5 | 2026-12-14 |
+| ★☆☆☆☆ | [#21990](https://github.com/langfuse/langfuse/issues/21990) feat(ai-gateway): support new provider: | feature, feat-ai-gateway, feat-ai-gateway-providers | 1 | 2026-12-14 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **384** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-13 22:24 UTC, took **94.7s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-14 10:03 UTC, took **94.5s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
