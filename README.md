@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-14 10:04 UTC_
+_Last updated: 2026-12-15 07:33 UTC_
 
-_Tracking **18** upstream repos, **385** relevant open issues._
+_Tracking **18** upstream repos, **384** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,26 +123,26 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
 | ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
 | ★★☆☆☆ | [#9741](https://github.com/ansible-collections/community.general/issues/9741) lvol doesn't recognize opts parameter on lvextend | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#8810](https://github.com/ansible-collections/community.general/issues/8810) vdo: no longer works in RHEL 9 | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#13533](https://github.com/ansible-collections/community.general/issues/13533) nmcli: Setting psk-flags to "0" renders Ansible output useless due to redactions | bug, module, plugins | 4 | 2026-12-11 |
-| ★★☆☆☆ | [#13547](https://github.com/ansible-collections/community.general/issues/13547) CI: pipx 1.19.3+ broken on macOS VMs | bug, module, plugins | 2 | 2026-12-10 |
-| ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 5 | 2026-12-14 |
+| ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 7 | 2026-12-15 |
 | ★☆☆☆☆ | [#9909](https://github.com/ansible-collections/community.general/issues/9909) yarn: throws errors due to --non-interactive and --production args | feature, module, has_pr, plugins, needs_maintainer | 8 | 2026-12-12 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | needs_triage, bug, has_pr, affects_2.20 | 4 | 2026-12-14 |
+| ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | needs_triage, bug, has_pr, affects_2.20 | 5 | 2026-12-14 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-12 |
 | ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-12 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 6 | 2026-12-10 |
 | ★★☆☆☆ | [#88049](https://github.com/ansible/ansible/issues/88049) ansible-galaxy: a retryable error (429/502/520/timeout) fails the install instead of retrying when the response cache is on | bug, has_pr, affects_2.22 | 2 | 2026-12-10 |
+| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | bug, has_pr, affects_2.20 | 18 | 2026-12-14 |
 | ★☆☆☆☆ | [#88069](https://github.com/ansible/ansible/issues/88069) [Feature Request] setup: detect ubuntu_codename from Linux Mint | module, needs_triage, has_pr, feature | 2 | 2026-12-13 |
-| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | bug, has_pr, affects_2.20 | 14 | 2026-12-13 |
 | ★☆☆☆☆ | [#87978](https://github.com/ansible/ansible/issues/87978) Set SYSLOG_IDENTIFIER when logging to journal | waiting_on_contributor, feature | 6 | 2026-12-10 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-14 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-15 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#21700](https://github.com/langfuse/langfuse/issues/21700) bug: resetting the playground leaves window state and model keys in storage | bug, feat-playground | 0 | 2026-12-14 |
-| ★★★☆☆ | [#22044](https://github.com/langfuse/langfuse/issues/22044) bug: v4.98.0 Docker images were never published (release image builds failed) | bug, 🐞❔ unconfirmed bug, self-hosting, infra, CI | 0 | 2026-12-14 |
-| ★★☆☆☆ | [#22020](https://github.com/langfuse/langfuse/issues/22020) bug: Datasets page incorrectly displays onboarding when datasets.hasAny query fails | bug, 🐞❔ unconfirmed bug, feat-datasets | 1 | 2026-12-14 |
-| ★★☆☆☆ | [#22034](https://github.com/langfuse/langfuse/issues/22034) bug: pressing Enter twice in the Create API key dialog creates two keys | bug, feat-auth, feat-api | 1 | 2026-12-14 |
-| ★★☆☆☆ | [#22031](https://github.com/langfuse/langfuse/issues/22031) CI Runtime Report: 2026-12-07..2026-12-14 (W51) — failure rate 12.9% → 8.7%, every headline timing down, and one deliberate storybook trade-off to | improvement, ci-performance, feat-evals-ci-cd | 0 | 2026-12-14 |
-| ★★☆☆☆ | [#22026](https://github.com/langfuse/langfuse/issues/22026) bug: Datasets table resets to the first page when navigating back from a dataset | 🐞❔ unconfirmed bug, feat-datasets | 0 | 2026-12-14 |
-| ★☆☆☆☆ | [#21991](https://github.com/langfuse/langfuse/issues/21991) MCP server: long tool names exceed 64 characters once clients prefix them | feat-mcp | 5 | 2026-12-14 |
-| ★☆☆☆☆ | [#21990](https://github.com/langfuse/langfuse/issues/21990) feat(ai-gateway): support new provider: | feature, feat-ai-gateway, feat-ai-gateway-providers | 1 | 2026-12-14 |
+| ★★★☆☆ | [#22112](https://github.com/langfuse/langfuse/issues/22112) bug: trace export (CSV/JSON) has no latency since the streaming rewrite in v3.121.0 | bug, feat-tracing, feat-exports | 0 | 2026-12-15 |
+| ★★★☆☆ | [#21996](https://github.com/langfuse/langfuse/issues/21996) bug: Graph shows “1 match” but dims every node when searching for the trace root | bug, single-trace-ui | 0 | 2026-12-14 |
+| ★★★☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 0 | 2026-12-14 |
+| ★★☆☆☆ | [#20228](https://github.com/langfuse/langfuse/issues/20228) bug(datasets): CSV import resolves even when row processing fails | bug, feat-datasets, stale | 1 | 2026-12-15 |
+| ★★☆☆☆ | [#20232](https://github.com/langfuse/langfuse/issues/20232) bug(score-analytics): multi-unit timeline averages ignore score counts | bug, feat-scores, stale, internal-analytics | 2 | 2026-12-15 |
+| ★★☆☆☆ | [#22099](https://github.com/langfuse/langfuse/issues/22099) bug(sdk-python): cost_details and usage_details are dropped on span, tool, agent and other non-generation observations | bug, sdk-python, feat-llm-cost-tracking, feat-otel | 1 | 2026-12-14 |
+| ★★☆☆☆ | [#19738](https://github.com/langfuse/langfuse/issues/19738) bug: Claude Code plugin backdates the first turn after a precomputed auto-compaction | bug, integrations | 4 | 2026-12-14 |
+| ★☆☆☆☆ | [#22026](https://github.com/langfuse/langfuse/issues/22026) bug: Datasets table resets to the first page when navigating back from a dataset | 🐞❔ unconfirmed bug, feat-datasets | 1 | 2026-12-14 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -249,7 +249,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 | ★★★★☆ | [#49230](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49230) awsfirehosereceiver per-record decompression amplification leads to remote DoS | bug, help wanted, receiver/awsfirehose | 6 | 2026-12-11 |
 | ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 9 | 2026-12-10 |
 | ★★★★☆ | [#51845](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) [receiver/kafka] Make the decompressed batch size limit configurable and recover from ErrDecompressTooLarge | good first issue, receiver/kafka | 5 | 2026-12-08 |
-| ★★★★☆ | [#51982](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51982) [receiver/k8sevents] watch stalls forever without logging: RetryWatcher retries every second and the observer never re-lists | bug, help wanted, receiver/k8sevents, internal/k8sinventory | 8 | 2026-12-04 |
+| ★★★★☆ | [#52962](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962) [CI CD] consider running AIX build and tests with a label | help wanted, good first issue, ci-cd | 4 | 2026-12-01 |
 
 ### [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **385** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-14 10:03 UTC, took **94.5s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-15 07:31 UTC, took **101.5s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
