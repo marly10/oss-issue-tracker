@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-16 14:13 UTC_
+_Last updated: 2026-12-16 22:13 UTC_
 
-_Tracking **18** upstream repos, **383** relevant open issues._
+_Tracking **18** upstream repos, **381** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -136,11 +136,11 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 2 | 2026-12-16 |
 | ★★☆☆☆ | [#83021](https://github.com/ansible/ansible/issues/83021) pkg_mgr.py looks in wrong directories for installp and dnf on AIX 7(.2) | bug, has_pr, affects_2.14 | 10 | 2026-12-16 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-15 |
 | ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | bug, has_pr, needs_verified, affects_2.20 | 5 | 2026-12-15 |
-| ★★☆☆☆ | [#87148](https://github.com/ansible/ansible/issues/87148) `run_once` + `register_host_variables` shares variable state across hosts in the batch (affects `set_fact`, and any action plugin using the new v2.21 dynamic var API) | bug, has_pr, affects_2.21 | 6 | 2026-12-12 |
-| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, has_pr, P3, verified, affects_2.16 | 6 | 2026-12-10 |
+| ★☆☆☆☆ | [#75456](https://github.com/ansible/ansible/issues/75456) role argspec validation doesn't run unless `tasks_from` entrypoint matches exactly | bug, has_pr, P3, affects_2.11, affects_2.12 | 16 | 2026-12-16 |
 | ★☆☆☆☆ | [#84756](https://github.com/ansible/ansible/issues/84756) support (or don't support) freeform parameters with `--extra-vars` | easyfix, has_pr, feature, P3 | 8 | 2026-12-15 |
 | ★☆☆☆☆ | [#88069](https://github.com/ansible/ansible/issues/88069) [Feature Request] setup: detect ubuntu_codename from Linux Mint | module, has_pr, feature | 2 | 2026-12-15 |
 | ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | bug, has_pr, affects_2.20 | 18 | 2026-12-14 |
@@ -210,10 +210,10 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 | ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-16 |
 | ★★★☆☆ | [#20693](https://github.com/langfuse/langfuse/issues/20693) bug(self-hosting): entrypoint passes database passwords on the command line (prisma --url, golang-migrate -database) | bug, self-hosting | 0 | 2026-12-16 |
 | ★★★☆☆ | [#22201](https://github.com/langfuse/langfuse/issues/22201) bug: literal `{{...}}` in a traced generation is treated as a prompt variable in the Playground | bug, feat-playground | 0 | 2026-12-16 |
-| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 3 | 2026-12-16 |
+| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 4 | 2026-12-16 |
 | ★★☆☆☆ | [#22192](https://github.com/langfuse/langfuse/issues/22192) bug: Model definitions "Last used" is always "-" on v4 (events_only) | bug, self-hosting, feat-models | 1 | 2026-12-16 |
 | ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 3 | 2026-12-16 |
-| ★☆☆☆☆ | [#22230](https://github.com/langfuse/langfuse/issues/22230) AI gateway: built-in India PII presets (PAN and Aadhaar) for the regex guardrail | feature, feat-ai-gateway, feat-ai-gateway-guardrails | 3 | 2026-12-16 |
+| ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 4 | 2026-12-16 |
 | ★☆☆☆☆ | [#20531](https://github.com/langfuse/langfuse/issues/20531) Proposal: Federated MCP tools with server-side tool bundles | feature, feat-mcp | 1 | 2026-12-16 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **383** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-16 14:11 UTC, took **101.4s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-16 22:11 UTC, took **99.4s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
