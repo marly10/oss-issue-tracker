@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-17 08:38 UTC_
+_Last updated: 2026-12-17 15:22 UTC_
 
-_Tracking **18** upstream repos, **380** relevant open issues._
+_Tracking **18** upstream repos, **381** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,7 +123,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, plugins | 2 | 2026-12-17 |
+| ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, plugins | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#4430](https://github.com/ansible-collections/community.general/issues/4430) nmcli not setting dns4_search. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-17 |
 | ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
@@ -136,14 +136,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-17 |
+| ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 2 | 2026-12-16 |
 | ★★☆☆☆ | [#83021](https://github.com/ansible/ansible/issues/83021) pkg_mgr.py looks in wrong directories for installp and dnf on AIX 7(.2) | bug, has_pr, affects_2.14 | 10 | 2026-12-16 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-15 |
-| ★★☆☆☆ | [#88068](https://github.com/ansible/ansible/issues/88068) [AI-generated-report + Suggestion] `--start-at-task` skips the matched task and the rest of its play when the match is not the first task of the play | bug, has_pr, needs_verified, affects_2.20 | 5 | 2026-12-15 |
+| ★☆☆☆☆ | [#86274](https://github.com/ansible/ansible/issues/86274) Add equivalent of inventory_hostname for delegated host | has_pr, feature | 2 | 2026-12-17 |
 | ★☆☆☆☆ | [#75456](https://github.com/ansible/ansible/issues/75456) role argspec validation doesn't run unless `tasks_from` entrypoint matches exactly | bug, has_pr, P3, affects_2.11, affects_2.12 | 16 | 2026-12-16 |
 | ★☆☆☆☆ | [#84756](https://github.com/ansible/ansible/issues/84756) support (or don't support) freeform parameters with `--extra-vars` | easyfix, has_pr, feature, P3 | 8 | 2026-12-15 |
-| ★☆☆☆☆ | [#88069](https://github.com/ansible/ansible/issues/88069) [Feature Request] setup: detect ubuntu_codename from Linux Mint | module, has_pr, feature | 2 | 2026-12-15 |
-| ★☆☆☆☆ | [#88014](https://github.com/ansible/ansible/issues/88014) CryptographyDeprecationWarning on every command with cryptography 51.0.0 (DSA import in _ssh_agent.py) | bug, has_pr, affects_2.20 | 18 | 2026-12-14 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -207,13 +207,13 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22344](https://github.com/langfuse/langfuse/issues/22344) bug: Editing a numeric score config can save an invalid range even when the update fails | bug, 🐞❔ unconfirmed bug | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22334](https://github.com/langfuse/langfuse/issues/22334) Skill version accepts conflicting file paths like a.md and a.md/b.md | bug, feat-api, feat-skill-management | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22331](https://github.com/langfuse/langfuse/issues/22331) bug: Mark Completed stays enabled when annotation queue settings fail to load | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-16 |
-| ★★★☆☆ | [#20693](https://github.com/langfuse/langfuse/issues/20693) bug(self-hosting): entrypoint passes database passwords on the command line (prisma --url, golang-migrate -database) | bug, self-hosting | 0 | 2026-12-16 |
+| ★★☆☆☆ | [#22383](https://github.com/langfuse/langfuse/issues/22383) feat: per-project rate-limit history for organizations (UI and API) | feat-dashboard, feature, feat-ingestion, feat-org-api | 0 | 2026-12-17 |
+| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 5 | 2026-12-17 |
 | ★★☆☆☆ | [#20249](https://github.com/langfuse/langfuse/issues/20249) bug: v4 historic backfill duplicates traces ingested via direct write during dual mode | bug, feat-otel, stale, feat-ingestion | 1 | 2026-12-17 |
-| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 4 | 2026-12-16 |
-| ★★☆☆☆ | [#22192](https://github.com/langfuse/langfuse/issues/22192) bug: Model definitions "Last used" is always "-" on v4 (events_only) | bug, self-hosting, feat-models | 1 | 2026-12-16 |
 | ★☆☆☆☆ | [#20256](https://github.com/langfuse/langfuse/issues/20256) feat: Add newest-first sorting to the session timeline | feat-sessions, single-session-ui, stale, feature | 2 | 2026-12-17 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -229,8 +229,8 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
-| ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-11-30 |
 | ★★☆☆☆ | [#3711](https://github.com/observIQ/bindplane-otel-collector/issues/3711) bindplane-agent_v2 source: self-metrics fail to export to Google Cloud with duplicate server_port / url_scheme labels | — | 0 | 2026-10-21 |
 | ★★☆☆☆ | [#3674](https://github.com/observIQ/bindplane-otel-collector/issues/3674) RPM package fails to install with --prefix: package is not relocatable | — | 0 | 2026-10-01 |
 | ★★☆☆☆ | [#3596](https://github.com/observIQ/bindplane-otel-collector/issues/3596) How to handle process stuck in shutdown. | — | 0 | 2026-08-04 |
@@ -242,6 +242,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★★★ | [#54615](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54615) [processor/transform] custom functions does not work in global conditions | bug, help wanted, good first issue, discussion needed, processor/transform | 2 | 2026-12-17 |
 | ★★★★★ | [#54119](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54119) [exporter/awss3] Validate resource_attrs_to_s3 keys instead of folding case-insensitive duplicates | enhancement, help wanted, good first issue, exporter/awss3 | 4 | 2026-12-10 |
 | ★★★★★ | [#52771](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52771) Support ways to use custom dialer | enhancement, good first issue, pkg/kafka/configkafka | 7 | 2026-12-08 |
 | ★★★★☆ | [#52509](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52509) Use generated semantic conventions references instead of local ones | good first issue, priority:p2, processor/k8sattributes | 3 | 2026-12-12 |
@@ -249,7 +250,6 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 9 | 2026-12-10 |
 | ★★★★☆ | [#51845](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) [receiver/kafka] Make the decompressed batch size limit configurable and recover from ErrDecompressTooLarge | good first issue, receiver/kafka | 5 | 2026-12-08 |
 | ★★★★☆ | [#52962](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962) [CI CD] consider running AIX build and tests with a label | help wanted, good first issue, ci-cd | 4 | 2026-12-01 |
-| ★★★★☆ | [#48079](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48079) [pkg/pdatatest] New MTS-focused metric assertion framework | enhancement, help wanted, never stale, pkg/pdatatest | 2 | 2026-11-25 |
 
 ### [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-17 08:36 UTC, took **99.5s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-17 15:20 UTC, took **108.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
