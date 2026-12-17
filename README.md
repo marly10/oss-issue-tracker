@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-17 19:49 UTC_
+_Last updated: 2026-12-17 23:09 UTC_
 
-_Tracking **18** upstream repos, **381** relevant open issues._
+_Tracking **18** upstream repos, **379** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -128,7 +128,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 | ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
 | ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
-| ★★☆☆☆ | [#9741](https://github.com/ansible-collections/community.general/issues/9741) lvol doesn't recognize opts parameter on lvextend | bug, module, has_pr, plugins | 3 | 2026-12-12 |
+| ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
 | ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 8 | 2026-12-15 |
 | ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) github_app_access_token lookup: support resolving installation_id from repository owner/repo | feature, lookup, plugins | 3 | 2026-12-15 |
 
@@ -136,10 +136,10 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-17 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, affects_2.22 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, P3, affects_2.17 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 3 | 2026-12-17 |
-| ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-15 |
 | ★☆☆☆☆ | [#75456](https://github.com/ansible/ansible/issues/75456) role argspec validation doesn't run unless `tasks_from` entrypoint matches exactly | bug, has_pr, P3, affects_2.11, affects_2.12 | 16 | 2026-12-16 |
@@ -207,12 +207,12 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22421](https://github.com/langfuse/langfuse/issues/22421) bug(sdk-python): `get_prompt(cache_ttl_seconds=0)` still writes to the prompt cache | bug, sdk-python, feat-prompt-management | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22441](https://github.com/langfuse/langfuse/issues/22441) bug: OTel modality tokens are priced on top of the total for LiveKit realtime calls | bug, feat-llm-cost-tracking, integration-otel, feat-otel, feat-billing | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22419](https://github.com/langfuse/langfuse/issues/22419) bug(sdk-python): `@observe` on an async generator makes `asyncio.timeout()` inside it a no-op | bug, sdk-python, integration-python-decorator | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22420](https://github.com/langfuse/langfuse/issues/22420) bug(sdk-python): `create_prompt` / `update_prompt` evict cached prompts whose names share the same prefix | bug, sdk-python, feat-prompt-management, unconfirmed-bug | 0 | 2026-12-17 |
-| ★★★☆☆ | [#22421](https://github.com/langfuse/langfuse/issues/22421) bug(sdk-python): `get_prompt(cache_ttl_seconds=0)` still writes to the prompt cache | bug, sdk-python, feat-prompt-management | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22344](https://github.com/langfuse/langfuse/issues/22344) bug: Editing a numeric score config can save an invalid range even when the update fails | bug, 🐞❔ unconfirmed bug | 0 | 2026-12-17 |
-| ★★★☆☆ | [#22334](https://github.com/langfuse/langfuse/issues/22334) Skill version accepts conflicting file paths like a.md and a.md/b.md | bug, feat-api, feat-skill-management | 0 | 2026-12-17 |
+| ★★☆☆☆ | [#22334](https://github.com/langfuse/langfuse/issues/22334) Skill version accepts conflicting file paths like a.md and a.md/b.md | bug, feat-api, feat-skill-management | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#22383](https://github.com/langfuse/langfuse/issues/22383) feat: per-project rate-limit history for organizations (UI and API) | feat-dashboard, feature, feat-ingestion, feat-org-api | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 5 | 2026-12-17 |
 
@@ -220,10 +220,8 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★☆ | [#6676](https://github.com/nightscout/cgm-remote-monitor/issues/6676) Horizontal Scrolling with mouse wheel (holding Shift key) | good-first-issue | 2 | 2026-11-23 |
 | ★★★★☆ | [#7540](https://github.com/nightscout/cgm-remote-monitor/issues/7540) BASE_URL and sub-directories. | good-first-issue | 6 | 2025-07-22 |
 | ★★★☆☆ | [#5742](https://github.com/nightscout/cgm-remote-monitor/issues/5742) Custom WebHook Support | help wanted, feature request | 2 | 2026-06-15 |
-| ★★★☆☆ | [#6028](https://github.com/nightscout/cgm-remote-monitor/issues/6028) Loopalyzer report has missing Active insulin rendering for some days | help wanted | 4 | 2020-10-14 |
 
 ### [observIQ/bindplane-otel-collector](https://github.com/observIQ/bindplane-otel-collector)
 
@@ -274,13 +272,13 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#867](https://github.com/splunk/splunk-sdk-python/issues/867) `verify=True` is not applied by `Index.attach`, AI remote tools and AI local tools | — | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#860](https://github.com/splunk/splunk-sdk-python/issues/860) Documentation suggestion: make TLS verification explicit in SDK connection examples | — | 0 | 2026-11-18 |
 | ★★☆☆☆ | [#704](https://github.com/splunk/splunk-sdk-python/issues/704) Unverified SSL context | — | 0 | 2026-09-04 |
 | ★★☆☆☆ | [#840](https://github.com/splunk/splunk-sdk-python/issues/840) mcp 2.x compatibility for splunklib.ai | — | 0 | 2026-09-03 |
 | ★★☆☆☆ | [#828](https://github.com/splunk/splunk-sdk-python/issues/828) Search Result Export with SSL off doesn't work | — | 0 | 2026-08-18 |
 | ★★☆☆☆ | [#785](https://github.com/splunk/splunk-sdk-python/issues/785) Splunk core -> python3.13 | — | 0 | 2026-05-13 |
 | ★★☆☆☆ | [#687](https://github.com/splunk/splunk-sdk-python/issues/687) Custom command have high CPU load / RAM usage | bug, Custom Search Commands | 1 | 2026-03-20 |
-| ★★☆☆☆ | [#617](https://github.com/splunk/splunk-sdk-python/issues/617) Question - High performing and high scale KVstore content retrieval with the Splunk Python SDK | bug, KV Store | 2 | 2025-11-13 |
 | ★☆☆☆☆ | [#831](https://github.com/splunk/splunk-sdk-python/issues/831) `SPLUNK_HOME` absolute-path check in `splunklib.ai.tools` fails on Windows | — | 1 | 2026-08-19 |
 
 ### [traceloop/openllmetry](https://github.com/traceloop/openllmetry)
@@ -303,7 +301,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-17 19:48 UTC, took **101.1s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-17 23:07 UTC, took **103.2s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
