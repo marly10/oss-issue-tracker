@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-17 15:22 UTC_
+_Last updated: 2026-12-17 19:49 UTC_
 
 _Tracking **18** upstream repos, **381** relevant open issues._
 
@@ -104,12 +104,12 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#1229](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1229) exporter/collector: cumulative points with sub-microsecond intervals fail Cloud Monitoring validation | — | 0 | 2026-12-15 |
 | ★★☆☆☆ | [#912](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/912) Dependency Dashboard | priority: p3, dependencies | 0 | 2026-11-28 |
 | ★★☆☆☆ | [#1038](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1038) Disabling the normalizer breaks unknown metrics | bug, priority: p2 | 1 | 2026-11-03 |
 | ★★☆☆☆ | [#1039](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1039) Cloud Trace does not display error span status description | bug, priority: p3, Blocked | 4 | 2025-06-02 |
 | ★★☆☆☆ | [#733](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/733) Remove HTTP method from span name | enhancement, priority: p2 | 5 | 2024-01-31 |
 | ★★☆☆☆ | [#707](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/707) Add metrics for export RPCs | enhancement, priority: p2 | 4 | 2023-08-15 |
+| ★☆☆☆☆ | [#1229](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1229) exporter/collector: cumulative points with sub-microsecond intervals fail Cloud Monitoring validation | — | 1 | 2026-12-17 |
 | ★☆☆☆☆ | [#1068](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1068) Duplicate label key encountered service_name on trace metrics | — | 22 | 2025-09-29 |
 | ★☆☆☆☆ | [#1017](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1017) Client metrics for cross-project GCS traffic | — | 6 | 2025-02-19 |
 
@@ -136,12 +136,12 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, affects_2.22 | 1 | 2026-12-17 |
+| ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, P3, affects_2.17 | 1 | 2026-12-17 |
+| ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 1 | 2026-12-17 |
-| ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 2 | 2026-12-16 |
-| ★★☆☆☆ | [#83021](https://github.com/ansible/ansible/issues/83021) pkg_mgr.py looks in wrong directories for installp and dnf on AIX 7(.2) | bug, has_pr, affects_2.14 | 10 | 2026-12-16 |
 | ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-15 |
-| ★☆☆☆☆ | [#86274](https://github.com/ansible/ansible/issues/86274) Add equivalent of inventory_hostname for delegated host | has_pr, feature | 2 | 2026-12-17 |
 | ★☆☆☆☆ | [#75456](https://github.com/ansible/ansible/issues/75456) role argspec validation doesn't run unless `tasks_from` entrypoint matches exactly | bug, has_pr, P3, affects_2.11, affects_2.12 | 16 | 2026-12-16 |
 | ★☆☆☆☆ | [#84756](https://github.com/ansible/ansible/issues/84756) support (or don't support) freeform parameters with `--extra-vars` | easyfix, has_pr, feature, P3 | 8 | 2026-12-15 |
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22441](https://github.com/langfuse/langfuse/issues/22441) bug: OTel modality tokens are priced on top of the total for LiveKit realtime calls | bug, feat-llm-cost-tracking, integration-otel, feat-otel, feat-billing | 0 | 2026-12-17 |
+| ★★★☆☆ | [#22419](https://github.com/langfuse/langfuse/issues/22419) bug(sdk-python): `@observe` on an async generator makes `asyncio.timeout()` inside it a no-op | bug, sdk-python, integration-python-decorator | 0 | 2026-12-17 |
+| ★★★☆☆ | [#22420](https://github.com/langfuse/langfuse/issues/22420) bug(sdk-python): `create_prompt` / `update_prompt` evict cached prompts whose names share the same prefix | bug, sdk-python, feat-prompt-management, unconfirmed-bug | 0 | 2026-12-17 |
+| ★★★☆☆ | [#22421](https://github.com/langfuse/langfuse/issues/22421) bug(sdk-python): `get_prompt(cache_ttl_seconds=0)` still writes to the prompt cache | bug, sdk-python, feat-prompt-management | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22344](https://github.com/langfuse/langfuse/issues/22344) bug: Editing a numeric score config can save an invalid range even when the update fails | bug, 🐞❔ unconfirmed bug | 0 | 2026-12-17 |
 | ★★★☆☆ | [#22334](https://github.com/langfuse/langfuse/issues/22334) Skill version accepts conflicting file paths like a.md and a.md/b.md | bug, feat-api, feat-skill-management | 0 | 2026-12-17 |
-| ★★★☆☆ | [#22331](https://github.com/langfuse/langfuse/issues/22331) bug: Mark Completed stays enabled when annotation queue settings fail to load | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 0 | 2026-12-17 |
-| ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-16 |
 | ★★☆☆☆ | [#22383](https://github.com/langfuse/langfuse/issues/22383) feat: per-project rate-limit history for organizations (UI and API) | feat-dashboard, feature, feat-ingestion, feat-org-api | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 5 | 2026-12-17 |
-| ★★☆☆☆ | [#20249](https://github.com/langfuse/langfuse/issues/20249) bug: v4 historic backfill duplicates traces ingested via direct write during dual mode | bug, feat-otel, stale, feat-ingestion | 1 | 2026-12-17 |
-| ★☆☆☆☆ | [#20256](https://github.com/langfuse/langfuse/issues/20256) feat: Add newest-first sorting to the session timeline | feat-sessions, single-session-ui, stale, feature | 2 | 2026-12-17 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -242,7 +242,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★★ | [#54615](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54615) [processor/transform] custom functions does not work in global conditions | bug, help wanted, good first issue, discussion needed, processor/transform | 2 | 2026-12-17 |
+| ★★★★★ | [#54615](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54615) [processor/transform] custom functions does not work in global conditions | bug, help wanted, good first issue, discussion needed, processor/transform | 3 | 2026-12-17 |
 | ★★★★★ | [#54119](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54119) [exporter/awss3] Validate resource_attrs_to_s3 keys instead of folding case-insensitive duplicates | enhancement, help wanted, good first issue, exporter/awss3 | 4 | 2026-12-10 |
 | ★★★★★ | [#52771](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52771) Support ways to use custom dialer | enhancement, good first issue, pkg/kafka/configkafka | 7 | 2026-12-08 |
 | ★★★★☆ | [#52509](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52509) Use generated semantic conventions references instead of local ones | good first issue, priority:p2, processor/k8sattributes | 3 | 2026-12-12 |
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-17 15:20 UTC, took **108.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-17 19:48 UTC, took **101.1s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
