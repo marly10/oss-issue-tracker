@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-16 22:13 UTC_
+_Last updated: 2026-12-17 02:22 UTC_
 
-_Tracking **18** upstream repos, **381** relevant open issues._
+_Tracking **18** upstream repos, **380** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
 | ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
 | ★★☆☆☆ | [#9741](https://github.com/ansible-collections/community.general/issues/9741) lvol doesn't recognize opts parameter on lvextend | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★★☆☆☆ | [#8810](https://github.com/ansible-collections/community.general/issues/8810) vdo: no longer works in RHEL 9 | bug, module, has_pr, plugins | 3 | 2026-12-12 |
-| ★★☆☆☆ | [#5031](https://github.com/ansible-collections/community.general/issues/5031) netcup_dns: doesn't delete A/AAAA records when setting a CNAME record and vice versa | bug, module, has_pr, plugins, net_tools | 3 | 2026-12-12 |
 | ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 8 | 2026-12-15 |
 | ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) github_app_access_token lookup: support resolving installation_id from repository owner/repo | feature, lookup, plugins | 3 | 2026-12-15 |
 | ★☆☆☆☆ | [#9909](https://github.com/ansible-collections/community.general/issues/9909) yarn: throws errors due to --non-interactive and --production args | feature, module, has_pr, plugins, needs_maintainer | 8 | 2026-12-12 |
@@ -175,13 +175,13 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-16 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
 | ★★☆☆☆ | [#548](https://github.com/grafana/google-bigquery-datasource/issues/548) Ensure BigQuery is React 19 compatible | — | 0 | 2026-07-24 |
 | ★★☆☆☆ | [#533](https://github.com/grafana/google-bigquery-datasource/issues/533) Feature: GCE for Alerting | — | 0 | 2026-06-28 |
-| ★★☆☆☆ | [#522](https://github.com/grafana/google-bigquery-datasource/issues/522) Grafana 13.0.2 BigQuery Query Variable definition Field Always Cleared | — | 0 | 2026-06-10 |
+| ★☆☆☆☆ | [#372](https://github.com/grafana/google-bigquery-datasource/issues/372) feat: Allow to search datasets and get their metadata | stale | 1 | 2026-12-17 |
 | ★☆☆☆☆ | [#502](https://github.com/grafana/google-bigquery-datasource/issues/502) NUMERIC / BIGNUMERIC values lose precision (converted via float64) | — | 2 | 2026-07-04 |
 
 ### [grafana/grafana-ansible-collection](https://github.com/grafana/grafana-ansible-collection)
@@ -209,11 +209,11 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 |---|---|---|---|---|
 | ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-16 |
 | ★★★☆☆ | [#20693](https://github.com/langfuse/langfuse/issues/20693) bug(self-hosting): entrypoint passes database passwords on the command line (prisma --url, golang-migrate -database) | bug, self-hosting | 0 | 2026-12-16 |
-| ★★★☆☆ | [#22201](https://github.com/langfuse/langfuse/issues/22201) bug: literal `{{...}}` in a traced generation is treated as a prompt variable in the Playground | bug, feat-playground | 0 | 2026-12-16 |
+| ★★☆☆☆ | [#20249](https://github.com/langfuse/langfuse/issues/20249) bug: v4 historic backfill duplicates traces ingested via direct write during dual mode | bug, feat-otel, stale, feat-ingestion | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 4 | 2026-12-16 |
 | ★★☆☆☆ | [#22192](https://github.com/langfuse/langfuse/issues/22192) bug: Model definitions "Last used" is always "-" on v4 (events_only) | bug, self-hosting, feat-models | 1 | 2026-12-16 |
 | ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 3 | 2026-12-16 |
-| ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 4 | 2026-12-16 |
+| ★☆☆☆☆ | [#20256](https://github.com/langfuse/langfuse/issues/20256) feat: Add newest-first sorting to the session timeline | feat-sessions, single-session-ui, stale, feature | 2 | 2026-12-17 |
 | ★☆☆☆☆ | [#20531](https://github.com/langfuse/langfuse/issues/20531) Proposal: Federated MCP tools with server-side tool bundles | feature, feat-mcp | 1 | 2026-12-16 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -303,7 +303,7 @@ _Tracking **18** upstream repos, **381** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-16 22:11 UTC, took **99.4s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-17 02:21 UTC, took **98.0s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
