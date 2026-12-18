@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-18 14:58 UTC_
+_Last updated: 2026-12-18 19:29 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -109,7 +109,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#1039](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1039) Cloud Trace does not display error span status description | bug, priority: p3, Blocked | 4 | 2025-06-02 |
 | ★★☆☆☆ | [#733](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/733) Remove HTTP method from span name | enhancement, priority: p2 | 5 | 2024-01-31 |
 | ★★☆☆☆ | [#707](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/707) Add metrics for export RPCs | enhancement, priority: p2 | 4 | 2023-08-15 |
-| ★☆☆☆☆ | [#1229](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1229) exporter/collector: cumulative points with sub-microsecond intervals fail Cloud Monitoring validation | — | 1 | 2026-12-17 |
+| ★☆☆☆☆ | [#1229](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1229) exporter/collector: cumulative points with sub-microsecond intervals fail Cloud Monitoring validation | — | 2 | 2026-12-18 |
 | ★☆☆☆☆ | [#1068](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1068) Duplicate label key encountered service_name on trace metrics | — | 22 | 2025-09-29 |
 | ★☆☆☆☆ | [#1017](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1017) Client metrics for cross-project GCS traffic | — | 6 | 2025-02-19 |
 
@@ -143,7 +143,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, P3, affects_2.17 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 1 | 2026-12-17 |
-| ★☆☆☆☆ | [#75456](https://github.com/ansible/ansible/issues/75456) role argspec validation doesn't run unless `tasks_from` entrypoint matches exactly | bug, has_pr, P3, affects_2.11, affects_2.12 | 16 | 2026-12-16 |
+| ★☆☆☆☆ | [#82459](https://github.com/ansible/ansible/issues/82459) Unarchive module inherits permissions from original zip-file. Docs not clear | module, has_pr, docs, P3, verified, affects_2.14 | 3 | 2026-12-18 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22528](https://github.com/langfuse/langfuse/issues/22528) AI Gateway — Quadratic $O(N^2)$ CPU DoS & Unbudgeted `span_scratch` Memory Allocation in Regex Redaction | bug, security, feat-ai-gateway, feat-ai-gateway-guardrails | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22521](https://github.com/langfuse/langfuse/issues/22521) Self-Hosted S3 Blob Storage — Host AWS IAM Credential Forwarding, Unrestricted Internal Bucket Access & Disabled-by-Default SSRF Validation (Chained) | bug, security, self-hosting, integration-s3, feat-blob-storage-export | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22538](https://github.com/langfuse/langfuse/issues/22538) Client Privacy — Missing PostHog Session-Replay Masking (`ph-no-capture`) Across Halo In-App Agent Chat Transcripts & History | bug, security, feat-halo | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22530](https://github.com/langfuse/langfuse/issues/22530) Authentication — Pre-Verification User Creation, Pending Invitation Hijacking & OAuth Lockout in Email Signup Flows | bug, feat-auth, security | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22548](https://github.com/langfuse/langfuse/issues/22548) `compileTemplateString` Uses Prototype-Walking `in` Operator in Prompt & Eval Templates | bug, feat-prompt-management | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22551](https://github.com/langfuse/langfuse/issues/22551) Frontend Defense-in-Depth — In-App Agent `RedirectActionButton` Missing Originating Tool-Name Verification & Safe-Path Guard | bug, security, feat-halo | 0 | 2026-12-18 |
-| ★★☆☆☆ | [#22489](https://github.com/langfuse/langfuse/issues/22489) bug: playground streaming drops the provider error message | bug, 🐞❔ unconfirmed bug, feat-playground | 1 | 2026-12-18 |
-| ★★☆☆☆ | [#22547](https://github.com/langfuse/langfuse/issues/22547) AI Gateway — Outbound SSRF Policy Edge Cases (Trailing FQDN Dot & Deprecated IPv6 Site-Local Range) | bug, security, feat-ai-gateway | 1 | 2026-12-18 |
+| ★★★☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22135](https://github.com/langfuse/langfuse/issues/22135) bug: editing a dataset item silently reverts fields changed in another tab | bug, feat-datasets | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22147](https://github.com/langfuse/langfuse/issues/22147) bug: dataset items created via API or SDK silently round large integers | bug, feat-datasets | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#19493](https://github.com/langfuse/langfuse/issues/19493) bug: docker compose worker starts before langfuse-web finishes migrations. Default model prices and dashboards never load | bug, self-hosting | 2 | 2026-12-18 |
+| ★★☆☆☆ | [#22193](https://github.com/langfuse/langfuse/issues/22193) bug: Tracing table pages repeat and skip rows when start times are equal | bug, feat-tracing | 1 | 2026-12-18 |
+| ★★☆☆☆ | [#22192](https://github.com/langfuse/langfuse/issues/22192) bug: Model definitions "Last used" is always "-" on v4 (events_only) | bug, self-hosting, feat-models | 1 | 2026-12-18 |
+| ★☆☆☆☆ | [#21604](https://github.com/langfuse/langfuse/issues/21604) [Feature Request] opencode-observability-plugin: emit agent skill telemetry (v4 skill fields: skillNamesAvailable / skillsNamesLoaded / skillFilesLoaded / skillVersionsAvailable) | feat-agents, feature, feat-skill-management, integration-opencode | 2 | 2026-12-18 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -227,14 +227,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3861](https://github.com/observIQ/bindplane-otel-collector/issues/3861) Mirror from DBDOT: docs(updater): Correct the privileges the updater needs on Linux (#191) | dbdot-mirror-issue | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#3860](https://github.com/observIQ/bindplane-otel-collector/issues/3860) Mirror from DBDOT: fix(package): Never stop restarting the collector service (#190) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
 | ★★☆☆☆ | [#3711](https://github.com/observIQ/bindplane-otel-collector/issues/3711) bindplane-agent_v2 source: self-metrics fail to export to Google Cloud with duplicate server_port / url_scheme labels | — | 0 | 2026-10-21 |
 | ★★☆☆☆ | [#3674](https://github.com/observIQ/bindplane-otel-collector/issues/3674) RPM package fails to install with --prefix: package is not relocatable | — | 0 | 2026-10-01 |
-| ★★☆☆☆ | [#3596](https://github.com/observIQ/bindplane-otel-collector/issues/3596) How to handle process stuck in shutdown. | — | 0 | 2026-08-04 |
-| ★★☆☆☆ | [#2542](https://github.com/observIQ/bindplane-otel-collector/issues/2542) Add TCP Check receiver | — | 0 | 2025-08-23 |
+| ★☆☆☆☆ | [#3857](https://github.com/observIQ/bindplane-otel-collector/issues/3857) Mirror from DBDOT: chore(release): generate SBOMs for the full build (#187) | dbdot-mirror-issue | 1 | 2026-12-18 |
 | ★☆☆☆☆ | [#3781](https://github.com/observIQ/bindplane-otel-collector/issues/3781) Cannot find referenced version 1.74.1 | — | 1 | 2026-11-30 |
-| ★☆☆☆☆ | [#2296](https://github.com/observIQ/bindplane-otel-collector/issues/2296) install_unix.sh breaks with status code 2 in non-interactive environments | — | 4 | 2026-03-04 |
 
 ### [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-18 14:57 UTC, took **100.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-18 19:27 UTC, took **95.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
