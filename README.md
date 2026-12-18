@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-18 19:29 UTC_
+_Last updated: 2026-12-18 22:59 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22623](https://github.com/langfuse/langfuse/issues/22623) bug: OTel ingestion emits {} instead of null for missing input/output in TraceLoop and OpenInference spans | bug, integration-otel, feat-otel | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22542](https://github.com/langfuse/langfuse/issues/22542) Unauthenticated Email OTP Invalidation (DoS) on `credentials.resetPassword` | bug, feat-auth, security, unconfirmed-bug | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22523](https://github.com/langfuse/langfuse/issues/22523) Cross-Tenant Unilateral Organization Injection, PII/IdP Disclosure & User Enumeration via Membership and SCIM Endpoints (Chained) | bug, feat-rbac, security, feat-scim, Security Swarm | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22135](https://github.com/langfuse/langfuse/issues/22135) bug: editing a dataset item silently reverts fields changed in another tab | bug, feat-datasets | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22147](https://github.com/langfuse/langfuse/issues/22147) bug: dataset items created via API or SDK silently round large integers | bug, feat-datasets | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#19493](https://github.com/langfuse/langfuse/issues/19493) bug: docker compose worker starts before langfuse-web finishes migrations. Default model prices and dashboards never load | bug, self-hosting | 2 | 2026-12-18 |
 | ★★☆☆☆ | [#22193](https://github.com/langfuse/langfuse/issues/22193) bug: Tracing table pages repeat and skip rows when start times are equal | bug, feat-tracing | 1 | 2026-12-18 |
-| ★★☆☆☆ | [#22192](https://github.com/langfuse/langfuse/issues/22192) bug: Model definitions "Last used" is always "-" on v4 (events_only) | bug, self-hosting, feat-models | 1 | 2026-12-18 |
-| ★☆☆☆☆ | [#21604](https://github.com/langfuse/langfuse/issues/21604) [Feature Request] opencode-observability-plugin: emit agent skill telemetry (v4 skill fields: skillNamesAvailable / skillsNamesLoaded / skillFilesLoaded / skillVersionsAvailable) | feat-agents, feature, feat-skill-management, integration-opencode | 2 | 2026-12-18 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-18 19:27 UTC, took **95.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-18 22:58 UTC, took **95.5s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
