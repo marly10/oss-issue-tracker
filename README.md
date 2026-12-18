@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-18 02:12 UTC_
+_Last updated: 2026-12-18 08:10 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,7 +136,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | — | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, affects_2.22 | 1 | 2026-12-18 |
 | ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-17 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, affects_2.22 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, P3, affects_2.17 | 1 | 2026-12-17 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22421](https://github.com/langfuse/langfuse/issues/22421) bug(sdk-python): `get_prompt(cache_ttl_seconds=0)` still writes to the prompt cache | bug, sdk-python, feat-prompt-management | 0 | 2026-12-17 |
-| ★★★☆☆ | [#22419](https://github.com/langfuse/langfuse/issues/22419) bug(sdk-python): `@observe` on an async generator makes `asyncio.timeout()` inside it a no-op | bug, sdk-python, integration-python-decorator | 0 | 2026-12-17 |
-| ★★★☆☆ | [#22420](https://github.com/langfuse/langfuse/issues/22420) bug(sdk-python): `create_prompt` / `update_prompt` evict cached prompts whose names share the same prefix | bug, sdk-python, feat-prompt-management, unconfirmed-bug | 0 | 2026-12-17 |
+| ★★★☆☆ | [#22481](https://github.com/langfuse/langfuse/issues/22481) docs: cost_details with custom keys gets no total cost, and cost works on non-generation observations | bug, feat-llm-cost-tracking, documentation, feat-otel | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#22483](https://github.com/langfuse/langfuse/issues/22483) bug: `flush_interval=float("nan")` / `inf` constructor argument is accepted, then wedges or kills background consumer threads (silent data loss) | 🐞❔ unconfirmed bug | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 6 | 2026-12-18 |
 | ★★☆☆☆ | [#20346](https://github.com/langfuse/langfuse/issues/20346) bug(datasets): runs table metrics return raw score rows to the web process (~440 MB per page), blocking other requests incl. OTel ingestion | bug, feat-datasets, performance, stale, back-end-performance | 2 | 2026-12-18 |
 | ★★☆☆☆ | [#22334](https://github.com/langfuse/langfuse/issues/22334) Skill version accepts conflicting file paths like a.md and a.md/b.md | bug, feat-api, feat-skill-management | 2 | 2026-12-18 |
 | ★★☆☆☆ | [#22468](https://github.com/langfuse/langfuse/issues/22468) bug: OpenAI Responses custom tool calls are dropped from tool_calls / tool_call_names | bug, integration-openai, feat-tracing, feat-ingestion | 1 | 2026-12-18 |
 | ★★☆☆☆ | [#22441](https://github.com/langfuse/langfuse/issues/22441) bug: OTel modality tokens are priced on top of the total for LiveKit realtime calls | bug, feat-llm-cost-tracking, integration-otel, feat-otel, feat-billing | 1 | 2026-12-17 |
-| ★★☆☆☆ | [#22383](https://github.com/langfuse/langfuse/issues/22383) feat: per-project rate-limit history for organizations (UI and API) | feat-dashboard, feature, feat-ingestion, feat-org-api | 0 | 2026-12-17 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-18 02:10 UTC, took **93.5s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
+_Last run: 2026-12-18 08:08 UTC, took **94.5s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
