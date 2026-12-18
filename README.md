@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-18 08:10 UTC_
+_Last updated: 2026-12-18 14:58 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13606](https://github.com/ansible-collections/community.general/issues/13606) homebrew_tap: trust=true fails for a tap with a custom remote URL | bug, module, has_pr, plugins | 2 | 2026-12-18 |
 | ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, plugins | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#4430](https://github.com/ansible-collections/community.general/issues/4430) nmcli not setting dns4_search. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-17 |
 | ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
-| ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
 | ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
 | ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 8 | 2026-12-15 |
 | ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) github_app_access_token lookup: support resolving installation_id from repository owner/repo | feature, lookup, plugins | 3 | 2026-12-15 |
@@ -136,13 +136,13 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 4 | 2026-12-18 |
+| ★★☆☆☆ | [#87031](https://github.com/ansible/ansible/issues/87031) 2.21.0 regresses in sandboxed environments that block Unix-domain socket creation | bug, has_pr, P3, affects_2.21 | 4 | 2026-12-18 |
 | ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, affects_2.22 | 1 | 2026-12-18 |
-| ★★☆☆☆ | [#88080](https://github.com/ansible/ansible/issues/88080) ansible.builtin.vars lookup ignores default=none | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-17 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, affects_2.22 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, P3, affects_2.17 | 1 | 2026-12-17 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 1 | 2026-12-17 |
-| ★★☆☆☆ | [#88063](https://github.com/ansible/ansible/issues/88063) Inappropriate error message when masking non-existent systemd service at global scope | module, needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-15 |
 | ★☆☆☆☆ | [#75456](https://github.com/ansible/ansible/issues/75456) role argspec validation doesn't run unless `tasks_from` entrypoint matches exactly | bug, has_pr, P3, affects_2.11, affects_2.12 | 16 | 2026-12-16 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -195,26 +195,26 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
+| ★★★☆☆ | [#118172](https://github.com/kubernetes/kubernetes/issues/118172) kubelet parameter(eviction-max-pod-grace-period ), not work as expected like officical comment. | kind/bug, priority/backlog, kind/documentation, sig/node, help wanted, priority/important-longterm, good first issue, triage/accepted | 48 | 2026-12-18 |
 | ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
 | ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-03 |
 | ★★★☆☆ | [#144622](https://github.com/kubernetes/kubernetes/issues/144622) [Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after "should handle streaming timeout" or "Cgroup Driver From CRI ... CRI is outdated" | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-02 |
 | ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 37 | 2026-12-02 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 40 | 2026-12-02 |
 | ★★★☆☆ | [#144431](https://github.com/kubernetes/kubernetes/issues/144431) DRA Node Allocatable Resources: hugepages e2e cases never run in CI | area/test, sig/node, help wanted, priority/important-longterm, kind/failing-test, triage/accepted, wg/device-management | 6 | 2026-11-30 |
-| ★★★☆☆ | [#141200](https://github.com/kubernetes/kubernetes/issues/141200) [Flaking Test] [sig-node] [Feature:GPUDevicePlugin] Sanity test using nvidia-smi [Provider:aws,gce] should run nvidia-smi and cuda-demo-suite [Serial] | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 10 | 2026-11-24 |
 
 ### [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22481](https://github.com/langfuse/langfuse/issues/22481) docs: cost_details with custom keys gets no total cost, and cost works on non-generation observations | bug, feat-llm-cost-tracking, documentation, feat-otel | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 0 | 2026-12-18 |
-| ★★☆☆☆ | [#22483](https://github.com/langfuse/langfuse/issues/22483) bug: `flush_interval=float("nan")` / `inf` constructor argument is accepted, then wedges or kills background consumer threads (silent data loss) | 🐞❔ unconfirmed bug | 0 | 2026-12-18 |
-| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 6 | 2026-12-18 |
-| ★★☆☆☆ | [#20346](https://github.com/langfuse/langfuse/issues/20346) bug(datasets): runs table metrics return raw score rows to the web process (~440 MB per page), blocking other requests incl. OTel ingestion | bug, feat-datasets, performance, stale, back-end-performance | 2 | 2026-12-18 |
-| ★★☆☆☆ | [#22334](https://github.com/langfuse/langfuse/issues/22334) Skill version accepts conflicting file paths like a.md and a.md/b.md | bug, feat-api, feat-skill-management | 2 | 2026-12-18 |
-| ★★☆☆☆ | [#22468](https://github.com/langfuse/langfuse/issues/22468) bug: OpenAI Responses custom tool calls are dropped from tool_calls / tool_call_names | bug, integration-openai, feat-tracing, feat-ingestion | 1 | 2026-12-18 |
-| ★★☆☆☆ | [#22441](https://github.com/langfuse/langfuse/issues/22441) bug: OTel modality tokens are priced on top of the total for LiveKit realtime calls | bug, feat-llm-cost-tracking, integration-otel, feat-otel, feat-billing | 1 | 2026-12-17 |
+| ★★★☆☆ | [#22528](https://github.com/langfuse/langfuse/issues/22528) AI Gateway — Quadratic $O(N^2)$ CPU DoS & Unbudgeted `span_scratch` Memory Allocation in Regex Redaction | bug, security, feat-ai-gateway, feat-ai-gateway-guardrails | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22521](https://github.com/langfuse/langfuse/issues/22521) Self-Hosted S3 Blob Storage — Host AWS IAM Credential Forwarding, Unrestricted Internal Bucket Access & Disabled-by-Default SSRF Validation (Chained) | bug, security, self-hosting, integration-s3, feat-blob-storage-export | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22538](https://github.com/langfuse/langfuse/issues/22538) Client Privacy — Missing PostHog Session-Replay Masking (`ph-no-capture`) Across Halo In-App Agent Chat Transcripts & History | bug, security, feat-halo | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22530](https://github.com/langfuse/langfuse/issues/22530) Authentication — Pre-Verification User Creation, Pending Invitation Hijacking & OAuth Lockout in Email Signup Flows | bug, feat-auth, security | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22548](https://github.com/langfuse/langfuse/issues/22548) `compileTemplateString` Uses Prototype-Walking `in` Operator in Prompt & Eval Templates | bug, feat-prompt-management | 0 | 2026-12-18 |
+| ★★★☆☆ | [#22551](https://github.com/langfuse/langfuse/issues/22551) Frontend Defense-in-Depth — In-App Agent `RedirectActionButton` Missing Originating Tool-Name Verification & Safe-Path Guard | bug, security, feat-halo | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#22489](https://github.com/langfuse/langfuse/issues/22489) bug: playground streaming drops the provider error message | bug, 🐞❔ unconfirmed bug, feat-playground | 1 | 2026-12-18 |
+| ★★☆☆☆ | [#22547](https://github.com/langfuse/langfuse/issues/22547) AI Gateway — Outbound SSRF Policy Edge Cases (Trailing FQDN Dot & Deprecated IPv6 Site-Local Range) | bug, security, feat-ai-gateway | 1 | 2026-12-18 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-18 08:08 UTC, took **94.5s**, **126** GitHub API calls, **4874/5000** rate limit remaining._
+_Last run: 2026-12-18 14:57 UTC, took **100.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
