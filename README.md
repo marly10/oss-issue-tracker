@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-19 17:37 UTC_
+_Last updated: 2026-12-19 20:30 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -109,7 +109,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#1039](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1039) Cloud Trace does not display error span status description | bug, priority: p3, Blocked | 4 | 2025-06-02 |
 | ★★☆☆☆ | [#733](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/733) Remove HTTP method from span name | enhancement, priority: p2 | 5 | 2024-01-31 |
 | ★★☆☆☆ | [#707](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/707) Add metrics for export RPCs | enhancement, priority: p2 | 4 | 2023-08-15 |
-| ★☆☆☆☆ | [#1229](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1229) exporter/collector: cumulative points with sub-microsecond intervals fail Cloud Monitoring validation | — | 2 | 2026-12-18 |
+| ★☆☆☆☆ | [#1229](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1229) exporter/collector: cumulative points with sub-microsecond intervals fail Cloud Monitoring validation | — | 3 | 2026-12-19 |
 | ★☆☆☆☆ | [#1068](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1068) Duplicate label key encountered service_name on trace metrics | — | 22 | 2025-09-29 |
 | ★☆☆☆☆ | [#1017](https://github.com/GoogleCloudPlatform/opentelemetry-operations-go/issues/1017) Client metrics for cross-project GCS traffic | — | 6 | 2025-02-19 |
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-19 17:36 UTC, took **88.4s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-19 20:29 UTC, took **90.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
