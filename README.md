@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-18 22:59 UTC_
+_Last updated: 2026-12-19 01:55 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#13606](https://github.com/ansible-collections/community.general/issues/13606) homebrew_tap: trust=true fails for a tap with a custom remote URL | bug, module, has_pr, plugins | 2 | 2026-12-18 |
 | ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, plugins | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#4430](https://github.com/ansible-collections/community.general/issues/4430) nmcli not setting dns4_search. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-17 |
 | ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
+| ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
+| ★★☆☆☆ | [#9741](https://github.com/ansible-collections/community.general/issues/9741) lvol doesn't recognize opts parameter on lvextend | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
 | ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 8 | 2026-12-15 |
-| ★☆☆☆☆ | [#13525](https://github.com/ansible-collections/community.general/issues/13525) github_app_access_token lookup: support resolving installation_id from repository owner/repo | feature, lookup, plugins | 3 | 2026-12-15 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22625](https://github.com/langfuse/langfuse/issues/22625) bug: annotation queue observation lookups have no start-time bound and slow down with project size | bug, 🐞❔ unconfirmed bug, feat-annotation, performance-improvements | 0 | 2026-12-19 |
 | ★★★☆☆ | [#22623](https://github.com/langfuse/langfuse/issues/22623) bug: OTel ingestion emits {} instead of null for missing input/output in TraceLoop and OpenInference spans | bug, integration-otel, feat-otel | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22542](https://github.com/langfuse/langfuse/issues/22542) Unauthenticated Email OTP Invalidation (DoS) on `credentials.resetPassword` | bug, feat-auth, security, unconfirmed-bug | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22523](https://github.com/langfuse/langfuse/issues/22523) Cross-Tenant Unilateral Organization Injection, PII/IdP Disclosure & User Enumeration via Membership and SCIM Endpoints (Chained) | bug, feat-rbac, security, feat-scim, Security Swarm | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22119](https://github.com/langfuse/langfuse/issues/22119) bug: session duration counts whole-second boundaries, so 1.2 s shows as 2.00s | bug, feat-sessions | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#20158](https://github.com/langfuse/langfuse/issues/20158) bug(sdk-python): `datetime.time` and `timedelta` values are recorded as `"<time>"` and `"<timedelta>"` | bug, sdk-python, stale | 4 | 2026-12-19 |
 | ★★☆☆☆ | [#19493](https://github.com/langfuse/langfuse/issues/19493) bug: docker compose worker starts before langfuse-web finishes migrations. Default model prices and dashboards never load | bug, self-hosting | 2 | 2026-12-18 |
-| ★★☆☆☆ | [#22193](https://github.com/langfuse/langfuse/issues/22193) bug: Tracing table pages repeat and skip rows when start times are equal | bug, feat-tracing | 1 | 2026-12-18 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-18 22:58 UTC, took **95.5s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-19 01:54 UTC, took **91.1s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
