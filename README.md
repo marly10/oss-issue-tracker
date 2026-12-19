@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-19 07:11 UTC_
+_Last updated: 2026-12-19 13:13 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,12 +123,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#10056](https://github.com/ansible-collections/community.general/issues/10056) [lvol] Module hangs after resizing metadata volume despite success | bug, module, needs_info, plugins | 4 | 2026-12-19 |
 | ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, plugins | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#4430](https://github.com/ansible-collections/community.general/issues/4430) nmcli not setting dns4_search. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-17 |
 | ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
 | ★★☆☆☆ | [#13592](https://github.com/ansible-collections/community.general/issues/13592) ini_file: empty string value converts comment-only line into active option | bug, module, plugins | 2 | 2026-12-14 |
-| ★★☆☆☆ | [#9741](https://github.com/ansible-collections/community.general/issues/9741) lvol doesn't recognize opts parameter on lvextend | bug, module, has_pr, plugins | 3 | 2026-12-12 |
 | ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
 | ★☆☆☆☆ | [#13572](https://github.com/ansible-collections/community.general/issues/13572) scaleway*: investigate moving scaleway and online plugins into their own collection | feature, module, tests, unit, integration, inventory, plugins, cloud | 8 | 2026-12-15 |
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-19 07:09 UTC, took **95.1s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-19 13:11 UTC, took **93.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
