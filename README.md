@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-19 01:55 UTC_
+_Last updated: 2026-12-19 07:11 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-19 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -208,13 +208,13 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★☆☆ | [#22625](https://github.com/langfuse/langfuse/issues/22625) bug: annotation queue observation lookups have no start-time bound and slow down with project size | bug, 🐞❔ unconfirmed bug, feat-annotation, performance-improvements | 0 | 2026-12-19 |
-| ★★★☆☆ | [#22623](https://github.com/langfuse/langfuse/issues/22623) bug: OTel ingestion emits {} instead of null for missing input/output in TraceLoop and OpenInference spans | bug, integration-otel, feat-otel | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22542](https://github.com/langfuse/langfuse/issues/22542) Unauthenticated Email OTP Invalidation (DoS) on `credentials.resetPassword` | bug, feat-auth, security, unconfirmed-bug | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22523](https://github.com/langfuse/langfuse/issues/22523) Cross-Tenant Unilateral Organization Injection, PII/IdP Disclosure & User Enumeration via Membership and SCIM Endpoints (Chained) | bug, feat-rbac, security, feat-scim, Security Swarm | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#22623](https://github.com/langfuse/langfuse/issues/22623) bug: OTel ingestion emits {} instead of null for missing input/output in TraceLoop and OpenInference spans | bug, integration-otel, feat-otel | 1 | 2026-12-19 |
+| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 4 | 2026-12-19 |
+| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 7 | 2026-12-19 |
 | ★★☆☆☆ | [#20158](https://github.com/langfuse/langfuse/issues/20158) bug(sdk-python): `datetime.time` and `timedelta` values are recorded as `"<time>"` and `"<timedelta>"` | bug, sdk-python, stale | 4 | 2026-12-19 |
-| ★★☆☆☆ | [#19493](https://github.com/langfuse/langfuse/issues/19493) bug: docker compose worker starts before langfuse-web finishes migrations. Default model prices and dashboards never load | bug, self-hosting | 2 | 2026-12-18 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-19 01:54 UTC, took **91.1s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-19 07:09 UTC, took **95.1s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
