@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-19 13:13 UTC_
+_Last updated: 2026-12-19 17:37 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,8 +123,8 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, has_pr, plugins | 3 | 2026-12-19 |
 | ★★☆☆☆ | [#10056](https://github.com/ansible-collections/community.general/issues/10056) [lvol] Module hangs after resizing metadata volume despite success | bug, module, needs_info, plugins | 4 | 2026-12-19 |
-| ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, plugins | 3 | 2026-12-17 |
 | ★★☆☆☆ | [#4430](https://github.com/ansible-collections/community.general/issues/4430) nmcli not setting dns4_search. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-17 |
 | ★★☆☆☆ | [#10607](https://github.com/ansible-collections/community.general/issues/10607) nmcli: always shows changes if method not specified, but method does not change | bug, module, needs_info, plugins | 4 | 2026-12-17 |
 | ★★☆☆☆ | [#9974](https://github.com/ansible-collections/community.general/issues/9974) dconf: does not find psutil from virtualenv | bug, module, has_pr, traceback, plugins | 8 | 2026-12-15 |
@@ -210,7 +210,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★★☆☆ | [#22625](https://github.com/langfuse/langfuse/issues/22625) bug: annotation queue observation lookups have no start-time bound and slow down with project size | bug, 🐞❔ unconfirmed bug, feat-annotation, performance-improvements | 0 | 2026-12-19 |
 | ★★★☆☆ | [#22542](https://github.com/langfuse/langfuse/issues/22542) Unauthenticated Email OTP Invalidation (DoS) on `credentials.resetPassword` | bug, feat-auth, security, unconfirmed-bug | 0 | 2026-12-18 |
 | ★★★☆☆ | [#22523](https://github.com/langfuse/langfuse/issues/22523) Cross-Tenant Unilateral Organization Injection, PII/IdP Disclosure & User Enumeration via Membership and SCIM Endpoints (Chained) | bug, feat-rbac, security, feat-scim, Security Swarm | 0 | 2026-12-18 |
-| ★★★☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 0 | 2026-12-18 |
+| ★★☆☆☆ | [#22521](https://github.com/langfuse/langfuse/issues/22521) Self-Hosted S3 Blob Storage — Host AWS IAM Credential Forwarding, Unrestricted Internal Bucket Access & Disabled-by-Default SSRF Validation (Chained) | bug, security, self-hosting, integration-s3, feat-blob-storage-export | 1 | 2026-12-19 |
 | ★★☆☆☆ | [#22623](https://github.com/langfuse/langfuse/issues/22623) bug: OTel ingestion emits {} instead of null for missing input/output in TraceLoop and OpenInference spans | bug, integration-otel, feat-otel | 1 | 2026-12-19 |
 | ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 4 | 2026-12-19 |
 | ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 7 | 2026-12-19 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-19 13:11 UTC, took **93.8s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-19 17:36 UTC, took **88.4s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
