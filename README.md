@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-20 13:49 UTC_
+_Last updated: 2026-12-20 17:59 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22649](https://github.com/langfuse/langfuse/issues/22649) bug(sdk-python): batch evaluation counts a Future as successful without saving its score | bug, sdk-python, feat-evals | 0 | 2026-12-20 |
-| ★★★☆☆ | [#22642](https://github.com/langfuse/langfuse/issues/22642) bug: `pnpm run dev` on a fresh clone exits with "Module not found: @langfuse/shared/src/server" | bug | 0 | 2026-12-20 |
-| ★★☆☆☆ | [#20149](https://github.com/langfuse/langfuse/issues/20149) bug(pricing): Bedrock in-Region and geographic Claude ids priced at the global rate (10% low) | bug, feat-llm-cost-tracking, feat-models, stale, unconfirmed-bug | 3 | 2026-12-20 |
-| ★★☆☆☆ | [#22521](https://github.com/langfuse/langfuse/issues/22521) Self-Hosted S3 Blob Storage — Host AWS IAM Credential Forwarding, Unrestricted Internal Bucket Access & Disabled-by-Default SSRF Validation (Chained) | bug, security, self-hosting, integration-s3, feat-blob-storage-export | 1 | 2026-12-19 |
-| ★★☆☆☆ | [#22623](https://github.com/langfuse/langfuse/issues/22623) bug: OTel ingestion emits {} instead of null for missing input/output in TraceLoop and OpenInference spans | bug, integration-otel, feat-otel | 1 | 2026-12-19 |
-| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 4 | 2026-12-19 |
-| ★★☆☆☆ | [#22087](https://github.com/langfuse/langfuse/issues/22087) bug: score configs not auto-populating in annotation queues | bug, 🐞❔ unconfirmed bug, feat-scores, feat-annotation | 7 | 2026-12-19 |
-| ★★☆☆☆ | [#20158](https://github.com/langfuse/langfuse/issues/20158) bug(sdk-python): `datetime.time` and `timedelta` values are recorded as `"<time>"` and `"<timedelta>"` | bug, sdk-python, stale | 4 | 2026-12-19 |
+| ★★★☆☆ | [#22670](https://github.com/langfuse/langfuse/issues/22670) bug: AI SDK v6 cache-write tokens are priced as input, and cache reads are priced twice | bug, feat-llm-cost-tracking, integration-otel, feat-otel | 0 | 2026-12-20 |
+| ★★☆☆☆ | [#20149](https://github.com/langfuse/langfuse/issues/20149) bug(pricing): Bedrock in-Region and geographic Claude ids priced at the global rate (10% low) | bug, feat-llm-cost-tracking, feat-models, stale, unconfirmed-bug | 4 | 2026-12-20 |
+| ★★☆☆☆ | [#22529](https://github.com/langfuse/langfuse/issues/22529) In-App Agent — Unsigned `x-langfuse-in-app-agent-tool-override` Header Permits MCP Scope Escalation Upon Ephemeral Key Exposure | bug, feat-auth, security, feat-mcp, feat-halo | 1 | 2026-12-20 |
+| ★★☆☆☆ | [#22421](https://github.com/langfuse/langfuse/issues/22421) bug(sdk-python): `get_prompt(cache_ttl_seconds=0)` still writes to the prompt cache | bug, sdk-python, feat-prompt-management | 1 | 2026-12-20 |
+| ★★☆☆☆ | [#22420](https://github.com/langfuse/langfuse/issues/22420) bug(sdk-python): `create_prompt` / `update_prompt` evict cached prompts whose names share the same prefix | bug, sdk-python, feat-prompt-management, unconfirmed-bug | 1 | 2026-12-20 |
+| ★★☆☆☆ | [#22419](https://github.com/langfuse/langfuse/issues/22419) bug(sdk-python): `@observe` on an async generator makes `asyncio.timeout()` inside it a no-op | bug, sdk-python, integration-python-decorator | 1 | 2026-12-20 |
+| ★★☆☆☆ | [#22673](https://github.com/langfuse/langfuse/issues/22673) docs: prompts list filter docs describe % and _ as wildcards, but they match literally | bug, feat-prompt-management, feat-api, documentation, feat-table-filters | 1 | 2026-12-20 |
+| ★★☆☆☆ | [#22671](https://github.com/langfuse/langfuse/issues/22671) bug: trace, observation and session headers show $0.00 for sub-cent costs | bug, feat-llm-cost-tracking, feat-tracing | 1 | 2026-12-20 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-20 13:48 UTC, took **89.6s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-20 17:57 UTC, took **92.9s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
