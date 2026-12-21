@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-21 00:22 UTC_
+_Last updated: 2026-12-21 05:56 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-20 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-21 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22688](https://github.com/langfuse/langfuse/issues/22688) bug: Enter that confirms an IME conversion adds a half-typed value in the text filter and skill tag inputs | bug, 🐞❔ unconfirmed bug, feat-tracing, feat-skill-management | 0 | 2026-12-21 |
+| ★★☆☆☆ | [#22489](https://github.com/langfuse/langfuse/issues/22489) bug: playground streaming drops the provider error message | bug, 🐞❔ unconfirmed bug, feat-playground | 2 | 2026-12-21 |
+| ★★☆☆☆ | [#20149](https://github.com/langfuse/langfuse/issues/20149) bug(pricing): Bedrock in-Region and geographic Claude ids priced at the global rate (10% low) | bug, feat-llm-cost-tracking, feat-models, unconfirmed-bug | 4 | 2026-12-21 |
 | ★★☆☆☆ | [#22682](https://github.com/langfuse/langfuse/issues/22682) Update the model used by the observed story function in the README | sdk-python, docs, improvement | 0 | 2026-12-21 |
-| ★★☆☆☆ | [#20149](https://github.com/langfuse/langfuse/issues/20149) bug(pricing): Bedrock in-Region and geographic Claude ids priced at the global rate (10% low) | bug, feat-llm-cost-tracking, feat-models, stale, unconfirmed-bug | 4 | 2026-12-20 |
 | ★★☆☆☆ | [#22529](https://github.com/langfuse/langfuse/issues/22529) In-App Agent — Unsigned `x-langfuse-in-app-agent-tool-override` Header Permits MCP Scope Escalation Upon Ephemeral Key Exposure | bug, feat-auth, security, feat-mcp, feat-halo | 1 | 2026-12-20 |
 | ★★☆☆☆ | [#22421](https://github.com/langfuse/langfuse/issues/22421) bug(sdk-python): `get_prompt(cache_ttl_seconds=0)` still writes to the prompt cache | bug, sdk-python, feat-prompt-management | 1 | 2026-12-20 |
 | ★★☆☆☆ | [#22420](https://github.com/langfuse/langfuse/issues/22420) bug(sdk-python): `create_prompt` / `update_prompt` evict cached prompts whose names share the same prefix | bug, sdk-python, feat-prompt-management, unconfirmed-bug | 1 | 2026-12-20 |
 | ★★☆☆☆ | [#22419](https://github.com/langfuse/langfuse/issues/22419) bug(sdk-python): `@observe` on an async generator makes `asyncio.timeout()` inside it a no-op | bug, sdk-python, integration-python-decorator | 1 | 2026-12-20 |
-| ★★☆☆☆ | [#22673](https://github.com/langfuse/langfuse/issues/22673) docs: prompts list filter docs describe % and _ as wildcards, but they match literally | bug, feat-prompt-management, feat-api, documentation, feat-table-filters | 1 | 2026-12-20 |
-| ★★☆☆☆ | [#22671](https://github.com/langfuse/langfuse/issues/22671) bug: trace, observation and session headers show $0.00 for sub-cent costs | bug, feat-llm-cost-tracking, feat-tracing | 1 | 2026-12-20 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-21 00:21 UTC, took **90.9s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-21 05:55 UTC, took **90.4s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
