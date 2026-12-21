@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-21 13:53 UTC_
+_Last updated: 2026-12-21 21:53 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -136,14 +136,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88094](https://github.com/ansible/ansible/issues/88094) ansible-test RHEL 10 VM images are broken | needs_triage, bug | 1 | 2026-12-21 |
+| ★★☆☆☆ | [#87298](https://github.com/ansible/ansible/issues/87298) interpreter discovery - discovery messages name the wrong host when a task uses delegate_to | bug, affects_2.21 | 2 | 2026-12-21 |
 | ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
 | ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-20 |
 | ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 7 | 2026-12-20 |
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, has_pr, P3, affects_2.17 | 2 | 2026-12-20 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 3 | 2026-12-19 |
+| ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, feature | 1 | 2026-12-21 |
 | ★☆☆☆☆ | [#67759](https://github.com/ansible/ansible/issues/67759) Add ansible-galaxy collection uninstall | feature, affects_2.16 | 22 | 2026-12-21 |
-| ★☆☆☆☆ | [#82459](https://github.com/ansible/ansible/issues/82459) Unarchive module inherits permissions from original zip-file. Docs not clear | module, has_pr, docs, P3, verified, affects_2.14 | 3 | 2026-12-18 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -195,7 +195,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
-| ★★★☆☆ | [#145215](https://github.com/kubernetes/kubernetes/issues/145215) [Declarative Validation] Migrate Pod types handwritten validations to DV | kind/cleanup, sig/api-machinery, help wanted, area/code-generation, needs-triage, area/api-validation | 5 | 2026-12-21 |
+| ★★★☆☆ | [#145215](https://github.com/kubernetes/kubernetes/issues/145215) [Declarative Validation] Migrate Pod types handwritten validations to DV | kind/cleanup, sig/api-machinery, help wanted, area/code-generation, needs-triage, area/api-validation | 9 | 2026-12-21 |
 | ★★★☆☆ | [#115823](https://github.com/kubernetes/kubernetes/issues/115823) Give an indication in container events for probe failure as to whether the failure was ignored due to FailureThreshold | priority/backlog, kind/documentation, kind/cleanup, sig/node, help wanted, good first issue, triage/accepted | 25 | 2026-12-20 |
 | ★★★☆☆ | [#118172](https://github.com/kubernetes/kubernetes/issues/118172) kubelet parameter(eviction-max-pod-grace-period ), not work as expected like officical comment. | kind/bug, priority/backlog, kind/documentation, sig/node, help wanted, priority/important-longterm, good first issue, triage/accepted | 48 | 2026-12-18 |
 | ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22545](https://github.com/langfuse/langfuse/issues/22545) AI Gateway — Internal Control-Plane HMAC Signature Does Not Bind HTTP Method, Path, Query, or Request Body | bug, security, feat-ai-gateway, Security Swarm | 0 | 2026-12-21 |
-| ★★★☆☆ | [#22701](https://github.com/langfuse/langfuse/issues/22701) bug: Partial trace update un-publishes and un-bookmarks the trace | bug, feat-ingestion | 0 | 2026-12-21 |
-| ★★★☆☆ | [#22688](https://github.com/langfuse/langfuse/issues/22688) bug: Enter that confirms an IME conversion adds a half-typed value in the text filter and skill tag inputs | bug, 🐞❔ unconfirmed bug, feat-tracing, feat-skill-management | 0 | 2026-12-21 |
-| ★★☆☆☆ | [#22692](https://github.com/langfuse/langfuse/issues/22692) CI Runtime Report: 2026-12-14..2026-12-21 (W52) — best reliability of the quarter, worst gate of the quarter, one cause | improvement, CI, ci-performance, feat-evals-ci-cd | 0 | 2026-12-21 |
+| ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, stale, AI commented, difficulty | 2 | 2026-12-21 |
+| ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 2 | 2026-12-21 |
+| ★★☆☆☆ | [#19369](https://github.com/langfuse/langfuse/issues/19369) bug: Graph view freezes the browser for seconds on traces with nested spans (quadratic step adjustment in buildStepData) | bug, single-trace-ui, front-end-performance, graph | 2 | 2026-12-21 |
+| ★★☆☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 1 | 2026-12-21 |
 | ★★☆☆☆ | [#22489](https://github.com/langfuse/langfuse/issues/22489) bug: playground streaming drops the provider error message | bug, 🐞❔ unconfirmed bug, feat-playground | 2 | 2026-12-21 |
-| ★★☆☆☆ | [#20149](https://github.com/langfuse/langfuse/issues/20149) bug(pricing): Bedrock in-Region and geographic Claude ids priced at the global rate (10% low) | bug, feat-llm-cost-tracking, feat-models, unconfirmed-bug | 4 | 2026-12-21 |
+| ★☆☆☆☆ | [#16868](https://github.com/langfuse/langfuse/issues/16868) feat(web): persist environment-filter selection in the URL | feat-dashboard, feat-tracing-environments, feature | 4 | 2026-12-21 |
 | ★☆☆☆☆ | [#1198](https://github.com/langfuse/langfuse/issues/1198) feat(ui): allow filtering for null values (trace.name) | ui, stale | 2 | 2026-12-21 |
-| ★☆☆☆☆ | [#22383](https://github.com/langfuse/langfuse/issues/22383) feat: per-project rate-limit history for organizations (UI and API) | feat-dashboard, feature, feat-ingestion, feat-org-api | 1 | 2026-12-21 |
+| ★☆☆☆☆ | [#18494](https://github.com/langfuse/langfuse/issues/18494) Make bar charts the default visualization for event charts | feat-dashboard, improvement, stale | 1 | 2026-12-21 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -272,13 +272,13 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#870](https://github.com/splunk/splunk-sdk-python/issues/870) EventWriter drops the event when output is a NamedTemporaryFile opened in text mode | — | 0 | 2026-12-21 |
 | ★★☆☆☆ | [#867](https://github.com/splunk/splunk-sdk-python/issues/867) `verify=True` is not applied by `Index.attach`, AI remote tools and AI local tools | — | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#860](https://github.com/splunk/splunk-sdk-python/issues/860) Documentation suggestion: make TLS verification explicit in SDK connection examples | — | 0 | 2026-11-18 |
 | ★★☆☆☆ | [#704](https://github.com/splunk/splunk-sdk-python/issues/704) Unverified SSL context | — | 0 | 2026-09-04 |
 | ★★☆☆☆ | [#840](https://github.com/splunk/splunk-sdk-python/issues/840) mcp 2.x compatibility for splunklib.ai | — | 0 | 2026-09-03 |
 | ★★☆☆☆ | [#828](https://github.com/splunk/splunk-sdk-python/issues/828) Search Result Export with SSL off doesn't work | — | 0 | 2026-08-18 |
 | ★★☆☆☆ | [#785](https://github.com/splunk/splunk-sdk-python/issues/785) Splunk core -> python3.13 | — | 0 | 2026-05-13 |
-| ★★☆☆☆ | [#687](https://github.com/splunk/splunk-sdk-python/issues/687) Custom command have high CPU load / RAM usage | bug, Custom Search Commands | 1 | 2026-03-20 |
 | ★☆☆☆☆ | [#831](https://github.com/splunk/splunk-sdk-python/issues/831) `SPLUNK_HOME` absolute-path check in `splunklib.ai.tools` fails on Windows | — | 1 | 2026-08-19 |
 
 ### [traceloop/openllmetry](https://github.com/traceloop/openllmetry)
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-21 13:51 UTC, took **100.7s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-21 21:52 UTC, took **94.1s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
