@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-22 17:16 UTC_
+_Last updated: 2026-12-22 22:00 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -127,7 +127,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 6 | 2026-12-20 |
 | ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, has_pr, plugins | 3 | 2026-12-19 |
 | ★★☆☆☆ | [#10056](https://github.com/ansible-collections/community.general/issues/10056) [lvol] Module hangs after resizing metadata volume despite success | bug, module, needs_info, plugins | 4 | 2026-12-19 |
-| ★★☆☆☆ | [#4430](https://github.com/ansible-collections/community.general/issues/4430) nmcli not setting dns4_search. | bug, module, needs_info, plugins, net_tools | 5 | 2026-12-17 |
+| ★☆☆☆☆ | [#1323](https://github.com/ansible-collections/community.general/issues/1323) snap: module should interact with the API, not run a command | feature, module, waiting_on_contributor | 9 | 2026-12-22 |
 | ★☆☆☆☆ | [#13637](https://github.com/ansible-collections/community.general/issues/13637) `gitlab_project_access_token`, `gitlab_group_access_token`: refactor recreation and improve return-value handling | feature, module, plugins | 2 | 2026-12-22 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 4 | 2026-12-20 |
 | ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
@@ -136,12 +136,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug | 5 | 2026-12-22 |
 | ★★☆☆☆ | [#87298](https://github.com/ansible/ansible/issues/87298) interpreter discovery - discovery messages name the wrong host when a task uses delegate_to | bug, has_pr, affects_2.21 | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
 | ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-20 |
 | ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 7 | 2026-12-20 |
-| ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, has_pr, P3, affects_2.17 | 2 | 2026-12-20 |
-| ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 3 | 2026-12-19 |
+| ★☆☆☆☆ | [#88111](https://github.com/ansible/ansible/issues/88111) The regexp_search docs do not document the type of regular expression required | module, needs_triage, docs, affects_2.19 | 4 | 2026-12-22 |
 | ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, has_pr, feature | 1 | 2026-12-22 |
 | ★☆☆☆☆ | [#67759](https://github.com/ansible/ansible/issues/67759) Add ansible-galaxy collection uninstall | feature, affects_2.16 | 22 | 2026-12-21 |
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22842](https://github.com/langfuse/langfuse/issues/22842) bug(sdk-js): cacheTtlSeconds: 0 still writes prompts into the cache | bug, 🐞❔ unconfirmed bug, feat-prompt-management | 0 | 2026-12-22 |
+| ★★★☆☆ | [#22840](https://github.com/langfuse/langfuse/issues/22840) bug(js-sdk): CallbackHandler sessionId, userId and tags are dropped when the root run is a chat model, tool or retriever | bug, sdk-js, integration-langchain, feat-tracing | 0 | 2026-12-22 |
+| ★★★☆☆ | [#22841](https://github.com/langfuse/langfuse/issues/22841) bug(js-sdk): prompt.create() does not invalidate the prompt cache, so get() keeps returning the previous version | bug, feat-prompt-management | 0 | 2026-12-22 |
+| ★★★☆☆ | [#22838](https://github.com/langfuse/langfuse/issues/22838) bug(blob-export): empty Parquet events exports type latency and time_to_first_token as INT64 instead of DOUBLE | bug, feat-blob-storage-export | 0 | 2026-12-22 |
 | ★★★☆☆ | [#22830](https://github.com/langfuse/langfuse/issues/22830) AI Gateway MCP policies: typing a word can still allow whole servers (4.103.0) | bug, security, feat-mcp, feat-ai-gateway | 0 | 2026-12-22 |
 | ★★★☆☆ | [#22819](https://github.com/langfuse/langfuse/issues/22819) bug: [Claude Code plugin] a lone UTF-16 surrogate in a long transcript text (tool result, prompt or reply) stops all tracing for the session | bug, integrations, feat-ingestion | 0 | 2026-12-22 |
 | ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 5 | 2026-12-22 |
-| ★★☆☆☆ | [#22755](https://github.com/langfuse/langfuse/issues/22755) bug(sdk-js): observeOpenAI drops withResponse() and asResponse() from chat completion requests | bug, sdk-js, integration-openai | 2 | 2026-12-22 |
-| ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, AI commented, difficulty | 2 | 2026-12-22 |
-| ★★☆☆☆ | [#20081](https://github.com/langfuse/langfuse/issues/20081) bug: OTel ingestion ignores gen_ai.response.time_to_first_chunk (and Strands' gen_ai.server.time_to_first_token), so completionStartTime stays null | bug, integration-otel, feat-otel, stale | 2 | 2026-12-22 |
-| ★☆☆☆☆ | [#21542](https://github.com/langfuse/langfuse/issues/21542) feat(postgres): support AWS IAM database authentication for RDS and Aurora | self-hosting, feature, infra | 2 | 2026-12-22 |
-| ★☆☆☆☆ | [#20645](https://github.com/langfuse/langfuse/issues/20645) Restore glanceable observation level counts on the v4 trace view | single-trace-ui, stale, feature | 1 | 2026-12-22 |
+| ★☆☆☆☆ | [#17907](https://github.com/langfuse/langfuse/issues/17907) feat(pricing): Batch API pricing tier (service_tier="batch", 50% of default) on managed OpenAI, Anthropic and Gemini models | feat-llm-cost-tracking, feat-models, feature, feat-billing, billing | 1 | 2026-12-22 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-22 17:14 UTC, took **96.4s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-22 21:59 UTC, took **97.1s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
