@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-22 09:43 UTC_
+_Last updated: 2026-12-22 17:16 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -137,11 +137,11 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★☆☆☆ | [#87298](https://github.com/ansible/ansible/issues/87298) interpreter discovery - discovery messages name the wrong host when a task uses delegate_to | bug, has_pr, affects_2.21 | 2 | 2026-12-22 |
-| ★★☆☆☆ | [#88108](https://github.com/ansible/ansible/issues/88108) jinja2 produces a warning | module, needs_triage, bug, affects_2.20 | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
 | ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-20 |
 | ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 7 | 2026-12-20 |
 | ★★☆☆☆ | [#83682](https://github.com/ansible/ansible/issues/83682) user parameter shouldn't be required when adding a variable with cron_file set on cron module | module, bug, has_pr, P3, affects_2.17 | 2 | 2026-12-20 |
+| ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 3 | 2026-12-19 |
 | ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, has_pr, feature | 1 | 2026-12-22 |
 | ★☆☆☆☆ | [#67759](https://github.com/ansible/ansible/issues/67759) Add ansible-galaxy collection uninstall | feature, affects_2.16 | 22 | 2026-12-21 |
 
@@ -151,12 +151,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 |---|---|---|---|---|
 | ★★☆☆☆ | [#3280](https://github.com/aws-observability/aws-otel-collector/issues/3280) [exporter/awscloudwatchlogs] Records are sent twice after a failed log stream creation (e.g. PutRetentionPolicy denied) | — | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3245](https://github.com/aws-observability/aws-otel-collector/issues/3245) Add AWS Application Signals (awsapplicationsignals) processor to ADOT Collector | — | 0 | 2026-10-26 |
-| ★★☆☆☆ | [#3241](https://github.com/aws-observability/aws-otel-collector/issues/3241) Rebuild release artifacts with patched Go for eMudhra CA distrust (CVE-2026-111943) | — | 0 | 2026-10-23 |
 | ★★☆☆☆ | [#3239](https://github.com/aws-observability/aws-otel-collector/issues/3239) Add prometheusremotewritereceiver to ADOT Collector | — | 0 | 2026-10-22 |
 | ★★☆☆☆ | [#3240](https://github.com/aws-observability/aws-otel-collector/issues/3240) Update method for verifying deb signatures | — | 0 | 2026-10-22 |
-| ★☆☆☆☆ | [#3234](https://github.com/aws-observability/aws-otel-collector/issues/3234) Bump golang.org/x/crypto and google.golang.org/grpc for CVE-2026-56854, CVE-2026-84304 and CVE-2026-84445 | stale | 1 | 2026-11-29 |
 | ★☆☆☆☆ | [#3162](https://github.com/aws-observability/aws-otel-collector/issues/3162) AWS exporters fail to refresh externally-rotated credentials (e.g., SSM hybrid-activated on-prem instances) | stale | 7 | 2026-11-22 |
 | ★☆☆☆☆ | [#2462](https://github.com/aws-observability/aws-otel-collector/issues/2462) ECS FireLens compatibiltiy: Make it a drop in replacement for aws for fluent bit | logs | 40 | 2026-10-04 |
+| ★☆☆☆☆ | [#1166](https://github.com/aws-observability/aws-otel-collector/issues/1166) spanmetricsprocessor for ADOT | feature-request, ADOT collector, processor | 9 | 2026-03-03 |
+| ★☆☆☆☆ | [#556](https://github.com/aws-observability/aws-otel-collector/issues/556) Support host metrics receiver | metrics, feature-request, receiver, ADOT collector | 18 | 2025-02-11 |
 
 ### [collabnix/dockerlabs](https://github.com/collabnix/dockerlabs)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#22755](https://github.com/langfuse/langfuse/issues/22755) bug(sdk-js): observeOpenAI drops withResponse() and asResponse() from chat completion requests | bug, sdk-js, integration-openai | 1 | 2026-12-22 |
+| ★★★☆☆ | [#22830](https://github.com/langfuse/langfuse/issues/22830) AI Gateway MCP policies: typing a word can still allow whole servers (4.103.0) | bug, security, feat-mcp, feat-ai-gateway | 0 | 2026-12-22 |
+| ★★★☆☆ | [#22819](https://github.com/langfuse/langfuse/issues/22819) bug: [Claude Code plugin] a lone UTF-16 surrogate in a long transcript text (tool result, prompt or reply) stops all tracing for the session | bug, integrations, feat-ingestion | 0 | 2026-12-22 |
+| ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 5 | 2026-12-22 |
+| ★★☆☆☆ | [#22755](https://github.com/langfuse/langfuse/issues/22755) bug(sdk-js): observeOpenAI drops withResponse() and asResponse() from chat completion requests | bug, sdk-js, integration-openai | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, AI commented, difficulty | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#20081](https://github.com/langfuse/langfuse/issues/20081) bug: OTel ingestion ignores gen_ai.response.time_to_first_chunk (and Strands' gen_ai.server.time_to_first_token), so completionStartTime stays null | bug, integration-otel, feat-otel, stale | 2 | 2026-12-22 |
-| ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 2 | 2026-12-21 |
+| ★☆☆☆☆ | [#21542](https://github.com/langfuse/langfuse/issues/21542) feat(postgres): support AWS IAM database authentication for RDS and Aurora | self-hosting, feature, infra | 2 | 2026-12-22 |
 | ★☆☆☆☆ | [#20645](https://github.com/langfuse/langfuse/issues/20645) Restore glanceable observation level counts on the v4 trace view | single-trace-ui, stale, feature | 1 | 2026-12-22 |
-| ★☆☆☆☆ | [#21924](https://github.com/langfuse/langfuse/issues/21924) Self-hosted: make the trace size limit of events dispatch (maxTraceBytes, 50 MiB) configurable | feat-tracing, feature | 1 | 2026-12-21 |
-| ★☆☆☆☆ | [#16868](https://github.com/langfuse/langfuse/issues/16868) feat(web): persist environment-filter selection in the URL | feat-dashboard, feat-tracing-environments, feature | 4 | 2026-12-21 |
-| ★☆☆☆☆ | [#1198](https://github.com/langfuse/langfuse/issues/1198) feat(ui): allow filtering for null values (trace.name) | ui, stale | 2 | 2026-12-21 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-22 09:41 UTC, took **97.8s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-22 17:14 UTC, took **96.4s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
