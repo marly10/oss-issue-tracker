@@ -81,9 +81,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-21 21:53 UTC_
+_Last updated: 2026-12-22 02:56 UTC_
 
-_Tracking **18** upstream repos, **380** relevant open issues._
+_Tracking **18** upstream repos, **379** relevant open issues._
 
 ![Open issues by repo and score](assets/issues_by_repo.png)
 
@@ -195,7 +195,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
-| ★★★☆☆ | [#145215](https://github.com/kubernetes/kubernetes/issues/145215) [Declarative Validation] Migrate Pod types handwritten validations to DV | kind/cleanup, sig/api-machinery, help wanted, area/code-generation, needs-triage, area/api-validation | 9 | 2026-12-21 |
+| ★★★☆☆ | [#145215](https://github.com/kubernetes/kubernetes/issues/145215) [Declarative Validation] Migrate Pod types handwritten validations to DV | kind/cleanup, sig/api-machinery, help wanted, area/code-generation, needs-triage, area/api-validation | 10 | 2026-12-21 |
 | ★★★☆☆ | [#115823](https://github.com/kubernetes/kubernetes/issues/115823) Give an indication in container events for probe failure as to whether the failure was ignored due to FailureThreshold | priority/backlog, kind/documentation, kind/cleanup, sig/node, help wanted, good first issue, triage/accepted | 25 | 2026-12-20 |
 | ★★★☆☆ | [#118172](https://github.com/kubernetes/kubernetes/issues/118172) kubelet parameter(eviction-max-pod-grace-period ), not work as expected like officical comment. | kind/bug, priority/backlog, kind/documentation, sig/node, help wanted, priority/important-longterm, good first issue, triage/accepted | 48 | 2026-12-18 |
 | ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
@@ -207,11 +207,11 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, stale, AI commented, difficulty | 2 | 2026-12-21 |
+| ★★☆☆☆ | [#20022](https://github.com/langfuse/langfuse/issues/20022) bug: Public LLM connections API lists TypeSafe connections it cannot write, and lets a text adapter overwrite them | bug, feat-llm-connections, AI commented, difficulty | 2 | 2026-12-22 |
+| ★★☆☆☆ | [#20081](https://github.com/langfuse/langfuse/issues/20081) bug: OTel ingestion ignores gen_ai.response.time_to_first_chunk (and Strands' gen_ai.server.time_to_first_token), so completionStartTime stays null | bug, integration-otel, feat-otel, stale | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 2 | 2026-12-21 |
-| ★★☆☆☆ | [#19369](https://github.com/langfuse/langfuse/issues/19369) bug: Graph view freezes the browser for seconds on traces with nested spans (quadratic step adjustment in buildStepData) | bug, single-trace-ui, front-end-performance, graph | 2 | 2026-12-21 |
-| ★★☆☆☆ | [#22470](https://github.com/langfuse/langfuse/issues/22470) bug: Playground Run All keeps showing “Executing all 2 windows” after slow streams finish | bug, feat-playground | 1 | 2026-12-21 |
-| ★★☆☆☆ | [#22489](https://github.com/langfuse/langfuse/issues/22489) bug: playground streaming drops the provider error message | bug, 🐞❔ unconfirmed bug, feat-playground | 2 | 2026-12-21 |
+| ★☆☆☆☆ | [#20645](https://github.com/langfuse/langfuse/issues/20645) Restore glanceable observation level counts on the v4 trace view | single-trace-ui, stale, feature | 1 | 2026-12-22 |
+| ★☆☆☆☆ | [#21924](https://github.com/langfuse/langfuse/issues/21924) Self-hosted: make the trace size limit of events dispatch (maxTraceBytes, 50 MiB) configurable | feat-tracing, feature | 1 | 2026-12-21 |
 | ★☆☆☆☆ | [#16868](https://github.com/langfuse/langfuse/issues/16868) feat(web): persist environment-filter selection in the URL | feat-dashboard, feat-tracing-environments, feature | 4 | 2026-12-21 |
 | ★☆☆☆☆ | [#1198](https://github.com/langfuse/langfuse/issues/1198) feat(ui): allow filtering for null values (trace.name) | ui, stale | 2 | 2026-12-21 |
 | ★☆☆☆☆ | [#18494](https://github.com/langfuse/langfuse/issues/18494) Make bar charts the default visualization for event charts | feat-dashboard, improvement, stale | 1 | 2026-12-21 |
@@ -241,13 +241,13 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★★ | [#54615](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54615) [processor/transform] custom functions does not work in global conditions | bug, help wanted, good first issue, discussion needed, processor/transform | 3 | 2026-12-17 |
-| ★★★★★ | [#54119](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54119) [exporter/awss3] Validate resource_attrs_to_s3 keys instead of folding case-insensitive duplicates | enhancement, help wanted, good first issue, exporter/awss3 | 4 | 2026-12-10 |
 | ★★★★★ | [#52771](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52771) Support ways to use custom dialer | enhancement, good first issue, pkg/kafka/configkafka | 7 | 2026-12-08 |
 | ★★★★☆ | [#52509](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52509) Use generated semantic conventions references instead of local ones | good first issue, priority:p2, processor/k8sattributes | 3 | 2026-12-12 |
 | ★★★★☆ | [#49230](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49230) awsfirehosereceiver per-record decompression amplification leads to remote DoS | bug, help wanted, receiver/awsfirehose | 6 | 2026-12-11 |
 | ★★★★☆ | [#53747](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53747) [exporter/prometheusremotewrite] Flat HTTP settings are silently dropped when an http block is present | good first issue, exporter/prometheusremotewrite | 9 | 2026-12-10 |
 | ★★★★☆ | [#51845](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/51845) [receiver/kafka] Make the decompressed batch size limit configurable and recover from ErrDecompressTooLarge | good first issue, receiver/kafka | 5 | 2026-12-08 |
 | ★★★★☆ | [#52962](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962) [CI CD] consider running AIX build and tests with a label | help wanted, good first issue, ci-cd | 4 | 2026-12-01 |
+| ★★★★☆ | [#48079](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48079) [pkg/pdatatest] New MTS-focused metric assertion framework | enhancement, help wanted, never stale, pkg/pdatatest | 2 | 2026-11-25 |
 
 ### [prometheus/prometheus](https://github.com/prometheus/prometheus)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-21 21:52 UTC, took **94.1s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-22 02:54 UTC, took **93.8s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
