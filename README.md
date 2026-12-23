@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-23 15:56 UTC_
+_Last updated: 2026-12-23 20:59 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -126,22 +126,22 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#13640](https://github.com/ansible-collections/community.general/issues/13640) snap: truncated Tracking name in snap list causes false CHANNEL_MISMATCH | bug, module, plugins | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 4 | 2026-12-21 |
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 6 | 2026-12-20 |
-| ★★☆☆☆ | [#10056](https://github.com/ansible-collections/community.general/issues/10056) [lvol] Module hangs after resizing metadata volume despite success | bug, module, needs_info, plugins | 4 | 2026-12-19 |
+| ★☆☆☆☆ | [#13654](https://github.com/ansible-collections/community.general/issues/13654) new callback plugin, playbook status in terminal using OSC 7501 | feature | 1 | 2026-12-23 |
+| ★☆☆☆☆ | [#13653](https://github.com/ansible-collections/community.general/issues/13653) zpool: vdev types draid(x) are missing | feature, module, plugins | 2 | 2026-12-23 |
 | ★☆☆☆☆ | [#1323](https://github.com/ansible-collections/community.general/issues/1323) snap: module should interact with the API, not run a command | feature, module, waiting_on_contributor | 9 | 2026-12-22 |
 | ★☆☆☆☆ | [#13637](https://github.com/ansible-collections/community.general/issues/13637) `gitlab_project_access_token`, `gitlab_group_access_token`: refactor recreation and improve return-value handling | feature, module, plugins | 2 | 2026-12-22 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 4 | 2026-12-20 |
-| ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#81597](https://github.com/ansible/ansible/issues/81597) Collection signature verification fails with offline collections | bug, has_pr, P3, verified | 4 | 2026-12-23 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 5 | 2026-12-22 |
 | ★★☆☆☆ | [#87298](https://github.com/ansible/ansible/issues/87298) interpreter discovery - discovery messages name the wrong host when a task uses delegate_to | bug, has_pr, affects_2.21 | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
-| ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-20 |
-| ★☆☆☆☆ | [#88111](https://github.com/ansible/ansible/issues/88111) The regexp_search docs do not document the type of regular expression required | module, needs_triage, docs, affects_2.19 | 7 | 2026-12-22 |
+| ★☆☆☆☆ | [#85807](https://github.com/ansible/ansible/issues/85807) apt module does not accept virtual package replacements for dependencies | module, feature, P3, verified | 6 | 2026-12-23 |
 | ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, has_pr, feature | 1 | 2026-12-22 |
 | ★☆☆☆☆ | [#67759](https://github.com/ansible/ansible/issues/67759) Add ansible-galaxy collection uninstall | feature, affects_2.16 | 22 | 2026-12-21 |
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22926](https://github.com/langfuse/langfuse/issues/22926) bug: out-of-order generation events can link an older prompt | bug, feat-ingestion | 0 | 2026-12-23 |
 | ★★★☆☆ | [#22862](https://github.com/langfuse/langfuse/issues/22862) bug(sdk-python): a late prompt fetch restores the old version after `update_prompt` or `create_prompt` | bug, sdk-python, feat-prompt-management | 0 | 2026-12-23 |
 | ★★★☆☆ | [#22853](https://github.com/langfuse/langfuse/issues/22853) bug(sdk-python): media blocks with raw bytes raise TypeError and break the traced call | bug, sdk-python, feat-multimodal-media | 0 | 2026-12-23 |
+| ★★☆☆☆ | [#22840](https://github.com/langfuse/langfuse/issues/22840) bug(js-sdk): CallbackHandler sessionId, userId and tags are dropped when the root run is a chat model, tool or retriever | bug, sdk-js, integration-langchain, feat-tracing | 1 | 2026-12-23 |
+| ★★☆☆☆ | [#22910](https://github.com/langfuse/langfuse/issues/22910) bug: Prompt experiments reorder JSON Schema properties before sending structured output requests to the model | bug, feat-experiments | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#22530](https://github.com/langfuse/langfuse/issues/22530) Authentication — Pre-Verification User Creation, Pending Invitation Hijacking & OAuth Lockout in Email Signup Flows | bug, feat-auth, security | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#17963](https://github.com/langfuse/langfuse/issues/17963) Langfuse: OTel GenAI spans — provider extras under `gen_ai.prompt.*` hijack generation input/output and shadow `gen_ai.input.messages` / `gen_ai.output.messages` | bug, integration-otel, feat-otel | 1 | 2026-12-23 |
-| ★★☆☆☆ | [#19093](https://github.com/langfuse/langfuse/issues/19093) bug: in `dual` write mode, a trace deleted before event propagation reaches it survives in `events_full` / `events_core` | bug, feat-tracing, feat-deletion | 3 | 2026-12-23 |
-| ★★☆☆☆ | [#20582](https://github.com/langfuse/langfuse/issues/20582) bug: Codex tracing plugin duplicates base instructions in reconstructed LLM input | bug, feat-tracing, stale, [Langfuse] | 1 | 2026-12-23 |
-| ★★☆☆☆ | [#20669](https://github.com/langfuse/langfuse/issues/20669) The dataset media completion check can overwrite a completed upload with a concurrent failure report | bug, feat-datasets, feat-multimodal-media, stale | 1 | 2026-12-23 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -255,12 +255,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 |---|---|---|---|---|
 | ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 6 | 2026-12-11 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#11964](https://github.com/prometheus/prometheus/issues/11964) Add support for ingesting openmetrics exemplars in promtool  | help wanted, component/tsdb | 3 | 2026-12-23 |
 | ★★★☆☆ | [#12240](https://github.com/prometheus/prometheus/issues/12240) `remote_read` should support exemplars | help wanted, kind/enhancement, component/remote storage | 3 | 2026-12-15 |
 | ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 9 | 2026-12-15 |
 | ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 42 | 2026-12-10 |
 | ★★★☆☆ | [#8511](https://github.com/prometheus/prometheus/issues/8511) Provide JSON Schemas for Config YAML | help wanted, component/config, priority/P3, component/documentation, kind/feature | 3 | 2026-12-10 |
 | ★★★☆☆ | [#14823](https://github.com/prometheus/prometheus/issues/14823) ST: Optimize CPU/memory use for OM1.0 Text CT/ST parsing (`st-storage` and `created-timestamp-zero-ingestion` features) | help wanted, component/scraping | 7 | 2026-12-08 |
-| ★★★☆☆ | [#6222](https://github.com/prometheus/prometheus/issues/6222) Promtool subcommands should consistently support stdin reads | help wanted, kind/enhancement, component/promtool, priority/P3, hacktoberfest | 7 | 2026-12-08 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -272,13 +272,13 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#871](https://github.com/splunk/splunk-sdk-python/issues/871) ML-KEM group list is not applied with verify=True or in Context.connect() | — | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#870](https://github.com/splunk/splunk-sdk-python/issues/870) EventWriter drops the event when output is a NamedTemporaryFile opened in text mode | — | 0 | 2026-12-21 |
 | ★★☆☆☆ | [#867](https://github.com/splunk/splunk-sdk-python/issues/867) `verify=True` is not applied by `Index.attach`, AI remote tools and AI local tools | — | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#860](https://github.com/splunk/splunk-sdk-python/issues/860) Documentation suggestion: make TLS verification explicit in SDK connection examples | — | 0 | 2026-11-18 |
 | ★★☆☆☆ | [#704](https://github.com/splunk/splunk-sdk-python/issues/704) Unverified SSL context | — | 0 | 2026-09-04 |
 | ★★☆☆☆ | [#840](https://github.com/splunk/splunk-sdk-python/issues/840) mcp 2.x compatibility for splunklib.ai | — | 0 | 2026-09-03 |
 | ★★☆☆☆ | [#828](https://github.com/splunk/splunk-sdk-python/issues/828) Search Result Export with SSL off doesn't work | — | 0 | 2026-08-18 |
-| ★★☆☆☆ | [#785](https://github.com/splunk/splunk-sdk-python/issues/785) Splunk core -> python3.13 | — | 0 | 2026-05-13 |
 | ★☆☆☆☆ | [#831](https://github.com/splunk/splunk-sdk-python/issues/831) `SPLUNK_HOME` absolute-path check in `splunklib.ai.tools` fails on Windows | — | 1 | 2026-08-19 |
 
 ### [traceloop/openllmetry](https://github.com/traceloop/openllmetry)
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-23 15:54 UTC, took **99.3s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-23 20:57 UTC, took **97.6s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
