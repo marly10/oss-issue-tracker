@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-23 02:00 UTC_
+_Last updated: 2026-12-23 08:27 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,7 +123,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#13641](https://github.com/ansible-collections/community.general/issues/13641) snap: failure messages print CmdRunner format token names instead of the real command | bug, module, plugins | 2 | 2026-12-22 |
+| ★★☆☆☆ | [#13641](https://github.com/ansible-collections/community.general/issues/13641) snap: failure messages print CmdRunner format token names instead of the real command | bug, module, has_pr, plugins | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#13640](https://github.com/ansible-collections/community.general/issues/13640) snap: truncated Tracking name in snap list causes false CHANNEL_MISMATCH | bug, module, plugins | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 4 | 2026-12-21 |
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 6 | 2026-12-20 |
@@ -136,11 +136,11 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#81597](https://github.com/ansible/ansible/issues/81597) Collection signature verification fails with offline collections | bug, has_pr, P3, verified | 4 | 2026-12-23 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 5 | 2026-12-22 |
 | ★★☆☆☆ | [#87298](https://github.com/ansible/ansible/issues/87298) interpreter discovery - discovery messages name the wrong host when a task uses delegate_to | bug, has_pr, affects_2.21 | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
 | ★★☆☆☆ | [#88083](https://github.com/ansible/ansible/issues/88083) Local RPC server hardcoded 5s startup timeout causes exit 250 under load | needs_triage, bug, has_pr, affects_2.22 | 2 | 2026-12-20 |
-| ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 7 | 2026-12-20 |
 | ★☆☆☆☆ | [#88111](https://github.com/ansible/ansible/issues/88111) The regexp_search docs do not document the type of regular expression required | module, needs_triage, docs, affects_2.19 | 7 | 2026-12-22 |
 | ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, has_pr, feature | 1 | 2026-12-22 |
 | ★☆☆☆☆ | [#67759](https://github.com/ansible/ansible/issues/67759) Add ansible-galaxy collection uninstall | feature, affects_2.16 | 22 | 2026-12-21 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22853](https://github.com/langfuse/langfuse/issues/22853) bug(sdk-python): media blocks with raw bytes raise TypeError and break the traced call | bug, sdk-python, feat-multimodal-media | 0 | 2026-12-23 |
 | ★★★☆☆ | [#22842](https://github.com/langfuse/langfuse/issues/22842) bug(sdk-js): cacheTtlSeconds: 0 still writes prompts into the cache | bug, 🐞❔ unconfirmed bug, feat-prompt-management | 0 | 2026-12-22 |
 | ★★★☆☆ | [#22840](https://github.com/langfuse/langfuse/issues/22840) bug(js-sdk): CallbackHandler sessionId, userId and tags are dropped when the root run is a chat model, tool or retriever | bug, sdk-js, integration-langchain, feat-tracing | 0 | 2026-12-22 |
 | ★★★☆☆ | [#22841](https://github.com/langfuse/langfuse/issues/22841) bug(js-sdk): prompt.create() does not invalidate the prompt cache, so get() keeps returning the previous version | bug, feat-prompt-management | 0 | 2026-12-22 |
-| ★★★☆☆ | [#22838](https://github.com/langfuse/langfuse/issues/22838) bug(blob-export): empty Parquet events exports type latency and time_to_first_token as INT64 instead of DOUBLE | bug, feat-blob-storage-export | 0 | 2026-12-22 |
-| ★★★☆☆ | [#22830](https://github.com/langfuse/langfuse/issues/22830) AI Gateway MCP policies: typing a word can still allow whole servers (4.103.0) | bug, security, feat-mcp, feat-ai-gateway | 0 | 2026-12-22 |
+| ★★☆☆☆ | [#17963](https://github.com/langfuse/langfuse/issues/17963) Langfuse: OTel GenAI spans — provider extras under `gen_ai.prompt.*` hijack generation input/output and shadow `gen_ai.input.messages` / `gen_ai.output.messages` | bug, integration-otel, feat-otel | 1 | 2026-12-23 |
+| ★★☆☆☆ | [#19093](https://github.com/langfuse/langfuse/issues/19093) bug: in `dual` write mode, a trace deleted before event propagation reaches it survives in `events_full` / `events_core` | bug, feat-tracing, feat-deletion | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#20582](https://github.com/langfuse/langfuse/issues/20582) bug: Codex tracing plugin duplicates base instructions in reconstructed LLM input | bug, feat-tracing, stale, [Langfuse] | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#20669](https://github.com/langfuse/langfuse/issues/20669) The dataset media completion check can overwrite a completed upload with a concurrent failure report | bug, feat-datasets, feat-multimodal-media, stale | 1 | 2026-12-23 |
-| ★☆☆☆☆ | [#17907](https://github.com/langfuse/langfuse/issues/17907) feat(pricing): Batch API pricing tier (service_tier="batch", 50% of default) on managed OpenAI, Anthropic and Gemini models | feat-llm-cost-tracking, feat-models, feature, feat-billing, billing | 1 | 2026-12-22 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -227,12 +227,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3868](https://github.com/observIQ/bindplane-otel-collector/issues/3868) Mirror from DBDOT: test(e2e): add Redis PodMonitor to prometheus-large-scale e2e (#219) | dbdot-mirror-issue | 0 | 2026-12-23 |
+| ★★☆☆☆ | [#3867](https://github.com/observIQ/bindplane-otel-collector/issues/3867) Mirror from DBDOT: test(e2e): add kube-proxy PodMonitor to prometheus-large-scale e2e (#204) | dbdot-mirror-issue | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#3861](https://github.com/observIQ/bindplane-otel-collector/issues/3861) Mirror from DBDOT: docs(updater): Correct the privileges the updater needs on Linux (#191) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3860](https://github.com/observIQ/bindplane-otel-collector/issues/3860) Mirror from DBDOT: fix(package): Never stop restarting the collector service (#190) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
-| ★★☆☆☆ | [#3711](https://github.com/observIQ/bindplane-otel-collector/issues/3711) bindplane-agent_v2 source: self-metrics fail to export to Google Cloud with duplicate server_port / url_scheme labels | — | 0 | 2026-10-21 |
-| ★★☆☆☆ | [#3674](https://github.com/observIQ/bindplane-otel-collector/issues/3674) RPM package fails to install with --prefix: package is not relocatable | — | 0 | 2026-10-01 |
 | ★☆☆☆☆ | [#3857](https://github.com/observIQ/bindplane-otel-collector/issues/3857) Mirror from DBDOT: chore(release): generate SBOMs for the full build (#187) | dbdot-mirror-issue | 1 | 2026-12-18 |
 | ★☆☆☆☆ | [#3781](https://github.com/observIQ/bindplane-otel-collector/issues/3781) Cannot find referenced version 1.74.1 | — | 1 | 2026-11-30 |
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-23 01:59 UTC, took **98.9s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-23 08:25 UTC, took **94.2s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
