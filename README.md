@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-23 08:27 UTC_
+_Last updated: 2026-12-23 15:56 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#13641](https://github.com/ansible-collections/community.general/issues/13641) snap: failure messages print CmdRunner format token names instead of the real command | bug, module, has_pr, plugins | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#13640](https://github.com/ansible-collections/community.general/issues/13640) snap: truncated Tracking name in snap list causes false CHANNEL_MISMATCH | bug, module, plugins | 2 | 2026-12-22 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 4 | 2026-12-21 |
 | ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 6 | 2026-12-20 |
-| ★★☆☆☆ | [#13603](https://github.com/ansible-collections/community.general/issues/13603) pkgng: tasks fail at random with "[Errno 32] Broken pipe" and rc 32 | bug, module, has_pr, plugins | 3 | 2026-12-19 |
+| ★★☆☆☆ | [#10056](https://github.com/ansible-collections/community.general/issues/10056) [lvol] Module hangs after resizing metadata volume despite success | bug, module, needs_info, plugins | 4 | 2026-12-19 |
 | ★☆☆☆☆ | [#1323](https://github.com/ansible-collections/community.general/issues/1323) snap: module should interact with the API, not run a command | feature, module, waiting_on_contributor | 9 | 2026-12-22 |
 | ★☆☆☆☆ | [#13637](https://github.com/ansible-collections/community.general/issues/13637) `gitlab_project_access_token`, `gitlab_group_access_token`: refactor recreation and improve return-value handling | feature, module, plugins | 2 | 2026-12-22 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 4 | 2026-12-20 |
+| ★☆☆☆☆ | [#13605](https://github.com/ansible-collections/community.general/issues/13605) LXD: Introduce OIDC support | feature | 1 | 2026-12-17 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -149,6 +149,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3282](https://github.com/aws-observability/aws-otel-collector/issues/3282) Adding transform processor following up resource+ processors being deprecated in Otelcol 0.165 | — | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#3280](https://github.com/aws-observability/aws-otel-collector/issues/3280) [exporter/awscloudwatchlogs] Records are sent twice after a failed log stream creation (e.g. PutRetentionPolicy denied) | — | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3245](https://github.com/aws-observability/aws-otel-collector/issues/3245) Add AWS Application Signals (awsapplicationsignals) processor to ADOT Collector | — | 0 | 2026-10-26 |
 | ★★☆☆☆ | [#3239](https://github.com/aws-observability/aws-otel-collector/issues/3239) Add prometheusremotewritereceiver to ADOT Collector | — | 0 | 2026-10-22 |
@@ -156,7 +157,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★☆☆☆☆ | [#3162](https://github.com/aws-observability/aws-otel-collector/issues/3162) AWS exporters fail to refresh externally-rotated credentials (e.g., SSM hybrid-activated on-prem instances) | stale | 7 | 2026-11-22 |
 | ★☆☆☆☆ | [#2462](https://github.com/aws-observability/aws-otel-collector/issues/2462) ECS FireLens compatibiltiy: Make it a drop in replacement for aws for fluent bit | logs | 40 | 2026-10-04 |
 | ★☆☆☆☆ | [#1166](https://github.com/aws-observability/aws-otel-collector/issues/1166) spanmetricsprocessor for ADOT | feature-request, ADOT collector, processor | 9 | 2026-03-03 |
-| ★☆☆☆☆ | [#556](https://github.com/aws-observability/aws-otel-collector/issues/556) Support host metrics receiver | metrics, feature-request, receiver, ADOT collector | 18 | 2025-02-11 |
 
 ### [collabnix/dockerlabs](https://github.com/collabnix/dockerlabs)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-22 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,10 +207,10 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22862](https://github.com/langfuse/langfuse/issues/22862) bug(sdk-python): a late prompt fetch restores the old version after `update_prompt` or `create_prompt` | bug, sdk-python, feat-prompt-management | 0 | 2026-12-23 |
 | ★★★☆☆ | [#22853](https://github.com/langfuse/langfuse/issues/22853) bug(sdk-python): media blocks with raw bytes raise TypeError and break the traced call | bug, sdk-python, feat-multimodal-media | 0 | 2026-12-23 |
-| ★★★☆☆ | [#22842](https://github.com/langfuse/langfuse/issues/22842) bug(sdk-js): cacheTtlSeconds: 0 still writes prompts into the cache | bug, 🐞❔ unconfirmed bug, feat-prompt-management | 0 | 2026-12-22 |
-| ★★★☆☆ | [#22840](https://github.com/langfuse/langfuse/issues/22840) bug(js-sdk): CallbackHandler sessionId, userId and tags are dropped when the root run is a chat model, tool or retriever | bug, sdk-js, integration-langchain, feat-tracing | 0 | 2026-12-22 |
-| ★★★☆☆ | [#22841](https://github.com/langfuse/langfuse/issues/22841) bug(js-sdk): prompt.create() does not invalidate the prompt cache, so get() keeps returning the previous version | bug, feat-prompt-management | 0 | 2026-12-22 |
+| ★★☆☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 1 | 2026-12-23 |
+| ★★☆☆☆ | [#22530](https://github.com/langfuse/langfuse/issues/22530) Authentication — Pre-Verification User Creation, Pending Invitation Hijacking & OAuth Lockout in Email Signup Flows | bug, feat-auth, security | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#17963](https://github.com/langfuse/langfuse/issues/17963) Langfuse: OTel GenAI spans — provider extras under `gen_ai.prompt.*` hijack generation input/output and shadow `gen_ai.input.messages` / `gen_ai.output.messages` | bug, integration-otel, feat-otel | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#19093](https://github.com/langfuse/langfuse/issues/19093) bug: in `dual` write mode, a trace deleted before event propagation reaches it survives in `events_full` / `events_core` | bug, feat-tracing, feat-deletion | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#20582](https://github.com/langfuse/langfuse/issues/20582) bug: Codex tracing plugin duplicates base instructions in reconstructed LLM input | bug, feat-tracing, stale, [Langfuse] | 1 | 2026-12-23 |
@@ -227,6 +227,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3869](https://github.com/observIQ/bindplane-otel-collector/issues/3869) Mirror from DBDOT: test(e2e): add cert-manager PodMonitor to prometheus-large-scale e2e (#220) | dbdot-mirror-issue | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#3868](https://github.com/observIQ/bindplane-otel-collector/issues/3868) Mirror from DBDOT: test(e2e): add Redis PodMonitor to prometheus-large-scale e2e (#219) | dbdot-mirror-issue | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#3867](https://github.com/observIQ/bindplane-otel-collector/issues/3867) Mirror from DBDOT: test(e2e): add kube-proxy PodMonitor to prometheus-large-scale e2e (#204) | dbdot-mirror-issue | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#3861](https://github.com/observIQ/bindplane-otel-collector/issues/3861) Mirror from DBDOT: docs(updater): Correct the privileges the updater needs on Linux (#191) | dbdot-mirror-issue | 0 | 2026-12-18 |
@@ -234,7 +235,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
 | ★☆☆☆☆ | [#3857](https://github.com/observIQ/bindplane-otel-collector/issues/3857) Mirror from DBDOT: chore(release): generate SBOMs for the full build (#187) | dbdot-mirror-issue | 1 | 2026-12-18 |
-| ★☆☆☆☆ | [#3781](https://github.com/observIQ/bindplane-otel-collector/issues/3781) Cannot find referenced version 1.74.1 | — | 1 | 2026-11-30 |
 
 ### [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-23 08:25 UTC, took **94.2s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-23 15:54 UTC, took **99.3s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
