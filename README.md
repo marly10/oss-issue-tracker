@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-24 01:11 UTC_
+_Last updated: 2026-12-24 07:23 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,19 +123,20 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3826](https://github.com/ansible-collections/community.general/issues/3826) idrac_redfish_command HTTP Error 400 submitting configuration job | bug, module, has_pr, needs_info, plugins, remote_management | 9 | 2026-12-24 |
+| ★★☆☆☆ | [#10006](https://github.com/ansible-collections/community.general/issues/10006) open_iscsi doesn't work properly with target | bug, module, has_pr | 3 | 2026-12-24 |
+| ★★☆☆☆ | [#13315](https://github.com/ansible-collections/community.general/issues/13315) Module java_cert does not behave correctly when removing a key from a keystore | bug, module, needs_info, plugins | 5 | 2026-12-24 |
 | ★★☆☆☆ | [#13640](https://github.com/ansible-collections/community.general/issues/13640) snap: truncated Tracking name in snap list causes false CHANNEL_MISMATCH | bug, module, plugins | 2 | 2026-12-22 |
-| ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 4 | 2026-12-21 |
-| ★★☆☆☆ | [#13530](https://github.com/ansible-collections/community.general/issues/13530) maven_artifact: version_by_spec picks the wrong version and requests a non-existent one for four+-component versions | bug, module, plugins | 6 | 2026-12-20 |
-| ★☆☆☆☆ | [#13654](https://github.com/ansible-collections/community.general/issues/13654) new callback plugin, playbook status in terminal using OSC 7501 | feature | 1 | 2026-12-23 |
+| ★☆☆☆☆ | [#13654](https://github.com/ansible-collections/community.general/issues/13654) new callback plugin, playbook status in terminal using OSC 7501 | feature | 2 | 2026-12-24 |
 | ★☆☆☆☆ | [#13653](https://github.com/ansible-collections/community.general/issues/13653) zpool: vdev types draid(x) are missing | feature, module, plugins | 2 | 2026-12-23 |
 | ★☆☆☆☆ | [#1323](https://github.com/ansible-collections/community.general/issues/1323) snap: module should interact with the API, not run a command | feature, module, waiting_on_contributor | 9 | 2026-12-22 |
 | ★☆☆☆☆ | [#13637](https://github.com/ansible-collections/community.general/issues/13637) `gitlab_project_access_token`, `gitlab_group_access_token`: refactor recreation and improve return-value handling | feature, module, plugins | 2 | 2026-12-22 |
-| ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 4 | 2026-12-20 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#83421](https://github.com/ansible/ansible/issues/83421) if ansible.builtin.fileglob plugin is used in ansible.builtin.template, it searches under files/  | module, bug, has_pr, affects_2.17, data_tagging | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#81597](https://github.com/ansible/ansible/issues/81597) Collection signature verification fails with offline collections | bug, has_pr, P3, verified | 4 | 2026-12-23 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 5 | 2026-12-22 |
@@ -143,7 +144,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
 | ★☆☆☆☆ | [#85807](https://github.com/ansible/ansible/issues/85807) apt module does not accept virtual package replacements for dependencies | module, feature, P3, verified | 6 | 2026-12-23 |
 | ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, has_pr, feature | 1 | 2026-12-22 |
-| ★☆☆☆☆ | [#67759](https://github.com/ansible/ansible/issues/67759) Add ansible-galaxy collection uninstall | feature, affects_2.16 | 22 | 2026-12-21 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -208,13 +208,13 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★☆☆ | [#22926](https://github.com/langfuse/langfuse/issues/22926) bug: out-of-order generation events can link an older prompt | bug, feat-ingestion | 0 | 2026-12-23 |
-| ★★★☆☆ | [#22862](https://github.com/langfuse/langfuse/issues/22862) bug(sdk-python): a late prompt fetch restores the old version after `update_prompt` or `create_prompt` | bug, sdk-python, feat-prompt-management | 0 | 2026-12-23 |
-| ★★★☆☆ | [#22853](https://github.com/langfuse/langfuse/issues/22853) bug(sdk-python): media blocks with raw bytes raise TypeError and break the traced call | bug, sdk-python, feat-multimodal-media | 0 | 2026-12-23 |
+| ★★☆☆☆ | [#20462](https://github.com/langfuse/langfuse/issues/20462) Python SDK skips media uploads and reference resolution when media is inside tuples | bug, sdk-python, 🐞❔ unconfirmed bug, feat-multimodal-media, stale | 4 | 2026-12-24 |
+| ★★☆☆☆ | [#20591](https://github.com/langfuse/langfuse/issues/20591) Security: v3 images ship vulnerable next, @sentry/nextjs and proxy-addr (3.227.1) | bug, security, stale, infra | 2 | 2026-12-24 |
+| ★★☆☆☆ | [#20688](https://github.com/langfuse/langfuse/issues/20688) OpenAI/generic ChatML renderer drops OTel GenAI parts[].content in assistant output (pydantic-ai NativeOutput) — same as #15790 | bug, single-trace-ui, integration-otel, feat-otel, stale | 1 | 2026-12-24 |
+| ★★☆☆☆ | [#20720](https://github.com/langfuse/langfuse/issues/20720) bug: web startup continues after Prisma cleanup fails | bug, self-hosting, stale | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#22840](https://github.com/langfuse/langfuse/issues/22840) bug(js-sdk): CallbackHandler sessionId, userId and tags are dropped when the root run is a chat model, tool or retriever | bug, sdk-js, integration-langchain, feat-tracing | 1 | 2026-12-23 |
 | ★★☆☆☆ | [#22910](https://github.com/langfuse/langfuse/issues/22910) bug: Prompt experiments reorder JSON Schema properties before sending structured output requests to the model | bug, feat-experiments | 1 | 2026-12-23 |
-| ★★☆☆☆ | [#22607](https://github.com/langfuse/langfuse/issues/22607) bug: /api/auth/session exceeds 4MB for users in thousands of organizations | bug, feat-auth, performance-improvements | 1 | 2026-12-23 |
-| ★★☆☆☆ | [#22530](https://github.com/langfuse/langfuse/issues/22530) Authentication — Pre-Verification User Creation, Pending Invitation Hijacking & OAuth Lockout in Email Signup Flows | bug, feat-auth, security | 1 | 2026-12-23 |
-| ★★☆☆☆ | [#17963](https://github.com/langfuse/langfuse/issues/17963) Langfuse: OTel GenAI spans — provider extras under `gen_ai.prompt.*` hijack generation input/output and shadow `gen_ai.input.messages` / `gen_ai.output.messages` | bug, integration-otel, feat-otel | 1 | 2026-12-23 |
+| ★☆☆☆☆ | [#17907](https://github.com/langfuse/langfuse/issues/17907) feat(pricing): Batch API pricing tier (service_tier="batch", 50% of default) on managed OpenAI, Anthropic and Gemini models | feat-llm-cost-tracking, feat-models, feature, feat-billing, billing | 2 | 2026-12-24 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-24 01:10 UTC, took **96.8s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-24 07:22 UTC, took **93.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
