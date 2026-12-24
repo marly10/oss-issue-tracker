@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-24 07:23 UTC_
+_Last updated: 2026-12-24 14:58 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -207,13 +207,13 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22926](https://github.com/langfuse/langfuse/issues/22926) bug: out-of-order generation events can link an older prompt | bug, feat-ingestion | 0 | 2026-12-23 |
-| ★★☆☆☆ | [#20462](https://github.com/langfuse/langfuse/issues/20462) Python SDK skips media uploads and reference resolution when media is inside tuples | bug, sdk-python, 🐞❔ unconfirmed bug, feat-multimodal-media, stale | 4 | 2026-12-24 |
-| ★★☆☆☆ | [#20591](https://github.com/langfuse/langfuse/issues/20591) Security: v3 images ship vulnerable next, @sentry/nextjs and proxy-addr (3.227.1) | bug, security, stale, infra | 2 | 2026-12-24 |
-| ★★☆☆☆ | [#20688](https://github.com/langfuse/langfuse/issues/20688) OpenAI/generic ChatML renderer drops OTel GenAI parts[].content in assistant output (pydantic-ai NativeOutput) — same as #15790 | bug, single-trace-ui, integration-otel, feat-otel, stale | 1 | 2026-12-24 |
-| ★★☆☆☆ | [#20720](https://github.com/langfuse/langfuse/issues/20720) bug: web startup continues after Prisma cleanup fails | bug, self-hosting, stale | 1 | 2026-12-24 |
-| ★★☆☆☆ | [#22840](https://github.com/langfuse/langfuse/issues/22840) bug(js-sdk): CallbackHandler sessionId, userId and tags are dropped when the root run is a chat model, tool or retriever | bug, sdk-js, integration-langchain, feat-tracing | 1 | 2026-12-23 |
-| ★★☆☆☆ | [#22910](https://github.com/langfuse/langfuse/issues/22910) bug: Prompt experiments reorder JSON Schema properties before sending structured output requests to the model | bug, feat-experiments | 1 | 2026-12-23 |
+| ★★★☆☆ | [#22935](https://github.com/langfuse/langfuse/issues/22935) bug: Sessions batch export divides duration in seconds by 1000 (4.56.0) | bug, feat-sessions, feat-exports | 0 | 2026-12-24 |
+| ★★☆☆☆ | [#22551](https://github.com/langfuse/langfuse/issues/22551) Frontend Defense-in-Depth — In-App Agent `RedirectActionButton` Missing Originating Tool-Name Verification & Safe-Path Guard | bug, security, feat-halo | 1 | 2026-12-24 |
+| ★★☆☆☆ | [#17949](https://github.com/langfuse/langfuse/issues/17949) Non-ASCII prompt variables are extracted but not compiled in evaluator and experiment prompts | bug, feat-evals, feat-experiments | 2 | 2026-12-24 |
+| ★★☆☆☆ | [#22838](https://github.com/langfuse/langfuse/issues/22838) bug(blob-export): empty Parquet events exports type latency and time_to_first_token as INT64 instead of DOUBLE | bug, feat-blob-storage-export | 1 | 2026-12-24 |
+| ★★☆☆☆ | [#21664](https://github.com/langfuse/langfuse/issues/21664) bug: Alert editor crashes when picking a filter value ("Something went wrong", React error #185) | bug, 🐞❔ unconfirmed bug, feat-table-filters, feat-alerting | 1 | 2026-12-24 |
+| ★★☆☆☆ | [#22943](https://github.com/langfuse/langfuse/issues/22943) Docs MCP endpoint (langfuse.com/api/mcp) missing tool titles, annotations, and strict input schemas | bug, feat-mcp | 2 | 2026-12-24 |
+| ★★☆☆☆ | [#20081](https://github.com/langfuse/langfuse/issues/20081) bug: OTel ingestion ignores gen_ai.response.time_to_first_chunk (and Strands' gen_ai.server.time_to_first_token), so completionStartTime stays null | bug, integration-otel, feat-otel, stale | 3 | 2026-12-24 |
 | ★☆☆☆☆ | [#17907](https://github.com/langfuse/langfuse/issues/17907) feat(pricing): Batch API pricing tier (service_tier="batch", 50% of default) on managed OpenAI, Anthropic and Gemini models | feat-llm-cost-tracking, feat-models, feature, feat-billing, billing | 2 | 2026-12-24 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-24 07:22 UTC, took **93.2s**, **127** GitHub API calls, **4873/5000** rate limit remaining._
+_Last run: 2026-12-24 14:57 UTC, took **99.4s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
