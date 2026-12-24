@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-24 14:58 UTC_
+_Last updated: 2026-12-24 20:28 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,12 +136,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 8 | 2026-12-24 |
 | ★★☆☆☆ | [#83421](https://github.com/ansible/ansible/issues/83421) if ansible.builtin.fileglob plugin is used in ansible.builtin.template, it searches under files/  | module, bug, has_pr, affects_2.17, data_tagging | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 3 | 2026-12-23 |
 | ★★☆☆☆ | [#81597](https://github.com/ansible/ansible/issues/81597) Collection signature verification fails with offline collections | bug, has_pr, P3, verified | 4 | 2026-12-23 |
 | ★★☆☆☆ | [#88078](https://github.com/ansible/ansible/issues/88078) Legacy plugin lookup can raise UnboundLocalError 'full_paths' when listing an unreadable directory | needs_triage, bug, has_pr | 5 | 2026-12-22 |
 | ★★☆☆☆ | [#87298](https://github.com/ansible/ansible/issues/87298) interpreter discovery - discovery messages name the wrong host when a task uses delegate_to | bug, has_pr, affects_2.21 | 2 | 2026-12-22 |
-| ★★☆☆☆ | [#88092](https://github.com/ansible/ansible/issues/88092) ssh connection retries a wrong become password reconnection_retries times, locking accounts | needs_triage, bug, has_pr, affects_2.20, affects_2.22 | 3 | 2026-12-21 |
 | ★☆☆☆☆ | [#85807](https://github.com/ansible/ansible/issues/85807) apt module does not accept virtual package replacements for dependencies | module, feature, P3, verified | 6 | 2026-12-23 |
 | ★☆☆☆☆ | [#88100](https://github.com/ansible/ansible/issues/88100) find: handle or skip non-UTF-8 filenames under MODULE_STRICT_UTF8_RESPONSE | module, needs_triage, has_pr, feature | 1 | 2026-12-22 |
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-23 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-24 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22958](https://github.com/langfuse/langfuse/issues/22958) bug: Model settings button has no accessible name | bug, feat-playground | 0 | 2026-12-24 |
 | ★★★☆☆ | [#22935](https://github.com/langfuse/langfuse/issues/22935) bug: Sessions batch export divides duration in seconds by 1000 (4.56.0) | bug, feat-sessions, feat-exports | 0 | 2026-12-24 |
+| ★★☆☆☆ | [#22943](https://github.com/langfuse/langfuse/issues/22943) Docs MCP endpoint (langfuse.com/api/mcp) missing tool titles, annotations, and strict input schemas | bug, feat-mcp | 2 | 2026-12-24 |
 | ★★☆☆☆ | [#22551](https://github.com/langfuse/langfuse/issues/22551) Frontend Defense-in-Depth — In-App Agent `RedirectActionButton` Missing Originating Tool-Name Verification & Safe-Path Guard | bug, security, feat-halo | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#17949](https://github.com/langfuse/langfuse/issues/17949) Non-ASCII prompt variables are extracted but not compiled in evaluator and experiment prompts | bug, feat-evals, feat-experiments | 2 | 2026-12-24 |
 | ★★☆☆☆ | [#22838](https://github.com/langfuse/langfuse/issues/22838) bug(blob-export): empty Parquet events exports type latency and time_to_first_token as INT64 instead of DOUBLE | bug, feat-blob-storage-export | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#21664](https://github.com/langfuse/langfuse/issues/21664) bug: Alert editor crashes when picking a filter value ("Something went wrong", React error #185) | bug, 🐞❔ unconfirmed bug, feat-table-filters, feat-alerting | 1 | 2026-12-24 |
-| ★★☆☆☆ | [#22943](https://github.com/langfuse/langfuse/issues/22943) Docs MCP endpoint (langfuse.com/api/mcp) missing tool titles, annotations, and strict input schemas | bug, feat-mcp | 2 | 2026-12-24 |
 | ★★☆☆☆ | [#20081](https://github.com/langfuse/langfuse/issues/20081) bug: OTel ingestion ignores gen_ai.response.time_to_first_chunk (and Strands' gen_ai.server.time_to_first_token), so completionStartTime stays null | bug, integration-otel, feat-otel, stale | 3 | 2026-12-24 |
-| ★☆☆☆☆ | [#17907](https://github.com/langfuse/langfuse/issues/17907) feat(pricing): Batch API pricing tier (service_tier="batch", 50% of default) on managed OpenAI, Anthropic and Gemini models | feat-llm-cost-tracking, feat-models, feature, feat-billing, billing | 2 | 2026-12-24 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-24 14:57 UTC, took **99.4s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
+_Last run: 2026-12-24 20:26 UTC, took **94.3s**, **128** GitHub API calls, **4872/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
