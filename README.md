@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-25 14:21 UTC_
+_Last updated: 2026-12-25 19:58 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,7 +136,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug | 2 | 2026-12-25 |
+| ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 2 | 2026-12-25 |
 | ★★☆☆☆ | [#86961](https://github.com/ansible/ansible/issues/86961) sshpass password mechanism marks host UNREACHABLE when remote command exits non-zero | bug, has_pr, P3, needs_verified, affects_2.20 | 2 | 2026-12-25 |
 | ★★☆☆☆ | [#88121](https://github.com/ansible/ansible/issues/88121) Empty callbacks_enabled crashes every ad-hoc command and playbook since 2.19 | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 8 | 2026-12-24 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-25 14:20 UTC, took **91.0s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-25 19:57 UTC, took **92.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
