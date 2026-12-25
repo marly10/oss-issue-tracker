@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-25 19:58 UTC_
+_Last updated: 2026-12-25 23:41 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,26 +123,26 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#8064](https://github.com/ansible-collections/community.general/issues/8064) archive: inconsistent behavior | bug, module, has_pr, plugins | 4 | 2026-12-25 |
 | ★★☆☆☆ | [#8558](https://github.com/ansible-collections/community.general/issues/8558)  nmcli error with "invalid or not allowed setting 'ipv4'" when running the playbook the 2nd time | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
 | ★★☆☆☆ | [#7013](https://github.com/ansible-collections/community.general/issues/7013)  jenklins-build module does not wait | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
 | ★★☆☆☆ | [#3826](https://github.com/ansible-collections/community.general/issues/3826) idrac_redfish_command HTTP Error 400 submitting configuration job | bug, module, has_pr, needs_info, plugins, remote_management | 9 | 2026-12-24 |
-| ★★☆☆☆ | [#10006](https://github.com/ansible-collections/community.general/issues/10006) open_iscsi doesn't work properly with target | bug, module, has_pr | 3 | 2026-12-24 |
-| ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 11 | 2026-12-25 |
+| ★★☆☆☆ | [#13315](https://github.com/ansible-collections/community.general/issues/13315) Module java_cert does not behave correctly when removing a key from a keystore | bug, module, needs_info, plugins | 5 | 2026-12-24 |
+| ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 12 | 2026-12-25 |
 | ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, needs_info, plugins, remote_management | 33 | 2026-12-25 |
 | ★☆☆☆☆ | [#13654](https://github.com/ansible-collections/community.general/issues/13654) new callback plugin, playbook status in terminal using OSC 7501 | feature | 2 | 2026-12-24 |
+| ★☆☆☆☆ | [#13653](https://github.com/ansible-collections/community.general/issues/13653) zpool: vdev types draid(x) are missing | feature, module, plugins | 2 | 2026-12-23 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88126](https://github.com/ansible/ansible/issues/88126) lineinfile and replace convert CRLF line endings to LF in the whole file since 2.20 | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-25 |
 | ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 2 | 2026-12-25 |
 | ★★☆☆☆ | [#86961](https://github.com/ansible/ansible/issues/86961) sshpass password mechanism marks host UNREACHABLE when remote command exits non-zero | bug, has_pr, P3, needs_verified, affects_2.20 | 2 | 2026-12-25 |
 | ★★☆☆☆ | [#88121](https://github.com/ansible/ansible/issues/88121) Empty callbacks_enabled crashes every ad-hoc command and playbook since 2.19 | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 8 | 2026-12-24 |
 | ★★☆☆☆ | [#83421](https://github.com/ansible/ansible/issues/83421) if ansible.builtin.fileglob plugin is used in ansible.builtin.template, it searches under files/  | module, bug, has_pr, affects_2.17, data_tagging | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 3 | 2026-12-23 |
-| ★★☆☆☆ | [#81597](https://github.com/ansible/ansible/issues/81597) Collection signature verification fails with offline collections | bug, has_pr, P3, verified | 4 | 2026-12-23 |
 | ★☆☆☆☆ | [#85807](https://github.com/ansible/ansible/issues/85807) apt module does not accept virtual package replacements for dependencies | module, feature, P3, verified | 6 | 2026-12-23 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -255,12 +255,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 |---|---|---|---|---|
 | ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 6 | 2026-12-11 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#14926](https://github.com/prometheus/prometheus/issues/14926) feat: Avoid decay of our micro-benchmarks; test them on CI | help wanted, priority/P2, component/tests, area/ci-cd | 8 | 2026-12-25 |
 | ★★★☆☆ | [#11964](https://github.com/prometheus/prometheus/issues/11964) Add support for ingesting openmetrics exemplars in promtool  | help wanted, component/tsdb | 3 | 2026-12-23 |
 | ★★★☆☆ | [#12240](https://github.com/prometheus/prometheus/issues/12240) `remote_read` should support exemplars | help wanted, kind/enhancement, component/remote storage | 3 | 2026-12-15 |
 | ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 9 | 2026-12-15 |
 | ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 42 | 2026-12-10 |
 | ★★★☆☆ | [#8511](https://github.com/prometheus/prometheus/issues/8511) Provide JSON Schemas for Config YAML | help wanted, component/config, priority/P3, component/documentation, kind/feature | 3 | 2026-12-10 |
-| ★★★☆☆ | [#14823](https://github.com/prometheus/prometheus/issues/14823) ST: Optimize CPU/memory use for OM1.0 Text CT/ST parsing (`st-storage` and `created-timestamp-zero-ingestion` features) | help wanted, component/scraping | 7 | 2026-12-08 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-25 19:57 UTC, took **92.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-25 23:40 UTC, took **97.0s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
