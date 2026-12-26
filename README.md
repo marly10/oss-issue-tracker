@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-26 16:31 UTC_
+_Last updated: 2026-12-26 20:17 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,7 +136,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#88128](https://github.com/ansible/ansible/issues/88128) file: check mode warns "failed to look up user with uid N" for numeric owners that are valid without a passwd entry | module, needs_triage, bug | 2 | 2026-12-26 |
+| ★★☆☆☆ | [#88128](https://github.com/ansible/ansible/issues/88128) file: check mode warns "failed to look up user with uid N" for numeric owners that are valid without a passwd entry | module, needs_triage, bug, has_pr | 3 | 2026-12-26 |
 | ★★☆☆☆ | [#88126](https://github.com/ansible/ansible/issues/88126) lineinfile and replace convert CRLF line endings to LF in the whole file since 2.20 | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-25 |
 | ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 2 | 2026-12-25 |
 | ★★☆☆☆ | [#86961](https://github.com/ansible/ansible/issues/86961) sshpass password mechanism marks host UNREACHABLE when remote command exits non-zero | bug, has_pr, P3, needs_verified, affects_2.20 | 2 | 2026-12-25 |
@@ -207,6 +207,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22968](https://github.com/langfuse/langfuse/issues/22968) bug: dashboard Session filter only accepts one session ID, while dashboard queries accept any of | bug, feat-dashboard | 0 | 2026-12-26 |
 | ★★★☆☆ | [#22967](https://github.com/langfuse/langfuse/issues/22967) bug: traces answered with 200 are lost when the worker is killed before its ClickHouse buffer is written | bug, feat-otel, feat-ingestion | 0 | 2026-12-26 |
 | ★★★☆☆ | [#22966](https://github.com/langfuse/langfuse/issues/22966) bug: a short PostgreSQL outage during a background migration crashes the worker, and the migration then stays stopped | bug, self-hosting, infra | 0 | 2026-12-26 |
 | ★★★☆☆ | [#22958](https://github.com/langfuse/langfuse/issues/22958) bug: Model settings button has no accessible name | bug, feat-playground | 0 | 2026-12-24 |
@@ -214,7 +215,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#20836](https://github.com/langfuse/langfuse/issues/20836) [Bug][SDK Python] _extract_model_with_regex() matches field names as substrings (e.g. embedding_model before model) | bug, sdk-python, integration-langchain, stale | 1 | 2026-12-26 |
 | ★★☆☆☆ | [#20871](https://github.com/langfuse/langfuse/issues/20871) bug: [codex-observability-plugin] GENERATION observations omit completionStartTime (null timeToFirstToken) and record 0ms latency when reasoning is encrypted or followed by tool calls | bug, 🐞❔ unconfirmed bug, feat-tracing, stale | 1 | 2026-12-26 |
 | ★★☆☆☆ | [#20807](https://github.com/langfuse/langfuse/issues/20807) bug(sdk-python): pending media jobs retain duplicate attachment bytes | bug, sdk-python, feat-multimodal-media, stale | 1 | 2026-12-25 |
-| ★★☆☆☆ | [#22943](https://github.com/langfuse/langfuse/issues/22943) Docs MCP endpoint (langfuse.com/api/mcp) missing tool titles, annotations, and strict input schemas | bug, feat-mcp | 2 | 2026-12-24 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-26 16:29 UTC, took **93.5s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-26 20:16 UTC, took **91.7s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
