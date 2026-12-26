@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-26 03:22 UTC_
+_Last updated: 2026-12-26 10:22 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 5 | 2026-12-26 |
+| ★★☆☆☆ | [#10161](https://github.com/ansible-collections/community.general/issues/10161) Btrfs subvolume information comes up empty | bug, module, has_pr, plugins | 7 | 2026-12-26 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 5 | 2026-12-26 |
 | ★★☆☆☆ | [#8558](https://github.com/ansible-collections/community.general/issues/8558)  nmcli error with "invalid or not allowed setting 'ipv4'" when running the playbook the 2nd time | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
 | ★★☆☆☆ | [#7013](https://github.com/ansible-collections/community.general/issues/7013)  jenklins-build module does not wait | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
-| ★★☆☆☆ | [#3826](https://github.com/ansible-collections/community.general/issues/3826) idrac_redfish_command HTTP Error 400 submitting configuration job | bug, module, has_pr, needs_info, plugins, remote_management | 9 | 2026-12-24 |
-| ★★☆☆☆ | [#13315](https://github.com/ansible-collections/community.general/issues/13315) Module java_cert does not behave correctly when removing a key from a keystore | bug, module, needs_info, plugins | 5 | 2026-12-24 |
+| ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 5 | 2026-12-26 |
 | ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 12 | 2026-12-25 |
 | ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, needs_info, plugins, remote_management | 33 | 2026-12-25 |
-| ★☆☆☆☆ | [#13654](https://github.com/ansible-collections/community.general/issues/13654) new callback plugin, playbook status in terminal using OSC 7501 | feature | 2 | 2026-12-24 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -195,18 +195,19 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
+| ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 38 | 2026-12-26 |
 | ★★★☆☆ | [#115823](https://github.com/kubernetes/kubernetes/issues/115823) Give an indication in container events for probe failure as to whether the failure was ignored due to FailureThreshold | priority/backlog, kind/documentation, kind/cleanup, sig/node, help wanted, good first issue, triage/accepted | 25 | 2026-12-20 |
 | ★★★☆☆ | [#118172](https://github.com/kubernetes/kubernetes/issues/118172) kubelet parameter(eviction-max-pod-grace-period ), not work as expected like officical comment. | kind/bug, priority/backlog, kind/documentation, sig/node, help wanted, priority/important-longterm, good first issue, triage/accepted | 48 | 2026-12-18 |
 | ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
 | ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-03 |
 | ★★★☆☆ | [#144622](https://github.com/kubernetes/kubernetes/issues/144622) [Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after "should handle streaming timeout" or "Cgroup Driver From CRI ... CRI is outdated" | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-02 |
-| ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 37 | 2026-12-02 |
 | ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 40 | 2026-12-02 |
 
 ### [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#22966](https://github.com/langfuse/langfuse/issues/22966) bug: a short PostgreSQL outage during a background migration crashes the worker, and the migration then stays stopped | bug, self-hosting, infra | 0 | 2026-12-26 |
 | ★★★☆☆ | [#22958](https://github.com/langfuse/langfuse/issues/22958) bug: Model settings button has no accessible name | bug, feat-playground | 0 | 2026-12-24 |
 | ★★☆☆☆ | [#20816](https://github.com/langfuse/langfuse/issues/20816) bug: Extra Headers field not shown for Vertex AI LLM connections | bug, feat-llm-connections | 2 | 2026-12-26 |
 | ★★☆☆☆ | [#20836](https://github.com/langfuse/langfuse/issues/20836) [Bug][SDK Python] _extract_model_with_regex() matches field names as substrings (e.g. embedding_model before model) | bug, sdk-python, integration-langchain, stale | 1 | 2026-12-26 |
@@ -214,7 +215,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#20807](https://github.com/langfuse/langfuse/issues/20807) bug(sdk-python): pending media jobs retain duplicate attachment bytes | bug, sdk-python, feat-multimodal-media, stale | 1 | 2026-12-25 |
 | ★★☆☆☆ | [#22943](https://github.com/langfuse/langfuse/issues/22943) Docs MCP endpoint (langfuse.com/api/mcp) missing tool titles, annotations, and strict input schemas | bug, feat-mcp | 2 | 2026-12-24 |
 | ★★☆☆☆ | [#22551](https://github.com/langfuse/langfuse/issues/22551) Frontend Defense-in-Depth — In-App Agent `RedirectActionButton` Missing Originating Tool-Name Verification & Safe-Path Guard | bug, security, feat-halo | 1 | 2026-12-24 |
-| ★★☆☆☆ | [#17949](https://github.com/langfuse/langfuse/issues/17949) Non-ASCII prompt variables are extracted but not compiled in evaluator and experiment prompts | bug, feat-evals, feat-experiments | 2 | 2026-12-24 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -240,7 +240,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★★ | [#54615](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54615) [processor/transform] custom functions does not work in global conditions | bug, help wanted, good first issue, discussion needed, processor/transform | 3 | 2026-12-17 |
+| ★★★★★ | [#54615](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54615) [processor/transform] custom functions does not work in global conditions | bug, help wanted, good first issue, discussion needed, processor/transform | 7 | 2026-12-26 |
 | ★★★★★ | [#52771](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52771) Support ways to use custom dialer | enhancement, good first issue, pkg/kafka/configkafka | 7 | 2026-12-08 |
 | ★★★★☆ | [#52509](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52509) Use generated semantic conventions references instead of local ones | good first issue, priority:p2, processor/k8sattributes | 3 | 2026-12-12 |
 | ★★★★☆ | [#49230](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49230) awsfirehosereceiver per-record decompression amplification leads to remote DoS | bug, help wanted, receiver/awsfirehose | 6 | 2026-12-11 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-26 03:21 UTC, took **94.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-26 10:20 UTC, took **94.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
