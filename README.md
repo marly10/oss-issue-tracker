@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-26 20:17 UTC_
+_Last updated: 2026-12-26 23:44 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -128,9 +128,9 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 5 | 2026-12-26 |
 | ★★☆☆☆ | [#8558](https://github.com/ansible-collections/community.general/issues/8558)  nmcli error with "invalid or not allowed setting 'ipv4'" when running the playbook the 2nd time | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
 | ★★☆☆☆ | [#7013](https://github.com/ansible-collections/community.general/issues/7013)  jenklins-build module does not wait | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
+| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 9 | 2026-12-26 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 5 | 2026-12-26 |
 | ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 12 | 2026-12-25 |
-| ★☆☆☆☆ | [#5091](https://github.com/ansible-collections/community.general/issues/5091) redfish_command: UEFI one time boot is set but module errors with HTTP 400 on Dell 13th gen | bug, module, has_pr, needs_info, plugins, remote_management | 33 | 2026-12-25 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-26 20:16 UTC, took **91.7s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-26 23:42 UTC, took **91.4s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
