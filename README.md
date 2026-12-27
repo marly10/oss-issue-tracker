@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-26 23:44 UTC_
+_Last updated: 2026-12-27 02:53 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,6 +136,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88130](https://github.com/ansible/ansible/issues/88130) ansible-galaxy: HTTP 503 is not retried, although 502 is | needs_triage, bug, has_pr | 1 | 2026-12-27 |
 | ★★☆☆☆ | [#88128](https://github.com/ansible/ansible/issues/88128) file: check mode warns "failed to look up user with uid N" for numeric owners that are valid without a passwd entry | module, needs_triage, bug, has_pr | 3 | 2026-12-26 |
 | ★★☆☆☆ | [#88126](https://github.com/ansible/ansible/issues/88126) lineinfile and replace convert CRLF line endings to LF in the whole file since 2.20 | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-25 |
 | ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 2 | 2026-12-25 |
@@ -143,7 +144,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#88121](https://github.com/ansible/ansible/issues/88121) Empty callbacks_enabled crashes every ad-hoc command and playbook since 2.19 | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-24 |
 | ★★☆☆☆ | [#87920](https://github.com/ansible/ansible/issues/87920) $REDACTED$ in role names in the console output gives away possible secrets | bug, affects_2.22 | 8 | 2026-12-24 |
 | ★★☆☆☆ | [#83421](https://github.com/ansible/ansible/issues/83421) if ansible.builtin.fileglob plugin is used in ansible.builtin.template, it searches under files/  | module, bug, has_pr, affects_2.17, data_tagging | 1 | 2026-12-24 |
-| ★★☆☆☆ | [#81800](https://github.com/ansible/ansible/issues/81800) Meta action is printed as a separate task for each host | bug, has_pr, verified, affects_2.15, affects_2.16, affects_2.17 | 3 | 2026-12-23 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -210,7 +210,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★★☆☆ | [#22968](https://github.com/langfuse/langfuse/issues/22968) bug: dashboard Session filter only accepts one session ID, while dashboard queries accept any of | bug, feat-dashboard | 0 | 2026-12-26 |
 | ★★★☆☆ | [#22967](https://github.com/langfuse/langfuse/issues/22967) bug: traces answered with 200 are lost when the worker is killed before its ClickHouse buffer is written | bug, feat-otel, feat-ingestion | 0 | 2026-12-26 |
 | ★★★☆☆ | [#22966](https://github.com/langfuse/langfuse/issues/22966) bug: a short PostgreSQL outage during a background migration crashes the worker, and the migration then stays stopped | bug, self-hosting, infra | 0 | 2026-12-26 |
-| ★★★☆☆ | [#22958](https://github.com/langfuse/langfuse/issues/22958) bug: Model settings button has no accessible name | bug, feat-playground | 0 | 2026-12-24 |
+| ★★☆☆☆ | [#21018](https://github.com/langfuse/langfuse/issues/21018) bug: JSON table cell preview splits surrogate pairs at the truncation boundary | bug, tables, stale | 2 | 2026-12-27 |
 | ★★☆☆☆ | [#20816](https://github.com/langfuse/langfuse/issues/20816) bug: Extra Headers field not shown for Vertex AI LLM connections | bug, feat-llm-connections | 2 | 2026-12-26 |
 | ★★☆☆☆ | [#20836](https://github.com/langfuse/langfuse/issues/20836) [Bug][SDK Python] _extract_model_with_regex() matches field names as substrings (e.g. embedding_model before model) | bug, sdk-python, integration-langchain, stale | 1 | 2026-12-26 |
 | ★★☆☆☆ | [#20871](https://github.com/langfuse/langfuse/issues/20871) bug: [codex-observability-plugin] GENERATION observations omit completionStartTime (null timeToFirstToken) and record 0ms latency when reasoning is encrypted or followed by tool calls | bug, 🐞❔ unconfirmed bug, feat-tracing, stale | 1 | 2026-12-26 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-26 23:42 UTC, took **91.4s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-27 02:52 UTC, took **98.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
