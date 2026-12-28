@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-28 00:24 UTC_
+_Last updated: 2026-12-28 07:03 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,13 +136,13 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, has_pr, P3, affects_2.18 | 10 | 2026-12-27 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, P3, verified, affects_2.16 | 6 | 2026-12-27 |
 | ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 3 | 2026-12-27 |
 | ★★☆☆☆ | [#88130](https://github.com/ansible/ansible/issues/88130) ansible-galaxy: HTTP 503 is not retried, although 502 is | needs_triage, bug, has_pr | 1 | 2026-12-27 |
 | ★★☆☆☆ | [#88128](https://github.com/ansible/ansible/issues/88128) file: check mode warns "failed to look up user with uid N" for numeric owners that are valid without a passwd entry | module, needs_triage, bug, has_pr | 3 | 2026-12-26 |
-| ★★☆☆☆ | [#88126](https://github.com/ansible/ansible/issues/88126) lineinfile and replace convert CRLF line endings to LF in the whole file since 2.20 | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-25 |
-| ★★☆☆☆ | [#86961](https://github.com/ansible/ansible/issues/86961) sshpass password mechanism marks host UNREACHABLE when remote command exits non-zero | bug, has_pr, P3, needs_verified, affects_2.20 | 2 | 2026-12-25 |
+| ★☆☆☆☆ | [#88136](https://github.com/ansible/ansible/issues/88136) ansible-galaxy: let a collection URL carry a SHA-256 checksum | needs_triage, feature | 1 | 2026-12-28 |
 | ★☆☆☆☆ | [#85082](https://github.com/ansible/ansible/issues/85082) Suggest Collection version while warning user for incompatability | has_pr, feature | 1 | 2026-12-27 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -210,11 +210,11 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★★☆☆ | [#22979](https://github.com/langfuse/langfuse/issues/22979) bug: dashboard filters query every widget on each typed character | bug, feat-dashboard | 0 | 2026-12-27 |
 | ★★★☆☆ | [#22968](https://github.com/langfuse/langfuse/issues/22968) bug: dashboard Session filter only accepts one session ID, while dashboard queries accept any of | bug, feat-dashboard | 0 | 2026-12-27 |
 | ★★★☆☆ | [#22966](https://github.com/langfuse/langfuse/issues/22966) bug: a short PostgreSQL outage during a background migration crashes the worker, and the migration then stays stopped | bug, self-hosting, infra | 0 | 2026-12-26 |
+| ★★☆☆☆ | [#22982](https://github.com/langfuse/langfuse/issues/22982) CI Runtime Report: 2026-12-21..2026-12-28 (W53) — gated 288s → 214s (−26%), the best week in the series | improvement, CI, ci-performance, feat-evals-ci-cd | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#22967](https://github.com/langfuse/langfuse/issues/22967) bug: traces answered with 200 are lost when the worker is killed before its ClickHouse buffer is written | bug, feat-otel, feat-ingestion | 1 | 2026-12-27 |
 | ★★☆☆☆ | [#22670](https://github.com/langfuse/langfuse/issues/22670) bug: AI SDK v6 cache-write tokens are priced as input, and cache reads are priced twice | bug, feat-llm-cost-tracking, integration-otel, feat-otel | 2 | 2026-12-27 |
 | ★★☆☆☆ | [#22973](https://github.com/langfuse/langfuse/issues/22973) bug: automation cron triggers with a day-field step skip days that only match the other day field | bug, unconfirmed-bug, feat-automations | 1 | 2026-12-27 |
 | ★★☆☆☆ | [#21018](https://github.com/langfuse/langfuse/issues/21018) bug: JSON table cell preview splits surrogate pairs at the truncation boundary | bug, tables, stale | 2 | 2026-12-27 |
-| ★★☆☆☆ | [#20816](https://github.com/langfuse/langfuse/issues/20816) bug: Extra Headers field not shown for Vertex AI LLM connections | bug, feat-llm-connections | 2 | 2026-12-26 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-28 00:22 UTC, took **94.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-28 07:01 UTC, took **102.8s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
