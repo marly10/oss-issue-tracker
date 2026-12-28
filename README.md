@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-27 20:55 UTC_
+_Last updated: 2026-12-28 00:24 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,7 +123,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 6 | 2026-12-27 |
+| ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
 | ★★☆☆☆ | [#10161](https://github.com/ansible-collections/community.general/issues/10161) Btrfs subvolume information comes up empty | bug, module, has_pr, plugins | 7 | 2026-12-26 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 5 | 2026-12-26 |
 | ★★☆☆☆ | [#8558](https://github.com/ansible-collections/community.general/issues/8558)  nmcli error with "invalid or not allowed setting 'ipv4'" when running the playbook the 2nd time | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
@@ -143,7 +143,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#88128](https://github.com/ansible/ansible/issues/88128) file: check mode warns "failed to look up user with uid N" for numeric owners that are valid without a passwd entry | module, needs_triage, bug, has_pr | 3 | 2026-12-26 |
 | ★★☆☆☆ | [#88126](https://github.com/ansible/ansible/issues/88126) lineinfile and replace convert CRLF line endings to LF in the whole file since 2.20 | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-25 |
 | ★★☆☆☆ | [#86961](https://github.com/ansible/ansible/issues/86961) sshpass password mechanism marks host UNREACHABLE when remote command exits non-zero | bug, has_pr, P3, needs_verified, affects_2.20 | 2 | 2026-12-25 |
-| ★★☆☆☆ | [#88121](https://github.com/ansible/ansible/issues/88121) Empty callbacks_enabled crashes every ad-hoc command and playbook since 2.19 | needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-24 |
+| ★☆☆☆☆ | [#85082](https://github.com/ansible/ansible/issues/85082) Suggest Collection version while warning user for incompatability | has_pr, feature | 1 | 2026-12-27 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-27 20:54 UTC, took **94.7s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-28 00:22 UTC, took **94.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
