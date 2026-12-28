@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-28 07:03 UTC_
+_Last updated: 2026-12-28 17:40 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-28 |
 | ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
 | ★★☆☆☆ | [#10161](https://github.com/ansible-collections/community.general/issues/10161) Btrfs subvolume information comes up empty | bug, module, has_pr, plugins | 7 | 2026-12-26 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 5 | 2026-12-26 |
 | ★★☆☆☆ | [#8558](https://github.com/ansible-collections/community.general/issues/8558)  nmcli error with "invalid or not allowed setting 'ipv4'" when running the playbook the 2nd time | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
-| ★★☆☆☆ | [#7013](https://github.com/ansible-collections/community.general/issues/7013)  jenklins-build module does not wait | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
 | ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 9 | 2026-12-26 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 5 | 2026-12-26 |
 | ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 12 | 2026-12-25 |
@@ -136,12 +136,12 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#84505](https://github.com/ansible/ansible/issues/84505) Update collection loader `__package__` and `__loader__` handling | bug, has_pr | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, has_pr, P3, affects_2.18 | 10 | 2026-12-27 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, P3, verified, affects_2.16 | 6 | 2026-12-27 |
 | ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 3 | 2026-12-27 |
-| ★★☆☆☆ | [#88130](https://github.com/ansible/ansible/issues/88130) ansible-galaxy: HTTP 503 is not retried, although 502 is | needs_triage, bug, has_pr | 1 | 2026-12-27 |
-| ★★☆☆☆ | [#88128](https://github.com/ansible/ansible/issues/88128) file: check mode warns "failed to look up user with uid N" for numeric owners that are valid without a passwd entry | module, needs_triage, bug, has_pr | 3 | 2026-12-26 |
+| ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
 | ★☆☆☆☆ | [#88136](https://github.com/ansible/ansible/issues/88136) ansible-galaxy: let a collection URL carry a SHA-256 checksum | needs_triage, feature | 1 | 2026-12-28 |
 | ★☆☆☆☆ | [#85082](https://github.com/ansible/ansible/issues/85082) Suggest Collection version while warning user for incompatability | has_pr, feature | 1 | 2026-12-27 |
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-27 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#22979](https://github.com/langfuse/langfuse/issues/22979) bug: dashboard filters query every widget on each typed character | bug, feat-dashboard | 0 | 2026-12-27 |
-| ★★★☆☆ | [#22968](https://github.com/langfuse/langfuse/issues/22968) bug: dashboard Session filter only accepts one session ID, while dashboard queries accept any of | bug, feat-dashboard | 0 | 2026-12-27 |
-| ★★★☆☆ | [#22966](https://github.com/langfuse/langfuse/issues/22966) bug: a short PostgreSQL outage during a background migration crashes the worker, and the migration then stays stopped | bug, self-hosting, infra | 0 | 2026-12-26 |
+| ★★★☆☆ | [#23015](https://github.com/langfuse/langfuse/issues/23015) bug: v4 events observation planner joins scores_agg on observation_id without trace_id | bug, feat-scores | 0 | 2026-12-28 |
+| ★★★☆☆ | [#23009](https://github.com/langfuse/langfuse/issues/23009) bug: AI Gateway budgets and costs ignore Claude web search fees (searches recorded as $0) | bug, feat-llm-cost-tracking | 0 | 2026-12-28 |
+| ★★☆☆☆ | [#17696](https://github.com/langfuse/langfuse/issues/17696) Streamed generations record no token usage against OpenAI-compatible endpoints | bug, feat-llm-cost-tracking, feat-llm-connections | 5 | 2026-12-28 |
+| ★★☆☆☆ | [#23008](https://github.com/langfuse/langfuse/issues/23008) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — US$75 | improvement, documentation | 0 | 2026-12-28 |
+| ★★☆☆☆ | [#22998](https://github.com/langfuse/langfuse/issues/22998) feat(ai-gateway): support OpenRouter and System One connections in decision-model guardrails | feature, feat-ai-gateway-guardrails | 0 | 2026-12-28 |
+| ★★☆☆☆ | [#22989](https://github.com/langfuse/langfuse/issues/22989) pi-observability-plugin: publish a release with the changes merged since v0.1.2 | feat-otel, feature, [Integrations] Language Clients | 0 | 2026-12-28 |
+| ★★☆☆☆ | [#22986](https://github.com/langfuse/langfuse/issues/22986) feat(llm-connections): add Decision Models as an upstream preset | feat-llm-connections, feature | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#22982](https://github.com/langfuse/langfuse/issues/22982) CI Runtime Report: 2026-12-21..2026-12-28 (W53) — gated 288s → 214s (−26%), the best week in the series | improvement, CI, ci-performance, feat-evals-ci-cd | 0 | 2026-12-28 |
-| ★★☆☆☆ | [#22967](https://github.com/langfuse/langfuse/issues/22967) bug: traces answered with 200 are lost when the worker is killed before its ClickHouse buffer is written | bug, feat-otel, feat-ingestion | 1 | 2026-12-27 |
-| ★★☆☆☆ | [#22670](https://github.com/langfuse/langfuse/issues/22670) bug: AI SDK v6 cache-write tokens are priced as input, and cache reads are priced twice | bug, feat-llm-cost-tracking, integration-otel, feat-otel | 2 | 2026-12-27 |
-| ★★☆☆☆ | [#22973](https://github.com/langfuse/langfuse/issues/22973) bug: automation cron triggers with a day-field step skip days that only match the other day field | bug, unconfirmed-bug, feat-automations | 1 | 2026-12-27 |
-| ★★☆☆☆ | [#21018](https://github.com/langfuse/langfuse/issues/21018) bug: JSON table cell preview splits surrogate pairs at the truncation boundary | bug, tables, stale | 2 | 2026-12-27 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -227,14 +227,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#3869](https://github.com/observIQ/bindplane-otel-collector/issues/3869) Mirror from DBDOT: test(e2e): add cert-manager PodMonitor to prometheus-large-scale e2e (#220) | dbdot-mirror-issue | 0 | 2026-12-23 |
-| ★★☆☆☆ | [#3868](https://github.com/observIQ/bindplane-otel-collector/issues/3868) Mirror from DBDOT: test(e2e): add Redis PodMonitor to prometheus-large-scale e2e (#219) | dbdot-mirror-issue | 0 | 2026-12-23 |
-| ★★☆☆☆ | [#3867](https://github.com/observIQ/bindplane-otel-collector/issues/3867) Mirror from DBDOT: test(e2e): add kube-proxy PodMonitor to prometheus-large-scale e2e (#204) | dbdot-mirror-issue | 0 | 2026-12-23 |
 | ★★☆☆☆ | [#3861](https://github.com/observIQ/bindplane-otel-collector/issues/3861) Mirror from DBDOT: docs(updater): Correct the privileges the updater needs on Linux (#191) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3860](https://github.com/observIQ/bindplane-otel-collector/issues/3860) Mirror from DBDOT: fix(package): Never stop restarting the collector service (#190) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
+| ★★☆☆☆ | [#3711](https://github.com/observIQ/bindplane-otel-collector/issues/3711) bindplane-agent_v2 source: self-metrics fail to export to Google Cloud with duplicate server_port / url_scheme labels | — | 0 | 2026-10-21 |
+| ★★☆☆☆ | [#3674](https://github.com/observIQ/bindplane-otel-collector/issues/3674) RPM package fails to install with --prefix: package is not relocatable | — | 0 | 2026-10-01 |
 | ★☆☆☆☆ | [#3857](https://github.com/observIQ/bindplane-otel-collector/issues/3857) Mirror from DBDOT: chore(release): generate SBOMs for the full build (#187) | dbdot-mirror-issue | 1 | 2026-12-18 |
+| ★☆☆☆☆ | [#3781](https://github.com/observIQ/bindplane-otel-collector/issues/3781) Cannot find referenced version 1.74.1 | — | 1 | 2026-11-30 |
 
 ### [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)
 
@@ -255,10 +255,10 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 |---|---|---|---|---|
 | ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 6 | 2026-12-11 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 10 | 2026-12-28 |
 | ★★★☆☆ | [#14926](https://github.com/prometheus/prometheus/issues/14926) feat: Avoid decay of our micro-benchmarks; test them on CI | help wanted, priority/P2, component/tests, area/ci-cd | 9 | 2026-12-27 |
 | ★★★☆☆ | [#11964](https://github.com/prometheus/prometheus/issues/11964) Add support for ingesting openmetrics exemplars in promtool  | help wanted, component/tsdb | 3 | 2026-12-23 |
 | ★★★☆☆ | [#12240](https://github.com/prometheus/prometheus/issues/12240) `remote_read` should support exemplars | help wanted, kind/enhancement, component/remote storage | 3 | 2026-12-15 |
-| ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 9 | 2026-12-15 |
 | ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 42 | 2026-12-10 |
 | ★★★☆☆ | [#8511](https://github.com/prometheus/prometheus/issues/8511) Provide JSON Schemas for Config YAML | help wanted, component/config, priority/P3, component/documentation, kind/feature | 3 | 2026-12-10 |
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-28 07:01 UTC, took **102.8s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-28 17:38 UTC, took **110.4s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
