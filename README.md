@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-29 01:16 UTC_
+_Last updated: 2026-12-29 08:23 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -136,10 +136,10 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#84505](https://github.com/ansible/ansible/issues/84505) Update collection loader `__package__` and `__loader__` handling | bug, has_pr | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, has_pr, P3, affects_2.18 | 10 | 2026-12-27 |
-| ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, P3, verified, affects_2.16 | 6 | 2026-12-27 |
 | ★☆☆☆☆ | [#16977](https://github.com/ansible/ansible/issues/16977) ansible_default_ipv6 fact uses link-local address | affects_2.1, module, bug, has_pr, P3, needs_verified | 11 | 2026-12-28 |
 | ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
 | ★☆☆☆☆ | [#88136](https://github.com/ansible/ansible/issues/88136) ansible-galaxy: let a collection URL carry a SHA-256 checksum | needs_triage, feature | 1 | 2026-12-28 |
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#23022](https://github.com/langfuse/langfuse/issues/23022) bug: PagerDuty incident is not resolved when an alert recovers through NO_DATA ("Silence NO DATA") | bug, feat-alerting | 0 | 2026-12-28 |
 | ★★★☆☆ | [#23015](https://github.com/langfuse/langfuse/issues/23015) bug: v4 events observation planner joins scores_agg on observation_id without trace_id | bug, feat-scores | 0 | 2026-12-28 |
 | ★★★☆☆ | [#23009](https://github.com/langfuse/langfuse/issues/23009) bug: AI Gateway budgets and costs ignore Claude web search fees (searches recorded as $0) | bug, feat-llm-cost-tracking | 0 | 2026-12-28 |
+| ★★☆☆☆ | [#23022](https://github.com/langfuse/langfuse/issues/23022) bug: PagerDuty incident is not resolved when an alert recovers through NO_DATA ("Silence NO DATA") | bug, feat-alerting | 2 | 2026-12-29 |
 | ★★☆☆☆ | [#17696](https://github.com/langfuse/langfuse/issues/17696) Streamed generations record no token usage against OpenAI-compatible endpoints | bug, feat-llm-cost-tracking, feat-llm-connections | 5 | 2026-12-28 |
 | ★★☆☆☆ | [#23008](https://github.com/langfuse/langfuse/issues/23008) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — US$75 | improvement, documentation | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#22998](https://github.com/langfuse/langfuse/issues/22998) feat(ai-gateway): support OpenRouter and System One connections in decision-model guardrails | feature, feat-ai-gateway-guardrails | 0 | 2026-12-28 |
-| ★★☆☆☆ | [#22989](https://github.com/langfuse/langfuse/issues/22989) pi-observability-plugin: publish a release with the changes merged since v0.1.2 | feat-otel, feature, [Integrations] Language Clients | 0 | 2026-12-28 |
-| ★★☆☆☆ | [#22986](https://github.com/langfuse/langfuse/issues/22986) feat(llm-connections): add Decision Models as an upstream preset | feat-llm-connections, feature | 0 | 2026-12-28 |
+| ★☆☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, stale, feature | 2 | 2026-12-29 |
+| ★☆☆☆☆ | [#21023](https://github.com/langfuse/langfuse/issues/21023) RFC: Semantic trace diff with first-divergence diagnosis | feat-api, feat-tracing, stale, feature | 2 | 2026-12-29 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -285,9 +285,9 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★★☆ | [#2283](https://github.com/traceloop/openllmetry/issues/2283) 🚀 Feature: Add instruments support for httpx | enhancement, good first issue | 12 | 2026-12-29 |
 | ★★★★☆ | [#417](https://github.com/traceloop/openllmetry/issues/417) 🐛 Bug Report: disabled tests for GCP / VertexAI | good first issue, help wanted, testing | 9 | 2026-11-12 |
 | ★★★★☆ | [#2303](https://github.com/traceloop/openllmetry/issues/2303) 🚀 Feature: Support for Azure AI Search | enhancement, good first issue, help wanted | 16 | 2026-05-18 |
-| ★★★★☆ | [#2283](https://github.com/traceloop/openllmetry/issues/2283) 🚀 Feature: Add instruments support for httpx | enhancement, good first issue | 11 | 2025-11-06 |
 | ★★★☆☆ | [#3492](https://github.com/traceloop/openllmetry/issues/3492) 🐛 Bug Report: `opentelemetry-instrumentation-qdrant` is incompatible with `qdrant-client` version `1.16.1` | good first issue, help wanted | 13 | 2026-12-10 |
 | ★★★☆☆ | [#4069](https://github.com/traceloop/openllmetry/issues/4069) 🚀 Feature: Suggestion: Add beginner-friendly example for LLM tracing | good first issue | 18 | 2026-12-10 |
 | ★★★☆☆ | [#1618](https://github.com/traceloop/openllmetry/issues/1618) 🚀 Feature: Support new Pinecone APIs | good first issue, help wanted | 13 | 2026-10-28 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-29 01:14 UTC, took **93.7s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-29 08:21 UTC, took **102.2s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
