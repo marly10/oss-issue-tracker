@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-29 16:39 UTC_
+_Last updated: 2026-12-29 22:25 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -136,6 +136,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#88150](https://github.com/ansible/ansible/issues/88150) cron: cron_file tasks fail when the crontab command is not installed, although it is never run | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#87941](https://github.com/ansible/ansible/issues/87941) ansible-connection: persistent connection daemon closes its listening socket with a client request already queued, causing intermittent ECONNRESET | networking, bug, affects_2.20 | 3 | 2026-12-29 |
 | ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#84505](https://github.com/ansible/ansible/issues/84505) Update collection loader `__package__` and `__loader__` handling | bug, has_pr | 1 | 2026-12-28 |
@@ -143,7 +144,6 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | ★☆☆☆☆ | [#16977](https://github.com/ansible/ansible/issues/16977) ansible_default_ipv6 fact uses link-local address | affects_2.1, module, bug, has_pr, P3, needs_verified | 11 | 2026-12-28 |
 | ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
 | ★☆☆☆☆ | [#88136](https://github.com/ansible/ansible/issues/88136) ansible-galaxy: let a collection URL carry a SHA-256 checksum | needs_triage, feature | 1 | 2026-12-28 |
-| ★☆☆☆☆ | [#85082](https://github.com/ansible/ansible/issues/85082) Suggest Collection version while warning user for incompatability | has_pr, feature | 1 | 2026-12-27 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#23056](https://github.com/langfuse/langfuse/issues/23056) bug(sdk-python): OpenAI streams that the application stops reading stay open until garbage collection, so the model keeps generating | bug, sdk-python, integration-openai, feat-llm-connections | 0 | 2026-12-29 |
+| ★★☆☆☆ | [#23015](https://github.com/langfuse/langfuse/issues/23015) bug: v4 events observation planner joins scores_agg on observation_id without trace_id | bug, performance, feat-scores | 2 | 2026-12-29 |
 | ★★☆☆☆ | [#23052](https://github.com/langfuse/langfuse/issues/23052) bug: Claude fast mode is priced at standard rates in Vercel AI SDK traces | bug, feat-llm-cost-tracking, integration-otel | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#18588](https://github.com/langfuse/langfuse/issues/18588) bug: OTel modality token breakdowns inflate usage totals | bug, 🐞❔ unconfirmed bug, feat-llm-cost-tracking, integration-otel, feat-otel | 4 | 2026-12-29 |
 | ★★☆☆☆ | [#22838](https://github.com/langfuse/langfuse/issues/22838) bug(blob-export): empty Parquet events exports type latency and time_to_first_token as INT64 instead of DOUBLE | bug, integrations, feat-blob-storage-export | 1 | 2026-12-29 |
-| ★★☆☆☆ | [#23015](https://github.com/langfuse/langfuse/issues/23015) bug: v4 events observation planner joins scores_agg on observation_id without trace_id | bug, performance, feat-scores | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 3 | 2026-12-29 |
 | ★★☆☆☆ | [#23022](https://github.com/langfuse/langfuse/issues/23022) bug: PagerDuty incident is not resolved when an alert recovers through NO_DATA ("Silence NO DATA") | bug, feat-alerting | 4 | 2026-12-29 |
-| ★★☆☆☆ | [#17524](https://github.com/langfuse/langfuse/issues/17524) v4 backfill (M2): the completion hook deadlocks — STOP MERGES blocks the queue that SYNC REPLICA STRICT waits on | bug, self-hosting, back-end-performance, infra | 5 | 2026-12-29 |
-| ★★☆☆☆ | [#23037](https://github.com/langfuse/langfuse/issues/23037) bug: dropdown is not working properly | bug, 🐞❔ unconfirmed bug, feat-evals, menus | 1 | 2026-12-29 |
+| ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 29 | 2026-12-29 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -255,11 +255,11 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 |---|---|---|---|---|
 | ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 6 | 2026-12-11 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 43 | 2026-12-29 |
 | ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 10 | 2026-12-28 |
 | ★★★☆☆ | [#14926](https://github.com/prometheus/prometheus/issues/14926) feat: Avoid decay of our micro-benchmarks; test them on CI | help wanted, priority/P2, component/tests, area/ci-cd | 9 | 2026-12-27 |
 | ★★★☆☆ | [#11964](https://github.com/prometheus/prometheus/issues/11964) Add support for ingesting openmetrics exemplars in promtool  | help wanted, component/tsdb | 3 | 2026-12-23 |
 | ★★★☆☆ | [#12240](https://github.com/prometheus/prometheus/issues/12240) `remote_read` should support exemplars | help wanted, kind/enhancement, component/remote storage | 3 | 2026-12-15 |
-| ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 42 | 2026-12-10 |
 | ★★★☆☆ | [#8511](https://github.com/prometheus/prometheus/issues/8511) Provide JSON Schemas for Config YAML | help wanted, component/config, priority/P3, component/documentation, kind/feature | 3 | 2026-12-10 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-29 16:38 UTC, took **98.9s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-29 22:23 UTC, took **97.8s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
