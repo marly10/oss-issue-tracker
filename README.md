@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-28 17:40 UTC_
+_Last updated: 2026-12-29 01:16 UTC_
 
 _Tracking **18** upstream repos, **379** relevant open issues._
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#10162](https://github.com/ansible-collections/community.general/issues/10162) lxc_container: error starting containers with unprivileged user | bug, module, plugins | 3 | 2026-12-28 |
 | ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-28 |
 | ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
 | ★★☆☆☆ | [#10161](https://github.com/ansible-collections/community.general/issues/10161) Btrfs subvolume information comes up empty | bug, module, has_pr, plugins | 7 | 2026-12-26 |
 | ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 5 | 2026-12-26 |
-| ★★☆☆☆ | [#8558](https://github.com/ansible-collections/community.general/issues/8558)  nmcli error with "invalid or not allowed setting 'ipv4'" when running the playbook the 2nd time | bug, module, has_pr, needs_info, plugins | 6 | 2026-12-25 |
 | ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 9 | 2026-12-26 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 5 | 2026-12-26 |
 | ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 12 | 2026-12-25 |
@@ -140,7 +140,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#77217](https://github.com/ansible/ansible/issues/77217) AnsibleModule.preserved_copy() results in module fail: Error while setting attributes: /usr/bin/chattr: Inappropriate ioctl for device while reading flags on /tmp/id_rsa_test | bug, has_pr, P3, affects_2.18 | 10 | 2026-12-27 |
 | ★★☆☆☆ | [#82337](https://github.com/ansible/ansible/issues/82337) Become with doas on local connections doesn't work | bug, P3, verified, affects_2.16 | 6 | 2026-12-27 |
-| ★★☆☆☆ | [#88123](https://github.com/ansible/ansible/issues/88123) Persistent connection JSON-RPC loses the distinction between AnsibleConnectionFailure and ordinary method errors | networking, needs_triage, bug, has_pr | 3 | 2026-12-27 |
+| ★☆☆☆☆ | [#16977](https://github.com/ansible/ansible/issues/16977) ansible_default_ipv6 fact uses link-local address | affects_2.1, module, bug, has_pr, P3, needs_verified | 11 | 2026-12-28 |
 | ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
 | ★☆☆☆☆ | [#88136](https://github.com/ansible/ansible/issues/88136) ansible-galaxy: let a collection URL carry a SHA-256 checksum | needs_triage, feature | 1 | 2026-12-28 |
 | ★☆☆☆☆ | [#85082](https://github.com/ansible/ansible/issues/85082) Suggest Collection version while warning user for incompatability | has_pr, feature | 1 | 2026-12-27 |
@@ -207,6 +207,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#23022](https://github.com/langfuse/langfuse/issues/23022) bug: PagerDuty incident is not resolved when an alert recovers through NO_DATA ("Silence NO DATA") | bug, feat-alerting | 0 | 2026-12-28 |
 | ★★★☆☆ | [#23015](https://github.com/langfuse/langfuse/issues/23015) bug: v4 events observation planner joins scores_agg on observation_id without trace_id | bug, feat-scores | 0 | 2026-12-28 |
 | ★★★☆☆ | [#23009](https://github.com/langfuse/langfuse/issues/23009) bug: AI Gateway budgets and costs ignore Claude web search fees (searches recorded as $0) | bug, feat-llm-cost-tracking | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#17696](https://github.com/langfuse/langfuse/issues/17696) Streamed generations record no token usage against OpenAI-compatible endpoints | bug, feat-llm-cost-tracking, feat-llm-connections | 5 | 2026-12-28 |
@@ -214,7 +215,6 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 | ★★☆☆☆ | [#22998](https://github.com/langfuse/langfuse/issues/22998) feat(ai-gateway): support OpenRouter and System One connections in decision-model guardrails | feature, feat-ai-gateway-guardrails | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#22989](https://github.com/langfuse/langfuse/issues/22989) pi-observability-plugin: publish a release with the changes merged since v0.1.2 | feat-otel, feature, [Integrations] Language Clients | 0 | 2026-12-28 |
 | ★★☆☆☆ | [#22986](https://github.com/langfuse/langfuse/issues/22986) feat(llm-connections): add Decision Models as an upstream preset | feat-llm-connections, feature | 0 | 2026-12-28 |
-| ★★☆☆☆ | [#22982](https://github.com/langfuse/langfuse/issues/22982) CI Runtime Report: 2026-12-21..2026-12-28 (W53) — gated 288s → 214s (−26%), the best week in the series | improvement, CI, ci-performance, feat-evals-ci-cd | 0 | 2026-12-28 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **379** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-28 17:38 UTC, took **110.4s**, **129** GitHub API calls, **4871/5000** rate limit remaining._
+_Last run: 2026-12-29 01:14 UTC, took **93.7s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
