@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-30 09:59 UTC_
+_Last updated: 2026-12-30 17:29 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -123,12 +123,12 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#13724](https://github.com/ansible-collections/community.general/issues/13724) Netcup Legacy API is deprecated | bug, module, plugins | 3 | 2026-12-30 |
 | ★★☆☆☆ | [#1815](https://github.com/ansible-collections/community.general/issues/1815) redhat_subscription module unregisters system if wrong credentials are used and force_register=true | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 9 | 2026-12-30 |
 | ★★☆☆☆ | [#5891](https://github.com/ansible-collections/community.general/issues/5891) ipa_host module fails when ensuring a host is present (if it is already present) | bug, module, has_pr, plugins, identity | 5 | 2026-12-30 |
 | ★★☆☆☆ | [#10135](https://github.com/ansible-collections/community.general/issues/10135) timezone  falls back to non-systemd logic on Fedora when timedatectl is present but fails | bug, module, has_pr, plugins | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#10162](https://github.com/ansible-collections/community.general/issues/10162) lxc_container: error starting containers with unprivileged user | bug, module, plugins | 3 | 2026-12-28 |
-| ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-28 |
-| ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
+| ★☆☆☆☆ | [#13725](https://github.com/ansible-collections/community.general/issues/13725) terraform: locales should be set to utf-8 or be based on env vars | feature, module, plugins | 3 | 2026-12-30 |
 | ★☆☆☆☆ | [#1806](https://github.com/ansible-collections/community.general/issues/1806) redhat_subscription module isn't idempotent? | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 25 | 2026-12-30 |
 | ★☆☆☆☆ | [#10009](https://github.com/ansible-collections/community.general/issues/10009) rpm_ostree_pkg: fails to set `needs_reboot` correctly | bug, module, has_pr | 25 | 2026-12-30 |
 
@@ -136,11 +136,11 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#80883](https://github.com/ansible/ansible/issues/80883) --ask-become-pass not working when fingerprint is enabled (not MFA) | bug, has_pr, P3, affects_2.14 | 8 | 2026-12-30 |
 | ★★☆☆☆ | [#88150](https://github.com/ansible/ansible/issues/88150) cron: cron_file tasks fail when the crontab command is not installed, although it is never run | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#87941](https://github.com/ansible/ansible/issues/87941) ansible-connection: persistent connection daemon closes its listening socket with a client request already queued, causing intermittent ECONNRESET | networking, bug, affects_2.20 | 3 | 2026-12-29 |
 | ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#84505](https://github.com/ansible/ansible/issues/84505) Update collection loader `__package__` and `__loader__` handling | bug, has_pr | 1 | 2026-12-28 |
-| ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-28 |
 | ★☆☆☆☆ | [#86122](https://github.com/ansible/ansible/issues/86122) [WARNING]: Module invocation had junk after the JSON data: | bug, has_pr, P3, affects_2.18 | 42 | 2026-12-30 |
 | ★☆☆☆☆ | [#16977](https://github.com/ansible/ansible/issues/16977) ansible_default_ipv6 fact uses link-local address | affects_2.1, module, bug, has_pr, P3, needs_verified | 11 | 2026-12-28 |
 | ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
@@ -195,26 +195,26 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#144333](https://github.com/kubernetes/kubernetes/issues/144333) retry.OnErrorWithContext / retry.RetryOnConflictWithContext | sig/api-machinery, help wanted, good first issue, needs-triage | 10 | 2026-11-30 |
+| ★★★☆☆ | [#55722](https://github.com/kubernetes/kubernetes/issues/55722) Use `cmp.Equal` instead of DeepEqual? | kind/cleanup, sig/api-machinery, help wanted, lifecycle/frozen | 8 | 2026-12-30 |
 | ★★★☆☆ | [#112733](https://github.com/kubernetes/kubernetes/issues/112733) Node lifecycle controller does not `markPodsNotReady` when the node `Ready` state changes from `false` to `unknown` | kind/bug, sig/node, help wanted, good first issue, triage/accepted | 38 | 2026-12-26 |
 | ★★★☆☆ | [#115823](https://github.com/kubernetes/kubernetes/issues/115823) Give an indication in container events for probe failure as to whether the failure was ignored due to FailureThreshold | priority/backlog, kind/documentation, kind/cleanup, sig/node, help wanted, good first issue, triage/accepted | 25 | 2026-12-20 |
 | ★★★☆☆ | [#118172](https://github.com/kubernetes/kubernetes/issues/118172) kubelet parameter(eviction-max-pod-grace-period ), not work as expected like officical comment. | kind/bug, priority/backlog, kind/documentation, sig/node, help wanted, priority/important-longterm, good first issue, triage/accepted | 48 | 2026-12-18 |
 | ★★★☆☆ | [#127264](https://github.com/kubernetes/kubernetes/issues/127264) kube api audit log to a file | kind/bug, kind/support, sig/api-machinery, help wanted, triage/accepted | 10 | 2026-12-04 |
 | ★★★☆☆ | [#144618](https://github.com/kubernetes/kubernetes/issues/144618) [Flaking Test] [sig-node] MirrorPod when recreating a static pod (volume failing to unmount): NFS mount does not return, static pod stays Pending | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-03 |
 | ★★★☆☆ | [#144622](https://github.com/kubernetes/kubernetes/issues/144622) [Flaking Test] [sig-node] [Feature:CriProxy] specs fail when they run right after "should handle streaming timeout" or "Cgroup Driver From CRI ... CRI is outdated" | sig/node, kind/flake, help wanted, priority/important-longterm, triage/accepted | 7 | 2026-12-02 |
-| ★★★☆☆ | [#114369](https://github.com/kubernetes/kubernetes/issues/114369) NetworkPolicy tests for blocking north/south traffic | priority/backlog, sig/network, help wanted, good first issue, triage/accepted, area/network-policy | 40 | 2026-12-02 |
 
 ### [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 0 | 2026-12-30 |
+| ★★★☆☆ | [#23075](https://github.com/langfuse/langfuse/issues/23075) bug: Enter that confirms an IME conversion saves the session view under the half-typed name | bug, feat-sessions | 0 | 2026-12-30 |
+| ★★☆☆☆ | [#23076](https://github.com/langfuse/langfuse/issues/23076) bug: model pricing tier condition values can't contain a space: the space disappears while typing | bug, feat-models | 1 | 2026-12-30 |
+| ★★☆☆☆ | [#23032](https://github.com/langfuse/langfuse/issues/23032) Trace deletion silently fails on ClickHouse servers in non-UTC timezones | bug, feat-tracing, feat-deletion | 1 | 2026-12-30 |
+| ★★☆☆☆ | [#22533](https://github.com/langfuse/langfuse/issues/22533) CSV Formula Injection Across Batch Exports, Audit Log Downloads, and Blob Storage CSV Exports | bug, security, feat-exports, feat-audit-logs, feat-blob-storage-export | 2 | 2026-12-30 |
+| ★★☆☆☆ | [#23009](https://github.com/langfuse/langfuse/issues/23009) bug: AI Gateway budgets and costs ignore Claude web search fees (searches recorded as $0) | bug, feat-llm-cost-tracking | 1 | 2026-12-30 |
+| ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 6 | 2026-12-30 |
+| ★★☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 3 | 2026-12-30 |
 | ★★☆☆☆ | [#20947](https://github.com/langfuse/langfuse/issues/20947) bug(sdk-js): ChatPromptClient.compile() renders placeholder messages as mustache, deleting {{...}} text or throwing | bug, feat-prompt-management, stale | 3 | 2026-12-30 |
-| ★★☆☆☆ | [#20822](https://github.com/langfuse/langfuse/issues/20822) bug(sdk-js): getLangchainPrompt() leaves non-ASCII variable names unconverted, so LangChain never fills them | bug, feat-prompt-management, integration-langchain, stale | 3 | 2026-12-30 |
-| ★★☆☆☆ | [#23056](https://github.com/langfuse/langfuse/issues/23056) bug(sdk-python): OpenAI streams that the application stops reading stay open until garbage collection, so the model keeps generating | bug, sdk-python, integration-openai, feat-llm-connections | 1 | 2026-12-30 |
-| ★★☆☆☆ | [#21124](https://github.com/langfuse/langfuse/issues/21124) bug: worker does not exit after SIGTERM: BackgroundMigrationManager restarts the aborted migration, and ioredis socket timers delay exit by ~30 s | bug, self-hosting, stale, infra | 1 | 2026-12-30 |
-| ★★☆☆☆ | [#23052](https://github.com/langfuse/langfuse/issues/23052) bug: Claude fast mode is priced at standard rates in Vercel AI SDK traces | bug, feat-llm-cost-tracking, integration-otel | 1 | 2026-12-29 |
-| ★☆☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, feature | 2 | 2026-12-30 |
-| ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 29 | 2026-12-29 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -253,14 +253,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 6 | 2026-12-11 |
+| ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 7 | 2026-12-30 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#9848](https://github.com/prometheus/prometheus/issues/9848) Prometheus Agent: consider never moving samples to checkpoint | help wanted, kind/enhancement, priority/Pmaybe, component/agent | 7 | 2026-12-30 |
 | ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 43 | 2026-12-29 |
 | ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 10 | 2026-12-28 |
 | ★★★☆☆ | [#14926](https://github.com/prometheus/prometheus/issues/14926) feat: Avoid decay of our micro-benchmarks; test them on CI | help wanted, priority/P2, component/tests, area/ci-cd | 9 | 2026-12-27 |
 | ★★★☆☆ | [#11964](https://github.com/prometheus/prometheus/issues/11964) Add support for ingesting openmetrics exemplars in promtool  | help wanted, component/tsdb | 3 | 2026-12-23 |
 | ★★★☆☆ | [#12240](https://github.com/prometheus/prometheus/issues/12240) `remote_read` should support exemplars | help wanted, kind/enhancement, component/remote storage | 3 | 2026-12-15 |
-| ★★★☆☆ | [#8511](https://github.com/prometheus/prometheus/issues/8511) Provide JSON Schemas for Config YAML | help wanted, component/config, priority/P3, component/documentation, kind/feature | 3 | 2026-12-10 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-30 09:58 UTC, took **95.5s**, **131** GitHub API calls, **4869/5000** rate limit remaining._
+_Last run: 2026-12-30 17:27 UTC, took **111.3s**, **133** GitHub API calls, **4867/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
