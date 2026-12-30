@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-30 17:29 UTC_
+_Last updated: 2026-12-30 22:53 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -125,25 +125,25 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 |---|---|---|---|---|
 | ★★☆☆☆ | [#13724](https://github.com/ansible-collections/community.general/issues/13724) Netcup Legacy API is deprecated | bug, module, plugins | 3 | 2026-12-30 |
 | ★★☆☆☆ | [#1815](https://github.com/ansible-collections/community.general/issues/1815) redhat_subscription module unregisters system if wrong credentials are used and force_register=true | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 9 | 2026-12-30 |
-| ★★☆☆☆ | [#5891](https://github.com/ansible-collections/community.general/issues/5891) ipa_host module fails when ensuring a host is present (if it is already present) | bug, module, has_pr, plugins, identity | 5 | 2026-12-30 |
-| ★★☆☆☆ | [#10135](https://github.com/ansible-collections/community.general/issues/10135) timezone  falls back to non-systemd logic on Fedora when timedatectl is present but fails | bug, module, has_pr, plugins | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#10162](https://github.com/ansible-collections/community.general/issues/10162) lxc_container: error starting containers with unprivileged user | bug, module, plugins | 3 | 2026-12-28 |
+| ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-28 |
+| ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
+| ★☆☆☆☆ | [#4184](https://github.com/ansible-collections/community.general/issues/4184) apt_rpm not install from url | feature, module, needs_info, plugins, os, packaging | 9 | 2026-12-30 |
 | ★☆☆☆☆ | [#13725](https://github.com/ansible-collections/community.general/issues/13725) terraform: locales should be set to utf-8 or be based on env vars | feature, module, plugins | 3 | 2026-12-30 |
 | ★☆☆☆☆ | [#1806](https://github.com/ansible-collections/community.general/issues/1806) redhat_subscription module isn't idempotent? | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 25 | 2026-12-30 |
-| ★☆☆☆☆ | [#10009](https://github.com/ansible-collections/community.general/issues/10009) rpm_ostree_pkg: fails to set `needs_reboot` correctly | bug, module, has_pr | 25 | 2026-12-30 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#85866](https://github.com/ansible/ansible/issues/85866) ansible.builtin.hostname sets FQDN as runtime hostname instead of short hostname until reboot | module, bug, has_pr, needs_verified, affects_2.18 | 3 | 2026-12-30 |
+| ★★☆☆☆ | [#88156](https://github.com/ansible/ansible/issues/88156) ansible.builtin.user module warns when expected SSH key file exists | module, needs_triage, bug | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#80883](https://github.com/ansible/ansible/issues/80883) --ask-become-pass not working when fingerprint is enabled (not MFA) | bug, has_pr, P3, affects_2.14 | 8 | 2026-12-30 |
 | ★★☆☆☆ | [#88150](https://github.com/ansible/ansible/issues/88150) cron: cron_file tasks fail when the crontab command is not installed, although it is never run | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#87941](https://github.com/ansible/ansible/issues/87941) ansible-connection: persistent connection daemon closes its listening socket with a client request already queued, causing intermittent ECONNRESET | networking, bug, affects_2.20 | 3 | 2026-12-29 |
 | ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-29 |
-| ★★☆☆☆ | [#84505](https://github.com/ansible/ansible/issues/84505) Update collection loader `__package__` and `__loader__` handling | bug, has_pr | 1 | 2026-12-28 |
 | ★☆☆☆☆ | [#86122](https://github.com/ansible/ansible/issues/86122) [WARNING]: Module invocation had junk after the JSON data: | bug, has_pr, P3, affects_2.18 | 42 | 2026-12-30 |
 | ★☆☆☆☆ | [#16977](https://github.com/ansible/ansible/issues/16977) ansible_default_ipv6 fact uses link-local address | affects_2.1, module, bug, has_pr, P3, needs_verified | 11 | 2026-12-28 |
-| ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#23129](https://github.com/langfuse/langfuse/issues/23129) bug(normalized-io): numeric tool_call_id and tool call id values are dropped to null | bug, integration-openai, feat-tracing | 0 | 2026-12-30 |
 | ★★★☆☆ | [#23075](https://github.com/langfuse/langfuse/issues/23075) bug: Enter that confirms an IME conversion saves the session view under the half-typed name | bug, feat-sessions | 0 | 2026-12-30 |
+| ★★☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 4 | 2026-12-30 |
 | ★★☆☆☆ | [#23076](https://github.com/langfuse/langfuse/issues/23076) bug: model pricing tier condition values can't contain a space: the space disappears while typing | bug, feat-models | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#23032](https://github.com/langfuse/langfuse/issues/23032) Trace deletion silently fails on ClickHouse servers in non-UTC timezones | bug, feat-tracing, feat-deletion | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#22533](https://github.com/langfuse/langfuse/issues/22533) CSV Formula Injection Across Batch Exports, Audit Log Downloads, and Blob Storage CSV Exports | bug, security, feat-exports, feat-audit-logs, feat-blob-storage-export | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#23009](https://github.com/langfuse/langfuse/issues/23009) bug: AI Gateway budgets and costs ignore Claude web search fees (searches recorded as $0) | bug, feat-llm-cost-tracking | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#19450](https://github.com/langfuse/langfuse/issues/19450) bug(sdk-js): base64ToBytes decodes media data URIs ~300x slower than Buffer, blocking the event loop | bug, feat-multimodal-media, feat-otel, stale | 6 | 2026-12-30 |
-| ★★☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 3 | 2026-12-30 |
-| ★★☆☆☆ | [#20947](https://github.com/langfuse/langfuse/issues/20947) bug(sdk-js): ChatPromptClient.compile() renders placeholder messages as mustache, deleting {{...}} text or throwing | bug, feat-prompt-management, stale | 3 | 2026-12-30 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -227,12 +227,12 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3878](https://github.com/observIQ/bindplane-otel-collector/issues/3878) Mirror from DBDOT: fix: Support ppc64, ppc64le and arm in the support bundle script (BP-2380) (#225) | dbdot-mirror-issue | 0 | 2026-12-30 |
+| ★★☆☆☆ | [#3877](https://github.com/observIQ/bindplane-otel-collector/issues/3877) Mirror from DBDOT: feat: Add linux/s390x builds, packages and container images (BP-2380) (#224) | dbdot-mirror-issue | 0 | 2026-12-30 |
 | ★★☆☆☆ | [#3861](https://github.com/observIQ/bindplane-otel-collector/issues/3861) Mirror from DBDOT: docs(updater): Correct the privileges the updater needs on Linux (#191) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3860](https://github.com/observIQ/bindplane-otel-collector/issues/3860) Mirror from DBDOT: fix(package): Never stop restarting the collector service (#190) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
-| ★★☆☆☆ | [#3711](https://github.com/observIQ/bindplane-otel-collector/issues/3711) bindplane-agent_v2 source: self-metrics fail to export to Google Cloud with duplicate server_port / url_scheme labels | — | 0 | 2026-10-21 |
-| ★★☆☆☆ | [#3674](https://github.com/observIQ/bindplane-otel-collector/issues/3674) RPM package fails to install with --prefix: package is not relocatable | — | 0 | 2026-10-01 |
 | ★☆☆☆☆ | [#3857](https://github.com/observIQ/bindplane-otel-collector/issues/3857) Mirror from DBDOT: chore(release): generate SBOMs for the full build (#187) | dbdot-mirror-issue | 1 | 2026-12-18 |
 | ★☆☆☆☆ | [#3781](https://github.com/observIQ/bindplane-otel-collector/issues/3781) Cannot find referenced version 1.74.1 | — | 1 | 2026-11-30 |
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-30 17:27 UTC, took **111.3s**, **133** GitHub API calls, **4867/5000** rate limit remaining._
+_Last run: 2026-12-30 22:52 UTC, took **94.6s**, **133** GitHub API calls, **4867/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
