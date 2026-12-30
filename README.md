@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-30 02:52 UTC_
+_Last updated: 2026-12-30 09:59 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#5891](https://github.com/ansible-collections/community.general/issues/5891) ipa_host module fails when ensuring a host is present (if it is already present) | bug, module, plugins, identity | 5 | 2026-12-30 |
+| ★★☆☆☆ | [#1815](https://github.com/ansible-collections/community.general/issues/1815) redhat_subscription module unregisters system if wrong credentials are used and force_register=true | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 9 | 2026-12-30 |
+| ★★☆☆☆ | [#5891](https://github.com/ansible-collections/community.general/issues/5891) ipa_host module fails when ensuring a host is present (if it is already present) | bug, module, has_pr, plugins, identity | 5 | 2026-12-30 |
 | ★★☆☆☆ | [#10135](https://github.com/ansible-collections/community.general/issues/10135) timezone  falls back to non-systemd logic on Fedora when timedatectl is present but fails | bug, module, has_pr, plugins | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#10162](https://github.com/ansible-collections/community.general/issues/10162) lxc_container: error starting containers with unprivileged user | bug, module, plugins | 3 | 2026-12-28 |
 | ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-28 |
 | ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
+| ★☆☆☆☆ | [#1806](https://github.com/ansible-collections/community.general/issues/1806) redhat_subscription module isn't idempotent? | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 25 | 2026-12-30 |
 | ★☆☆☆☆ | [#10009](https://github.com/ansible-collections/community.general/issues/10009) rpm_ostree_pkg: fails to set `needs_reboot` correctly | bug, module, has_pr | 25 | 2026-12-30 |
-| ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 9 | 2026-12-26 |
-| ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 5 | 2026-12-26 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -207,12 +207,12 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#23056](https://github.com/langfuse/langfuse/issues/23056) bug(sdk-python): OpenAI streams that the application stops reading stay open until garbage collection, so the model keeps generating | bug, sdk-python, integration-openai, feat-llm-connections | 0 | 2026-12-29 |
-| ★★☆☆☆ | [#20822](https://github.com/langfuse/langfuse/issues/20822) bug(sdk-js): getLangchainPrompt() leaves non-ASCII variable names unconverted, so LangChain never fills them | bug, feat-prompt-management, integration-langchain, stale | 2 | 2026-12-30 |
-| ★★☆☆☆ | [#20947](https://github.com/langfuse/langfuse/issues/20947) bug(sdk-js): ChatPromptClient.compile() renders placeholder messages as mustache, deleting {{...}} text or throwing | bug, feat-prompt-management, stale | 2 | 2026-12-30 |
+| ★★★☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 0 | 2026-12-30 |
+| ★★☆☆☆ | [#20947](https://github.com/langfuse/langfuse/issues/20947) bug(sdk-js): ChatPromptClient.compile() renders placeholder messages as mustache, deleting {{...}} text or throwing | bug, feat-prompt-management, stale | 3 | 2026-12-30 |
+| ★★☆☆☆ | [#20822](https://github.com/langfuse/langfuse/issues/20822) bug(sdk-js): getLangchainPrompt() leaves non-ASCII variable names unconverted, so LangChain never fills them | bug, feat-prompt-management, integration-langchain, stale | 3 | 2026-12-30 |
+| ★★☆☆☆ | [#23056](https://github.com/langfuse/langfuse/issues/23056) bug(sdk-python): OpenAI streams that the application stops reading stay open until garbage collection, so the model keeps generating | bug, sdk-python, integration-openai, feat-llm-connections | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#21124](https://github.com/langfuse/langfuse/issues/21124) bug: worker does not exit after SIGTERM: BackgroundMigrationManager restarts the aborted migration, and ioredis socket timers delay exit by ~30 s | bug, self-hosting, stale, infra | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#23052](https://github.com/langfuse/langfuse/issues/23052) bug: Claude fast mode is priced at standard rates in Vercel AI SDK traces | bug, feat-llm-cost-tracking, integration-otel | 1 | 2026-12-29 |
-| ★★☆☆☆ | [#18588](https://github.com/langfuse/langfuse/issues/18588) bug: OTel modality token breakdowns inflate usage totals | bug, 🐞❔ unconfirmed bug, feat-llm-cost-tracking, integration-otel, feat-otel | 4 | 2026-12-29 |
 | ★☆☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, feature | 2 | 2026-12-30 |
 | ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 29 | 2026-12-29 |
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-30 02:50 UTC, took **98.4s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-30 09:58 UTC, took **95.5s**, **131** GitHub API calls, **4869/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
