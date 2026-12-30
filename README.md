@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-29 22:25 UTC_
+_Last updated: 2026-12-30 02:52 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -123,14 +123,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#5891](https://github.com/ansible-collections/community.general/issues/5891) ipa_host module fails when ensuring a host is present (if it is already present) | bug, module, plugins, identity | 5 | 2026-12-30 |
+| ★★☆☆☆ | [#10135](https://github.com/ansible-collections/community.general/issues/10135) timezone  falls back to non-systemd logic on Fedora when timedatectl is present but fails | bug, module, has_pr, plugins | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#10162](https://github.com/ansible-collections/community.general/issues/10162) lxc_container: error starting containers with unprivileged user | bug, module, plugins | 3 | 2026-12-28 |
 | ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-28 |
 | ★★☆☆☆ | [#10811](https://github.com/ansible-collections/community.general/issues/10811) Speed up slow tests | bug, module, callback, has_pr, plugins | 7 | 2026-12-27 |
-| ★★☆☆☆ | [#10161](https://github.com/ansible-collections/community.general/issues/10161) Btrfs subvolume information comes up empty | bug, module, has_pr, plugins | 7 | 2026-12-26 |
-| ★★☆☆☆ | [#10736](https://github.com/ansible-collections/community.general/issues/10736) gem: uninstall erronously fails on Ubuntu/Debian due to multi-path GEM paths | bug, module, plugins | 5 | 2026-12-26 |
+| ★☆☆☆☆ | [#10009](https://github.com/ansible-collections/community.general/issues/10009) rpm_ostree_pkg: fails to set `needs_reboot` correctly | bug, module, has_pr | 25 | 2026-12-30 |
 | ★☆☆☆☆ | [#13347](https://github.com/ansible-collections/community.general/issues/13347) Set a User-Agent for XenAPI requests from xenserver modules | feature, needs_info, needs_template | 9 | 2026-12-26 |
 | ★☆☆☆☆ | [#9384](https://github.com/ansible-collections/community.general/issues/9384) pagerduty_alert: make default value of 'desc' compliant with guidelines | module, plugins, docs | 5 | 2026-12-26 |
-| ★☆☆☆☆ | [#4053](https://github.com/ansible-collections/community.general/issues/4053) counter_enabled doesn't properly count tasks from import/include_tasks | bug, callback, has_pr, plugins | 12 | 2026-12-25 |
 
 ### [ansible/ansible](https://github.com/ansible/ansible)
 
@@ -141,9 +141,9 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#84505](https://github.com/ansible/ansible/issues/84505) Update collection loader `__package__` and `__loader__` handling | bug, has_pr | 1 | 2026-12-28 |
 | ★★☆☆☆ | [#88045](https://github.com/ansible/ansible/issues/88045) Registering "ansible" as a secret breaks all output | bug, has_pr, affects_2.22 | 1 | 2026-12-28 |
+| ★☆☆☆☆ | [#86122](https://github.com/ansible/ansible/issues/86122) [WARNING]: Module invocation had junk after the JSON data: | bug, has_pr, P3, affects_2.18 | 42 | 2026-12-30 |
 | ★☆☆☆☆ | [#16977](https://github.com/ansible/ansible/issues/16977) ansible_default_ipv6 fact uses link-local address | affects_2.1, module, bug, has_pr, P3, needs_verified | 11 | 2026-12-28 |
 | ★☆☆☆☆ | [#82984](https://github.com/ansible/ansible/issues/82984) Variable `services` set by ansible.builtin.service_facts | has_pr, docs, affects_2.16 | 2 | 2026-12-28 |
-| ★☆☆☆☆ | [#88136](https://github.com/ansible/ansible/issues/88136) ansible-galaxy: let a collection URL carry a SHA-256 checksum | needs_triage, feature | 1 | 2026-12-28 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-29 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-30 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -208,12 +208,12 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★☆☆ | [#23056](https://github.com/langfuse/langfuse/issues/23056) bug(sdk-python): OpenAI streams that the application stops reading stay open until garbage collection, so the model keeps generating | bug, sdk-python, integration-openai, feat-llm-connections | 0 | 2026-12-29 |
-| ★★☆☆☆ | [#23015](https://github.com/langfuse/langfuse/issues/23015) bug: v4 events observation planner joins scores_agg on observation_id without trace_id | bug, performance, feat-scores | 2 | 2026-12-29 |
+| ★★☆☆☆ | [#20822](https://github.com/langfuse/langfuse/issues/20822) bug(sdk-js): getLangchainPrompt() leaves non-ASCII variable names unconverted, so LangChain never fills them | bug, feat-prompt-management, integration-langchain, stale | 2 | 2026-12-30 |
+| ★★☆☆☆ | [#20947](https://github.com/langfuse/langfuse/issues/20947) bug(sdk-js): ChatPromptClient.compile() renders placeholder messages as mustache, deleting {{...}} text or throwing | bug, feat-prompt-management, stale | 2 | 2026-12-30 |
+| ★★☆☆☆ | [#21124](https://github.com/langfuse/langfuse/issues/21124) bug: worker does not exit after SIGTERM: BackgroundMigrationManager restarts the aborted migration, and ioredis socket timers delay exit by ~30 s | bug, self-hosting, stale, infra | 1 | 2026-12-30 |
 | ★★☆☆☆ | [#23052](https://github.com/langfuse/langfuse/issues/23052) bug: Claude fast mode is priced at standard rates in Vercel AI SDK traces | bug, feat-llm-cost-tracking, integration-otel | 1 | 2026-12-29 |
 | ★★☆☆☆ | [#18588](https://github.com/langfuse/langfuse/issues/18588) bug: OTel modality token breakdowns inflate usage totals | bug, 🐞❔ unconfirmed bug, feat-llm-cost-tracking, integration-otel, feat-otel | 4 | 2026-12-29 |
-| ★★☆☆☆ | [#22838](https://github.com/langfuse/langfuse/issues/22838) bug(blob-export): empty Parquet events exports type latency and time_to_first_token as INT64 instead of DOUBLE | bug, integrations, feat-blob-storage-export | 1 | 2026-12-29 |
-| ★★☆☆☆ | [#20018](https://github.com/langfuse/langfuse/issues/20018) bug: Langfuse-originated generations drop the cost a gateway reports | bug, feat-llm-cost-tracking, feat-llm-connections, stale | 3 | 2026-12-29 |
-| ★★☆☆☆ | [#23022](https://github.com/langfuse/langfuse/issues/23022) bug: PagerDuty incident is not resolved when an alert recovers through NO_DATA ("Silence NO DATA") | bug, feat-alerting | 4 | 2026-12-29 |
+| ★☆☆☆☆ | [#21108](https://github.com/langfuse/langfuse/issues/21108) Proposal: agent-security eval preset backed by an independently replayable verifier-divergence benchmark | feat-evals, feature | 2 | 2026-12-30 |
 | ★☆☆☆☆ | [#16077](https://github.com/langfuse/langfuse/issues/16077) bug: v4 unified Tracing table cannot display trace total cost — root SPAN rows show $0.00 | bug, tables, feat-llm-cost-tracking, feat-tracing | 29 | 2026-12-29 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-29 22:23 UTC, took **97.8s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
+_Last run: 2026-12-30 02:50 UTC, took **98.4s**, **130** GitHub API calls, **4870/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
