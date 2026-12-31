@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-31 10:43 UTC_
+_Last updated: 2026-12-31 18:14 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -123,11 +123,11 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#11040](https://github.com/ansible-collections/community.general/issues/11040) consul: import error for 'Consul.Agent' | bug, module, has_pr, plugins | 6 | 2026-12-31 |
 | ★★☆☆☆ | [#4851](https://github.com/ansible-collections/community.general/issues/4851) Unable to access lxd instances defined in a dynamic inventory | bug, needs_info, inventory, plugins | 10 | 2026-12-31 |
 | ★★☆☆☆ | [#4523](https://github.com/ansible-collections/community.general/issues/4523) When importing an amazon correto certificate with java_cert, the response is lost. The following patch will fix it. | bug, module, needs_info, plugins, system | 8 | 2026-12-31 |
 | ★★☆☆☆ | [#13724](https://github.com/ansible-collections/community.general/issues/13724) Netcup Legacy API is deprecated | bug, module, plugins | 3 | 2026-12-30 |
 | ★★☆☆☆ | [#1815](https://github.com/ansible-collections/community.general/issues/1815) redhat_subscription module unregisters system if wrong credentials are used and force_register=true | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 9 | 2026-12-30 |
-| ★★☆☆☆ | [#10162](https://github.com/ansible-collections/community.general/issues/10162) lxc_container: error starting containers with unprivileged user | bug, module, plugins | 3 | 2026-12-28 |
 | ★☆☆☆☆ | [#4184](https://github.com/ansible-collections/community.general/issues/4184) apt_rpm not install from url | feature, module, needs_info, plugins, os, packaging | 9 | 2026-12-30 |
 | ★☆☆☆☆ | [#13725](https://github.com/ansible-collections/community.general/issues/13725) terraform: locales should be set to utf-8 or be based on env vars | feature, module, plugins | 3 | 2026-12-30 |
 | ★☆☆☆☆ | [#1806](https://github.com/ansible-collections/community.general/issues/1806) redhat_subscription module isn't idempotent? | bug, module, needs_info, needs_triage, plugins, python3, os, packaging, redhat_subscription | 25 | 2026-12-30 |
@@ -136,13 +136,13 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#83829](https://github.com/ansible/ansible/issues/83829) If `ANSIBLE_VAULT_PASSWORD_FILE=""` it treats the current directory as the vault password file and tries to execute it | bug, has_pr, affects_2.17 | 8 | 2026-12-31 |
+| ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-31 |
 | ★★☆☆☆ | [#87814](https://github.com/ansible/ansible/issues/87814) password_hash: given salt is not used as-is when libxcrypt is available, so hashes change from 2.20 and between controllers | bug, has_pr, affects_2.21 | 4 | 2026-12-31 |
 | ★★☆☆☆ | [#88156](https://github.com/ansible/ansible/issues/88156) ansible.builtin.user module warns when expected SSH key file exists | module, needs_triage, bug | 2 | 2026-12-31 |
 | ★★☆☆☆ | [#80197](https://github.com/ansible/ansible/issues/80197) Fact "ansible_virtualization_type" incorrect on Microsoft laptops | bug, P3, affects_2.14 | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#85866](https://github.com/ansible/ansible/issues/85866) ansible.builtin.hostname sets FQDN as runtime hostname instead of short hostname until reboot | module, bug, has_pr, needs_verified, affects_2.18 | 3 | 2026-12-30 |
 | ★★☆☆☆ | [#80883](https://github.com/ansible/ansible/issues/80883) --ask-become-pass not working when fingerprint is enabled (not MFA) | bug, has_pr, P3, affects_2.14 | 8 | 2026-12-30 |
-| ★★☆☆☆ | [#88150](https://github.com/ansible/ansible/issues/88150) cron: cron_file tasks fail when the crontab command is not installed, although it is never run | module, needs_triage, bug, has_pr, affects_2.22 | 1 | 2026-12-29 |
-| ★★☆☆☆ | [#87941](https://github.com/ansible/ansible/issues/87941) ansible-connection: persistent connection daemon closes its listening socket with a client request already queued, causing intermittent ECONNRESET | networking, bug, affects_2.20 | 3 | 2026-12-29 |
 | ★☆☆☆☆ | [#86122](https://github.com/ansible/ansible/issues/86122) [WARNING]: Module invocation had junk after the JSON data: | bug, has_pr, P3, affects_2.18 | 42 | 2026-12-30 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -207,14 +207,14 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★★☆☆ | [#23162](https://github.com/langfuse/langfuse/issues/23162) bug(normalized-io): AI SDK v4 file/image parts lose the media type they declare as mimeType | bug, feat-multimodal-media | 0 | 2026-12-31 |
+| ★★★☆☆ | [#23160](https://github.com/langfuse/langfuse/issues/23160) bug(worker): trace dispatch read byte estimate omits the tool columns it loads | bug, feat-tracing | 0 | 2026-12-31 |
 | ★★★☆☆ | [#23143](https://github.com/langfuse/langfuse/issues/23143) bug: transcript thread matching splits conversations with mixed tool_result messages | bug, feat-sessions, feat-tracing | 0 | 2026-12-31 |
-| ★★★☆☆ | [#23140](https://github.com/langfuse/langfuse/issues/23140) bug(normalized-io): reasoning blocks no dialect claims drop signature and encrypted_content | bug, feat-tracing | 0 | 2026-12-31 |
+| ★★☆☆☆ | [#22044](https://github.com/langfuse/langfuse/issues/22044) bug: v4.98.0 Docker images were never published (release image builds failed) | bug, 🐞❔ unconfirmed bug, self-hosting, infra, CI | 1 | 2026-12-31 |
+| ★★☆☆☆ | [#21918](https://github.com/langfuse/langfuse/issues/21918) bug: [Claude Code plugin] Stop hook hangs for minutes when Langfuse is unreachable | bug, sdk-python, feat-multimodal-media, feat-tracing | 1 | 2026-12-31 |
+| ★★☆☆☆ | [#23149](https://github.com/langfuse/langfuse/issues/23149) Dataset items pre-filled from trace output lack a "reviewed" state, causing silent eval failures | feat-datasets, feat-evals, improvement | 0 | 2026-12-31 |
 | ★★☆☆☆ | [#22701](https://github.com/langfuse/langfuse/issues/22701) bug: Partial trace update un-publishes and un-bookmarks the trace | bug, feat-ingestion | 1 | 2026-12-31 |
-| ★★☆☆☆ | [#21199](https://github.com/langfuse/langfuse/issues/21199) bug: OTLP ingestion bills `gen_ai.usage.reasoning_tokens` on top of `output`, double-charging OpenAI reasoning tokens | bug, feat-llm-cost-tracking, integration-otel, feat-otel, billing | 5 | 2026-12-31 |
-| ★★☆☆☆ | [#22099](https://github.com/langfuse/langfuse/issues/22099) bug(sdk-python): cost_details and usage_details are dropped on span, tool, agent and other non-generation observations | bug, sdk-python, feat-llm-cost-tracking, feat-otel | 2 | 2026-12-31 |
-| ★★☆☆☆ | [#18731](https://github.com/langfuse/langfuse/issues/18731) bug: stacked "Cost By Type" widget is 2x too high because Cost Type includes the "total" key | bug, 🐞❔ unconfirmed bug, feat-dashboard, feat-llm-cost-tracking, feat-metrics, dergeraet | 2 | 2026-12-31 |
-| ★★☆☆☆ | [#22481](https://github.com/langfuse/langfuse/issues/22481) docs: cost_details with custom keys gets no total cost, and cost works on non-generation observations | bug, feat-llm-cost-tracking, documentation, feat-otel | 1 | 2026-12-31 |
-| ★☆☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 12 | 2026-12-31 |
+| ★☆☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 18 | 2026-12-31 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -255,12 +255,12 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 |---|---|---|---|---|
 | ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 7 | 2026-12-30 |
 | ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#8787](https://github.com/prometheus/prometheus/issues/8787) RW2 reliable stateless exemplars (M2): group together samples and exemplars in a single TimeSeries proto | help wanted, component/remote storage | 10 | 2026-12-31 |
 | ★★★☆☆ | [#9848](https://github.com/prometheus/prometheus/issues/9848) Prometheus Agent: consider never moving samples to checkpoint | help wanted, kind/enhancement, priority/Pmaybe, component/agent | 7 | 2026-12-30 |
 | ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 43 | 2026-12-29 |
 | ★★★☆☆ | [#7370](https://github.com/prometheus/prometheus/issues/7370) promtool: Allow inexact matches in exp_alerts | help wanted, kind/enhancement, priority/Pmaybe, component/promtool | 10 | 2026-12-28 |
 | ★★★☆☆ | [#14926](https://github.com/prometheus/prometheus/issues/14926) feat: Avoid decay of our micro-benchmarks; test them on CI | help wanted, priority/P2, component/tests, area/ci-cd | 9 | 2026-12-27 |
 | ★★★☆☆ | [#11964](https://github.com/prometheus/prometheus/issues/11964) Add support for ingesting openmetrics exemplars in promtool  | help wanted, component/tsdb | 3 | 2026-12-23 |
-| ★★★☆☆ | [#12240](https://github.com/prometheus/prometheus/issues/12240) `remote_read` should support exemplars | help wanted, kind/enhancement, component/remote storage | 3 | 2026-12-15 |
 
 ### [splunk/ansible-role-for-splunk](https://github.com/splunk/ansible-role-for-splunk)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-31 10:42 UTC, took **95.5s**, **133** GitHub API calls, **4867/5000** rate limit remaining._
+_Last run: 2026-12-31 18:13 UTC, took **102.2s**, **133** GitHub API calls, **4867/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
