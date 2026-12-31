@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-31 18:14 UTC_
+_Last updated: 2026-12-31 23:38 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -214,7 +214,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | ★★☆☆☆ | [#21918](https://github.com/langfuse/langfuse/issues/21918) bug: [Claude Code plugin] Stop hook hangs for minutes when Langfuse is unreachable | bug, sdk-python, feat-multimodal-media, feat-tracing | 1 | 2026-12-31 |
 | ★★☆☆☆ | [#23149](https://github.com/langfuse/langfuse/issues/23149) Dataset items pre-filled from trace output lack a "reviewed" state, causing silent eval failures | feat-datasets, feat-evals, improvement | 0 | 2026-12-31 |
 | ★★☆☆☆ | [#22701](https://github.com/langfuse/langfuse/issues/22701) bug: Partial trace update un-publishes and un-bookmarks the trace | bug, feat-ingestion | 1 | 2026-12-31 |
-| ★☆☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 18 | 2026-12-31 |
+| ★☆☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 19 | 2026-12-31 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -254,7 +254,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
 | ★★★★☆ | [#18805](https://github.com/prometheus/prometheus/issues/18805) Query functions are missing return values/no consistent docu style | help wanted, component/documentation, good first issue | 7 | 2026-12-30 |
-| ★★★★☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 0 | 2024-02-13 |
+| ★★★☆☆ | [#1220](https://github.com/prometheus/prometheus/issues/1220) Preview alerts in expression browser | help wanted, kind/enhancement, component/ui, priority/P3 | 1 | 2026-12-31 |
 | ★★★☆☆ | [#8787](https://github.com/prometheus/prometheus/issues/8787) RW2 reliable stateless exemplars (M2): group together samples and exemplars in a single TimeSeries proto | help wanted, component/remote storage | 10 | 2026-12-31 |
 | ★★★☆☆ | [#9848](https://github.com/prometheus/prometheus/issues/9848) Prometheus Agent: consider never moving samples to checkpoint | help wanted, kind/enhancement, priority/Pmaybe, component/agent | 7 | 2026-12-30 |
 | ★★★☆☆ | [#11505](https://github.com/prometheus/prometheus/issues/11505) remote write: When ingesting, check that labels are indeed sorted lexicographically | help wanted, kind/bug, priority/P2, component/remote storage, good first issue | 43 | 2026-12-29 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-31 18:13 UTC, took **102.2s**, **133** GitHub API calls, **4867/5000** rate limit remaining._
+_Last run: 2026-12-31 23:36 UTC, took **95.4s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
