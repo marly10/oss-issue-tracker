@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2026-12-31 23:38 UTC_
+_Last updated: 2027-01-01 04:01 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -175,7 +175,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2026-12-31 |
+| ★★☆☆☆ | [#414](https://github.com/grafana/google-bigquery-datasource/issues/414) Dependency Dashboard | — | 0 | 2027-01-01 |
 | ★★☆☆☆ | [#639](https://github.com/grafana/google-bigquery-datasource/issues/639) Update plugin-ci-workflows to ci-cd-workflows/v13.0.1 | — | 0 | 2026-12-08 |
 | ★★☆☆☆ | [#575](https://github.com/grafana/google-bigquery-datasource/issues/575) [bigquery] Re-enable e2e health check test on cloud | — | 0 | 2026-10-02 |
 | ★★☆☆☆ | [#552](https://github.com/grafana/google-bigquery-datasource/issues/552) Incorrect interpolation of single quote for multi-value variable | — | 0 | 2026-08-04 |
@@ -227,9 +227,9 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2027-01-01 |
 | ★★☆☆☆ | [#3861](https://github.com/observIQ/bindplane-otel-collector/issues/3861) Mirror from DBDOT: docs(updater): Correct the privileges the updater needs on Linux (#191) | dbdot-mirror-issue | 0 | 2026-12-18 |
 | ★★☆☆☆ | [#3860](https://github.com/observIQ/bindplane-otel-collector/issues/3860) Mirror from DBDOT: fix(package): Never stop restarting the collector service (#190) | dbdot-mirror-issue | 0 | 2026-12-18 |
-| ★★☆☆☆ | [#3786](https://github.com/observIQ/bindplane-otel-collector/issues/3786) Mirror from DBDOT: fix(ci): pass VERSION explicitly to release-test binary builds (#118) | dbdot-mirror-issue | 0 | 2026-12-17 |
 | ★★☆☆☆ | [#3785](https://github.com/observIQ/bindplane-otel-collector/issues/3785) Mirror from DBDOT: refactor(updater): stamp collector identity via linker flags (#116) | dbdot-mirror-issue | 0 | 2026-11-30 |
 | ★★☆☆☆ | [#3711](https://github.com/observIQ/bindplane-otel-collector/issues/3711) bindplane-agent_v2 source: self-metrics fail to export to Google Cloud with duplicate server_port / url_scheme labels | — | 0 | 2026-10-21 |
 | ★★☆☆☆ | [#3674](https://github.com/observIQ/bindplane-otel-collector/issues/3674) RPM package fails to install with --prefix: package is not relocatable | — | 0 | 2026-10-01 |
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2026-12-31 23:36 UTC, took **95.4s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
+_Last run: 2027-01-01 03:59 UTC, took **102.1s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
