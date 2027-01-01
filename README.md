@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2027-01-01 12:19 UTC_
+_Last updated: 2027-01-01 19:58 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -143,7 +143,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 | ★★☆☆☆ | [#88156](https://github.com/ansible/ansible/issues/88156) ansible.builtin.user module warns when expected SSH key file exists | module, needs_triage, bug | 2 | 2026-12-31 |
 | ★★☆☆☆ | [#80197](https://github.com/ansible/ansible/issues/80197) Fact "ansible_virtualization_type" incorrect on Microsoft laptops | bug, P3, affects_2.14 | 2 | 2026-12-30 |
 | ★★☆☆☆ | [#85866](https://github.com/ansible/ansible/issues/85866) ansible.builtin.hostname sets FQDN as runtime hostname instead of short hostname until reboot | module, bug, has_pr, needs_verified, affects_2.18 | 3 | 2026-12-30 |
-| ★★☆☆☆ | [#80883](https://github.com/ansible/ansible/issues/80883) --ask-become-pass not working when fingerprint is enabled (not MFA) | bug, has_pr, P3, affects_2.14 | 8 | 2026-12-30 |
+| ★☆☆☆☆ | [#88167](https://github.com/ansible/ansible/issues/88167) setup: no fact distinguishes mips from mipsel (ansible_userspace_architecture is not set on MIPS) | module, needs_triage, feature | 1 | 2027-01-01 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
 
@@ -207,13 +207,13 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
-| ★★★☆☆ | [#23162](https://github.com/langfuse/langfuse/issues/23162) bug(normalized-io): AI SDK v4 file/image parts lose the media type they declare as mimeType | bug, feat-multimodal-media | 0 | 2026-12-31 |
-| ★★★☆☆ | [#23160](https://github.com/langfuse/langfuse/issues/23160) bug(worker): trace dispatch read byte estimate omits the tool columns it loads | bug, feat-tracing | 0 | 2026-12-31 |
+| ★★★☆☆ | [#23186](https://github.com/langfuse/langfuse/issues/23186) bug: categorical score categories "0" and "null" render as "no match" in score analytics distribution charts | bug, feat-scores | 0 | 2027-01-01 |
+| ★★★☆☆ | [#23185](https://github.com/langfuse/langfuse/issues/23185) bug: preserve free-form OpenAI custom tool input in normalized I/O | bug, integration-openai, feat-tracing | 0 | 2027-01-01 |
+| ★★★☆☆ | [#23179](https://github.com/langfuse/langfuse/issues/23179) bug: evaluator pauses with "model not found" when Bedrock account setup is incomplete | bug, feat-evals | 0 | 2027-01-01 |
+| ★★☆☆☆ | [#23184](https://github.com/langfuse/langfuse/issues/23184) bug: getOptimalInterval picks an above-max bucket count over an in-range one | bug, feat-scores | 1 | 2027-01-01 |
+| ★★☆☆☆ | [#19350](https://github.com/langfuse/langfuse/issues/19350) bug: <short description> | bug, 🐞❔ unconfirmed bug, self-hosting, stale | 2 | 2027-01-01 |
 | ★★☆☆☆ | [#18978](https://github.com/langfuse/langfuse/issues/18978) bug: anthropic SDK >=1.14 OTel spans exported by default, duplicating LangChain Claude generations | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain, feat-otel, stale | 6 | 2027-01-01 |
 | ★★☆☆☆ | [#21918](https://github.com/langfuse/langfuse/issues/21918) bug: [Claude Code plugin] Stop hook hangs for minutes when Langfuse is unreachable | bug, sdk-python, feat-multimodal-media, feat-tracing | 2 | 2027-01-01 |
-| ★★☆☆☆ | [#22044](https://github.com/langfuse/langfuse/issues/22044) bug: v4.98.0 Docker images were never published (release image builds failed) | bug, 🐞❔ unconfirmed bug, self-hosting, infra, CI | 1 | 2026-12-31 |
-| ★★☆☆☆ | [#23149](https://github.com/langfuse/langfuse/issues/23149) Dataset items pre-filled from trace output lack a "reviewed" state, causing silent eval failures | feat-datasets, feat-evals, improvement | 0 | 2026-12-31 |
-| ★★☆☆☆ | [#22701](https://github.com/langfuse/langfuse/issues/22701) bug: Partial trace update un-publishes and un-bookmarks the trace | bug, feat-ingestion | 1 | 2026-12-31 |
 | ★☆☆☆☆ | [#23067](https://github.com/langfuse/langfuse/issues/23067) Dataset "Add to dataset" pre-fills `expectedOutput` with trace output, which is misleading for error traces | bug, feat-datasets | 19 | 2026-12-31 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2027-01-01 12:17 UTC, took **101.5s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
+_Last run: 2027-01-01 19:57 UTC, took **93.5s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
