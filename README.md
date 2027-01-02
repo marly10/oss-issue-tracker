@@ -81,7 +81,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contributor workflow — inc
 
 <!-- TRACKER:START -->
 
-_Last updated: 2027-01-02 01:04 UTC_
+_Last updated: 2027-01-02 07:41 UTC_
 
 _Tracking **18** upstream repos, **380** relevant open issues._
 
@@ -136,13 +136,13 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 | Score | Issue | Labels | Comments | Updated |
 |---|---|---|---|---|
+| ★★☆☆☆ | [#68795](https://github.com/ansible/ansible/issues/68795) known_hosts changes permissions on file when removing a named host | module, bug, has_pr, affects_2.7, P3, verified | 6 | 2027-01-02 |
 | ★★☆☆☆ | [#33907](https://github.com/ansible/ansible/issues/33907) Inconsistencies in result of template module | module, bug, P3, verified | 9 | 2027-01-02 |
 | ★★☆☆☆ | [#87941](https://github.com/ansible/ansible/issues/87941) ansible-connection: persistent connection daemon closes its listening socket with a client request already queued, causing intermittent ECONNRESET | networking, bug, has_pr, affects_2.20 | 3 | 2027-01-01 |
 | ★★☆☆☆ | [#83829](https://github.com/ansible/ansible/issues/83829) If `ANSIBLE_VAULT_PASSWORD_FILE=""` it treats the current directory as the vault password file and tries to execute it | bug, has_pr, affects_2.17 | 8 | 2026-12-31 |
 | ★★☆☆☆ | [#88147](https://github.com/ansible/ansible/issues/88147) SemanticVersion comparison with other types raises AttributeError instead of returning False/TypeError | needs_triage, bug, has_pr | 1 | 2026-12-31 |
 | ★★☆☆☆ | [#87814](https://github.com/ansible/ansible/issues/87814) password_hash: given salt is not used as-is when libxcrypt is available, so hashes change from 2.20 and between controllers | bug, has_pr, affects_2.21 | 4 | 2026-12-31 |
 | ★★☆☆☆ | [#88156](https://github.com/ansible/ansible/issues/88156) ansible.builtin.user module warns when expected SSH key file exists | module, needs_triage, bug | 2 | 2026-12-31 |
-| ★★☆☆☆ | [#80197](https://github.com/ansible/ansible/issues/80197) Fact "ansible_virtualization_type" incorrect on Microsoft laptops | bug, P3, affects_2.14 | 2 | 2026-12-30 |
 | ★☆☆☆☆ | [#88167](https://github.com/ansible/ansible/issues/88167) setup: no fact distinguishes mips from mipsel (ansible_userspace_architecture is not set on MIPS) | module, needs_triage, has_pr, feature | 4 | 2027-01-02 |
 
 ### [aws-observability/aws-otel-collector](https://github.com/aws-observability/aws-otel-collector)
@@ -209,12 +209,12 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 |---|---|---|---|---|
 | ★★★☆☆ | [#23186](https://github.com/langfuse/langfuse/issues/23186) bug: categorical score categories "0" and "null" render as "no match" in score analytics distribution charts | bug, feat-scores | 0 | 2027-01-01 |
 | ★★★☆☆ | [#23185](https://github.com/langfuse/langfuse/issues/23185) bug: preserve free-form OpenAI custom tool input in normalized I/O | bug, integration-openai, feat-tracing | 0 | 2027-01-01 |
-| ★★★☆☆ | [#23179](https://github.com/langfuse/langfuse/issues/23179) bug: evaluator pauses with "model not found" when Bedrock account setup is incomplete | bug, feat-evals | 0 | 2027-01-01 |
+| ★★☆☆☆ | [#23194](https://github.com/langfuse/langfuse/issues/23194) bug: normalized I/O interprets literal tool-call JSON in message text as actual calls | bug, feat-tracing | 1 | 2027-01-02 |
+| ★★☆☆☆ | [#21360](https://github.com/langfuse/langfuse/issues/21360) bug: prompt placeholders like {{constructor}} are filled with JavaScript internals instead of being kept | bug, feat-prompt-management, stale | 1 | 2027-01-02 |
 | ★★☆☆☆ | [#23184](https://github.com/langfuse/langfuse/issues/23184) bug: getOptimalInterval picks an above-max bucket count over an in-range one | bug, feat-scores | 1 | 2027-01-01 |
 | ★★☆☆☆ | [#23187](https://github.com/langfuse/langfuse/issues/23187) bug: fillTimeSeriesGaps drops trailing empty buckets in numeric single-unit time series | bug, feat-scores, internal-analytics | 1 | 2027-01-01 |
 | ★★☆☆☆ | [#23188](https://github.com/langfuse/langfuse/issues/23188) bug: compareVersions treats build metadata (+) as a pre-release | bug, feat-core | 1 | 2027-01-01 |
 | ★★☆☆☆ | [#19350](https://github.com/langfuse/langfuse/issues/19350) bug: <short description> | bug, 🐞❔ unconfirmed bug, self-hosting, stale | 2 | 2027-01-01 |
-| ★★☆☆☆ | [#18978](https://github.com/langfuse/langfuse/issues/18978) bug: anthropic SDK >=1.14 OTel spans exported by default, duplicating LangChain Claude generations | bug, sdk-python, 🐞❔ unconfirmed bug, integration-langchain, feat-otel, stale | 6 | 2027-01-01 |
 
 ### [nightscout/cgm-remote-monitor](https://github.com/nightscout/cgm-remote-monitor)
 
@@ -301,7 +301,7 @@ _Tracking **18** upstream repos, **380** relevant open issues._
 
 <!-- METRICS:START -->
 
-_Last run: 2027-01-02 01:03 UTC, took **101.2s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
+_Last run: 2027-01-02 07:39 UTC, took **95.4s**, **132** GitHub API calls, **4868/5000** rate limit remaining._
 
 ![Scrape metrics trend](assets/metrics_trend.png)
 
